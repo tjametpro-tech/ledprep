@@ -1,5 +1,4 @@
-9.7
-sha256: 9bd0a525cc87012f1573cbf5059df087c1be79ee99cf2c14b65042dc6414494c
-Mises à jour automatiques par internet (bandeau « Mettre à jour »), avec contrôle d'intégrité.
-Lanceur Windows plus robuste (port occupé, navigateur absent, fenêtre réduite).
-Corrections : plantages, longueurs décimales (12,5 m), alertes de phase, logos plus légers.
+9.8
+sha256: 772e12de2bcd548ec1da4fe840a3996d0434db123c893cf875830d365625dc5a
+Message de confirmation après une mise à jour (« LEDPrep a été mis à jour »).
+Version de test de la mise à jour automatique.
