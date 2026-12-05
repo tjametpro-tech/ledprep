@@ -125,6 +125,10 @@ input[type=checkbox]{width:auto;accent-color:var(--accent)}
 .msgs{display:flex;flex-direction:column;gap:5px}
 .msg{font-size:13px;padding:6px 9px;border-radius:5px;border-left:3px solid var(--muted);background:var(--panel)}
 .msg.bad{border-color:var(--bad)} .msg.warn{border-color:var(--warn)} .msg.ok{border-color:var(--ok)}
+button.msg{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;width:100%;text-align:left;font:inherit;font-size:13px;line-height:1.4;color:var(--fg);cursor:pointer;min-height:0;
+  border:0;border-left:3px solid var(--muted);border-radius:5px;background:var(--panel);padding:6px 9px}
+.flash{animation:flash 1.8s ease-out}@keyframes flash{0%,45%{box-shadow:0 0 0 3px var(--accent)}100%{box-shadow:0 0 0 0 transparent}}
+button.msg.bad{border-left-color:var(--bad)} button.msg.warn{border-left-color:var(--warn)} button.msg:hover{background:var(--accent-soft)} button.msg .goarr{opacity:.55;flex:none} button.msg:hover .goarr{opacity:1}
 .tblw{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
 table{border-collapse:collapse;width:100%;font-size:13px;font-variant-numeric:tabular-nums}
 th,td{text-align:left;padding:6px 9px;border-bottom:1px solid var(--line);white-space:nowrap}
@@ -230,7 +234,7 @@ tr.grp td{background:var(--accent-soft);font-weight:700;font-size:12px;text-tran
 
 <div class="topbar">
 <header class="in">
-  <div class="brand"><img alt="" src="data:image/png;base64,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"><h1>LEDPrep</h1><span class="ver" title="Version de LEDPrep">v10.0</span><span id="crumb">préparation écran LED</span></div>
+  <div class="brand"><img alt="" src="data:image/png;base64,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"><h1>LEDPrep</h1><span class="ver" title="Version de LEDPrep">v10.1</span><span id="crumb">préparation écran LED</span></div>
   <div class="row" id="hdrEdit" hidden>
     <span id="saved" class="hint"></span>
     <span id="status" class="badge bad" title="Points à traiter : voir l'onglet Export">À TRAITER</span>
@@ -681,26 +685,67 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
 <script>
 "use strict";
 /* ============ Bibliothèques ============ */
-const NOVA="https://www.novastar.tech";
-// Contrôleurs. ports:null = modulaire, à saisir. Valeurs de mémoire sauf mention.
+const NOVA="https://www.novastar.tech",OSS="https://oss.novastar.tech/uploads/";
+// Contrôleurs NovaStar : toutes les valeurs viennent des fiches techniques officielles (« Specifications »),
+// relevées le 5 décembre 2026 (version et lien dans src ; capSrc / portSrc quand la valeur vient d'une page produit ou d'un manuel).
+// ports:null = modulaire, à saisir.
+// totalPx : capacité de charge de l'appareil ; port8 / port10 / port12 : pixels par port Ethernet (à 60 Hz pour les COEX ;
+// les fiches MCTRL, VX et NovaPro ne précisent pas la fréquence) ;
+// port10pro : 10 bits avec cartes A10s Pro ou A8s Pro (COEX) ; maxW / maxH : largeur et hauteur max de sortie.
+// Une valeur absente de la fiche reste vide : LEDPrep n'en déduit alors aucune alerte.
+const SPEC=(n,doc,v,url,o)=>Object.assign({name:n,src:`Fiche NovaStar « ${doc} » ${v}`,url,capVerified:o.totalPx!=null,verified:true},o);
 const PROCS=[
- ["MCTRL300","MCTRL",2,1300000],["MCTRL600","MCTRL",4,2300000],["MCTRL660","MCTRL",4,2300000],
- ["MCTRL660 PRO","MCTRL",6,2300000],["MCTRL700","MCTRL",6,2300000],["MCTRL R5","MCTRL",8,5200000],
- ["MCTRL4K","MCTRL",16,8800000],["VX400","VX",4,2600000],["VX600","VX",6,3900000],
- ["VX1000","VX",10,6500000],["VX16s","VX",16,10400000],["VX4S-N","VX",4,2300000],
- ["NovaPro UHD Jr","NovaPro",16,10400000],
- ["CX40 Pro","COEX",null,null],["KU20","COEX",null,null],["MX20","COEX",6,3900000],["MX2000 Pro","COEX",null,null],
- ["MX30","COEX",10,6500000],["MX40 Pro","COEX",20,9000000],["MX6000 Pro","COEX",null,null],
- ["TB30","Taurus",1,650000],["TB40","Taurus",2,1300000],["TB50","Taurus",2,1300000],["TB60","Taurus",4,2300000]
-].map(([name,family,ports,totalPx])=>({id:"nova-"+name.toLowerCase().replace(/\W+/g,"-"),brand:"Novastar",name,family,ports,totalPx,
-  src:NOVA+" (fiche "+name+")",verified:false,note:ports==null?"Modulaire ou non renseigné : saisis le nombre de ports":"Valeur de mémoire, à confirmer sur la fiche"}));
-// Ports fibre (SFP+ 10G) des fiches NovaStar (relevés via les fiches publiées par les revendeurs) : [nombre, répartition].
-{const F={"MCTRL660 PRO":[2,"OPT1 = ports 1-6, OPT2 = secours"],"MCTRL R5":[2,"OPT1 = ports 1-8, OPT2 = secours"],"MCTRL4K":[4,"OPT1 = ports 1-8, OPT2 = ports 9-16, OPT3-4 = secours"],
-  "VX400":[2,"OPT1 = copie des 4 ports, OPT2 = copie / secours"],"VX600":[2,"OPT1 = copie des 6 ports, OPT2 = copie / secours"],"VX1000":[2,"OPT1 = copie des 10 ports, OPT2 = copie / secours"],
-  "NovaPro UHD Jr":[4,"OPT1 = ports 1-8, OPT2 = ports 9-16, OPT3-4 = secours"],"CX40 Pro":[1,"1 port 40G"],"KU20":[1,"1 port 10G"],"MX20":[2,"OPT1 = ports 1-6, OPT2 = copie d'OPT1"],
-  "MX30":[2,"2 ports SFP en LC"],"MX40 Pro":[4,"OPT1 = ports 1-10, OPT2 = ports 11-20, 2 en secours"]};
- PROCS.forEach(p=>{const v=F[p.name];p.sfp=v?v[0]:(p.ports==null?null:0);if(v)p.sfpNote=v[1]})}
-(p=>{p.src="Capture VMP de l'utilisateur : Port List 1 à 10 pour MX30_1 (nombre de ports).";p.note="Ports vérifiés, pixels max non vérifiés";p.portsVerified=true})(PROCS.find(p=>p.name==="MX30"));
+ SPEC("MCTRL300","MCTRL300 LED Display Controller Specifications","V2.4.1 (2024-08-22) + page produit",OSS+"2024/11/MCTRL300-LED-Display-Controller-Specifications-V2.4.1.pdf",
+  {family:"MCTRL",ports:2,totalPx:1300000,capText:"1,3 Mpx",capSrc:"page produit NovaStar MCTRL300 (« 1.3 million pixel loading capacity »)",maxW:3840,maxH:3840,port8:650000,sfp:0}),
+ SPEC("MCTRL600","MCTRL600 LED Display Controller Specifications","V2.3.4 (2025-06-05)",OSS+"2025/06/MCTRL600-LED-Display-Controller-Specifications-V2.3.4.pdf",
+  {family:"MCTRL",ports:4,totalPx:2304000,capText:"1920×1200@60Hz",capSrc:"page produit NovaStar MCTRL600 (« single-unit loading capacity of 1920×1200@60Hz »)",maxW:3840,maxH:3840,port8:650000,sfp:0}),
+ SPEC("MCTRL660","MCTRL660 LED Display Controller Specifications","V1.4.4 (2025-06-11)",OSS+"2025/07/MCTRL660-LED-Display-Controller-Specifications-V1.4.4.pdf",
+  {family:"MCTRL",ports:4,totalPx:2304000,capText:"1920×1200@60Hz",capSrc:"page produit NovaStar MCTRL660 (« single-unit loading capacity of 1920×1200@60Hz »)",maxW:3840,maxH:3840,port8:650000,sfp:0}),
+ SPEC("MCTRL660 PRO","MCTRL660 PRO Independent Controller Specifications","V1.4.1 (2024-08-22)",OSS+"2024/11/MCTRL660-PRO-Independent-Controller-Specifications-V1.4.1.pdf",
+  {family:"MCTRL",ports:6,totalPx:2304000,capText:"1920×1200@60Hz",maxW:3840,maxH:3840,port8:650000,port10:325000,port12:325000,sfp:2,sfpNote:"OPT1 = ports 1-6, OPT2 = secours d'OPT1 (10G)"}),
+ SPEC("MCTRL700","MCTRL700 LED Display Controller Specifications","V1.2.2 (2024-08-22)",OSS+"2024/11/MCTRL700-LED-Display-Controller-Specifications-V1.2.2.pdf",
+  {family:"MCTRL",ports:6,totalPx:2304000,capText:"1920×1200@60Hz",maxW:3840,maxH:3840,port8:650000,sfp:0}),
+ SPEC("MCTRL R5","MCTRL R5 LED Display Controller Specifications","V1.0.5 (2024-08-27)",OSS+"2024/11/MCTRL-R5-LED-Display-Controller-Specifications-V1.0.5.pdf",
+  {family:"MCTRL",ports:8,totalPx:4147200,capText:"3840×1080@60Hz",maxW:3840,maxH:3840,port8:650000,port10:325000,sfp:2,sfpNote:"OPT1 = copie des ports 1-8, OPT2 = copie d'OPT1 (10G)"}),
+ SPEC("MCTRL4K","MCTRL4K LED Display Controller Specifications","V1.2.1 (2024-08-22)",OSS+"2024/11/MCTRL4K-LED-Display-Controller-Specifications-V1.2.1.pdf",
+  {family:"MCTRL",ports:16,totalPx:8800000,capText:"8 800 000 px en DP/HDMI (8 300 000 px en DVI)",maxW:7680,maxH:7680,port8:650000,port10:320000,port12:320000,sfp:4,sfpNote:"OPT1 = ports 1-8, OPT2 = ports 9-16, OPT3 = copie d'OPT1, OPT4 = copie d'OPT2 (10G)"}),
+ SPEC("VX400","VX400 All-in-One Controller Specifications","V1.2.0 (2024-07-08)",OSS+"2024/07/VX400-All-in-One-Controller-Specifications-V1.2.0.pdf",
+  {family:"VX",ports:4,totalPx:2600000,capText:"2,6 Mpx",maxW:10240,maxH:8192,port8:650000,portSrc:"manuel utilisateur NovaStar VX400 V1.3.0",no10:true,sfp:2,sfpNote:"OPT1 = copie des 4 ports (ou entrée), OPT2 = copie ou secours"}),
+ SPEC("VX600","VX600 All-in-One Controller Specifications","V1.7.1 (2025-04-28)",OSS+"2025/04/VX600-All-in-One-Controller-Specifications-V1.7.1.pdf",
+  {family:"VX",ports:6,totalPx:3900000,capText:"3,9 Mpx",maxW:10240,maxH:8192,port8:650000,portSrc:"manuel utilisateur NovaStar VX600 V1.5.0",sfp:2,sfpNote:"OPT1 = copie des 6 ports (ou entrée), OPT2 = copie ou secours (10G)"}),
+ SPEC("VX1000","VX1000 All-in-One Controller Specifications","V1.6.0 (2024-07-08)",OSS+"2024/07/VX1000-All-in-One-Controller-Specifications-V1.6.0.pdf",
+  {family:"VX",ports:10,totalPx:6500000,capText:"6,5 Mpx",maxW:10240,maxH:8192,port8:650000,portSrc:"manuel utilisateur NovaStar VX1000 V1.5.0",sfp:2,sfpNote:"OPT1 = copie des 10 ports (ou entrée), OPT2 = copie ou secours (10G)"}),
+ SPEC("VX16s","VX16s All-in-One Controller Specifications","V1.0.0 (2020-06-16)",OSS+"2020/07/VX16s-All-in-One-Controller-Specifications-V1.0.0.pdf",
+  {family:"VX",ports:16,totalPx:10400000,capText:"10,4 Mpx",maxW:16384,maxH:8192,port8:650000,sfp:0}),
+ SPEC("VX4S-N","VX4S-N All-in-One Controller Specifications","V1.0.1",OSS+"2021/05/VX4S-N-All-in-One-Controller-Specifications-V1.0.1.pdf",
+  {family:"VX",ports:4,totalPx:2300000,capText:"2,3 Mpx (2048×1152@60Hz)",maxW:3840,maxH:1920,sfp:0}),
+ SPEC("NovaPro UHD Jr","NovaPro UHD Jr All-in-One Controller Specifications","V1.6.0","https://en-website001.oss-us-east-1.aliyuncs.com/Specification/NovaPro%20UHD%20Jr%20All-in-One%20Controller%20Specifications-V1.6.0.pdf",
+  {family:"NovaPro",ports:16,totalPx:10400000,capText:"10,4 Mpx",maxW:16384,maxH:8192,port8:650000,port10:320000,port12:320000,sfp:4,sfpNote:"OPT1 = ports 1-8, OPT2 = ports 9-16, OPT3 = copie ou secours d'OPT1, OPT4 = copie ou secours d'OPT2 (10G)"}),
+ SPEC("CX40 Pro","CX40 Pro LED Display Controller Specifications","V1.5.0",OSS+"2025/09/CX40-Pro-LED-Display-Controller-Specifications-V1.5.0.pdf",
+  {family:"COEX",ports:6,ports5g:true,totalPx:9000000,capText:"9 Mpx",maxW:16384,maxH:16384,port8:2951200,port10:2213200,port12:1475600,sfp:1,sfpNote:"1 port 40G (QSFP+) vers un CVT8-5G. Ports Ethernet 5 Gbps : cartes 5G seulement (CA50E, XA50 Pro)"}),
+ SPEC("KU20","KU20 LED Display Controller Specifications","V1.5.0",OSS+"2025/10/KU20-LED-DIsplay-Controller-Specifications-V1.5.0.pdf",
+  {family:"COEX",ports:6,totalPx:3900000,capText:"3,9 Mpx",maxW:4096,maxH:4096,port8:659722,no10:true,sfp:1,sfpNote:"1 port 10G vers un convertisseur fibre"}),
+ SPEC("MX20","MX20 LED Display Controller Specifications","V1.5.0",OSS+"2025/10/MX20-LED-Display-Controller-Specifications-V1.5.0.pdf",
+  {family:"COEX",ports:6,totalPx:3900000,capText:"3,9 Mpx",maxW:4096,maxH:4096,port8:659722,port10:329861,port10pro:494791,proCards:/A10s\s*Pro/i,sfp:2,sfpNote:"OPT1 = ports 1-6, OPT2 = copie d'OPT1 (10G)"}),
+ SPEC("MX2000 Pro","MX2000 Pro LED Display Controller Specifications","V1.5.0",OSS+"2025/09/MX2000-Pro-LED-Display-Controller-Specifications-V1.5.0.pdf",
+  {family:"COEX",ports:null,totalPx:35380000,capText:"35,38 Mpx (2 cartes de 17 694 720 px)",maxW:16384,maxH:16384,port8:659722,port10:329861,port10pro:494791,port12:329861,sfp:null,
+   note:"Modulaire : 2 cartes de sortie (4×10G = 40 ports 1G via CVT10, ou 1×40G = 8 ports 5G via CVT8-5G). Saisis le nombre de ports.",sfpNote:"Selon les cartes de sortie"}),
+ SPEC("MX30","MX30 LED Display Controller Specifications","V1.5.0",OSS+"2025/10/MX30-LED-Display-Controller-Specifications-V1.5.0.pdf",
+  {family:"COEX",ports:10,totalPx:6500000,capText:"6,5 Mpx",maxW:16384,maxH:16384,port8:659722,port10:329861,port10pro:494791,no12:true,sfp:2,sfpNote:"OPT1 = ports 1-10, OPT2 = copie d'OPT1 (10G)"}),
+ SPEC("MX40 Pro","MX40 Pro LED Display Controller Specifications","V1.5.0",OSS+"2025/10/MX40-Pro-LED-Display-Controller-Specifications-V1.5.0.pdf",
+  {family:"COEX",ports:20,totalPx:9000000,capText:"9 Mpx",maxW:16384,maxH:16384,port8:659722,port10:329861,port10pro:494791,port12:329861,sfp:4,sfpNote:"OPT1 = ports 1-10, OPT2 = ports 11-20, OPT3 = copie d'OPT1, OPT4 = copie d'OPT2 (10G)"}),
+ SPEC("MX6000 Pro","MX6000 Pro LED Display Controller Specifications","V1.5.0",OSS+"2025/09/MX6000-Pro-LED-Display-Controller-Specifications-V1.5.0.pdf",
+  {family:"COEX",ports:null,totalPx:141000000,capText:"141 Mpx (8 cartes de 17 694 720 px)",maxW:16384,maxH:16384,port8:659722,port10:329861,port10pro:494791,port12:329861,sfp:null,
+   note:"Modulaire : 8 cartes de sortie (4×10G = 40 ports 1G via CVT10, ou 1×40G = 8 ports 5G via CVT8-5G). Saisis le nombre de ports.",sfpNote:"Selon les cartes de sortie"}),
+ SPEC("TB30","Taurus TB30 Multimedia Player Specifications","V1.1.0 (2024-05-30)",OSS+"2024/06/Taurus-Series-Multimedia-Player-TB30-Specifications-V1.1.0.pdf",
+  {family:"Taurus",ports:1,totalPx:650000,capText:"650 000 px",maxW:4096,maxH:4096,sfp:0,note:"2 ports Ethernet : 1 principal + 1 secours"}),
+ SPEC("TB40","TB40 Multimedia Player Specifications","V1.2.1 (2024-10-20)",OSS+"2024/11/TB40-Multimedia-Player-Specifications-V1.2.1.pdf",
+  {family:"Taurus",ports:2,totalPx:1300000,capText:"1,3 Mpx",maxW:4096,maxH:4096,sfp:0}),
+ SPEC("TB50","Taurus TB50 Multimedia Player Specifications","V1.1.0 (2024-05-30)",OSS+"2024/06/Taurus-Series-Multimedia-Player-TB50-Specifications-V1.1.0.pdf",
+  {family:"Taurus",ports:2,totalPx:1300000,capText:"1,3 Mpx",maxW:4096,maxH:4096,sfp:0}),
+ SPEC("TB60","Taurus TB60 Multimedia Player Specifications","V1.1.0 (2024-05-30)",OSS+"2024/06/Taurus-Series-Multimedia-Player-TB60-Specifications-V1.1.0.pdf",
+  {family:"Taurus",ports:4,totalPx:2300000,capText:"2,3 Mpx",maxW:4096,maxH:4096,sfp:0})
+].map(p=>Object.assign({id:"nova-"+p.name.toLowerCase().replace(/\W+/g,"-"),brand:"Novastar",note:""},p));
 
 // Valeurs types des dalles extérieures (tableau de Thomas, déc. 2026) : puissance max / moyenne et dalles max par ligne.
 // 500×500 (P3.9 / P4.8) : 170 W / 50 W, 16 à 17 dalles. 500×1000 (P2.9 / P3.9 / P4.8) : 320–335 W / 100 W, 8 à 9 dalles. On garde la borne basse.
@@ -778,20 +823,20 @@ const ip2n=ip=>{const m=String(ip||"").trim().match(/^(\d{1,3})\.(\d{1,3})\.(\d{
 function synIpRows(){return[...S.ctrls.filter(ctrlUsed).map(c=>({name:c.name,role:"Contrôleur "+(procById(c.model)?.name||""),zone:"",ip:c.ip})),
   ...S.syn.devices.filter(d=>d.ip).map(d=>({name:d.name,role:(SYN_TYPES.find(t=>t[0]===d.type)||["","Autre"])[1],zone:d.zone,ip:d.ip}))]}
 function synCheck(A){const msgs=[],rows=synIpRows(),net=S.syn.net,mask=ip2n(net.mask),ref=ip2n(net.base);
-  const seen={};rows.forEach(r=>{if(!r.ip)return;const n=ip2n(r.ip);if(n==null){msgs.push(["bad",`Synoptique · adresse IP invalide pour ${r.name} : ${r.ip}`]);return}
-    if(seen[n])msgs.push(["bad",`Synoptique · ${r.name} et ${seen[n]} ont la même adresse IP (${r.ip}).`]);seen[n]=r.name;
-    if(mask!=null&&ref!=null&&((n&mask)>>>0)!==((ref&mask)>>>0))msgs.push(["warn",`Synoptique · ${r.name} (${r.ip}) n'est pas dans le réseau ${net.base} / ${net.mask}.`])});
+  const seen={};rows.forEach(r=>{if(!r.ip)return;const n=ip2n(r.ip);if(n==null){msgs.push(["bad",`Synoptique · adresse IP invalide pour ${r.name} : ${r.ip}`,GO("syn",{mode:"video",find:r.name})]);return}
+    if(seen[n])msgs.push(["bad",`Synoptique · ${r.name} et ${seen[n]} ont la même adresse IP (${r.ip}).`,GO("syn",{mode:"video",find:r.name})]);seen[n]=r.name;
+    if(mask!=null&&ref!=null&&((n&mask)>>>0)!==((ref&mask)>>>0))msgs.push(["warn",`Synoptique · ${r.name} (${r.ip}) n'est pas dans le réseau ${net.base} / ${net.mask}.`,GO("syn",{mode:"video",find:r.name})])});
   const ids=new Set(synNodes().map(n=>n.id));
   // Longueur max contrôlée aussi sur les départs automatiques du contrôleur vers le mur (RJ45 : 100 m).
-  synEdges(A).forEach(l=>{if(!l.auto&&(!ids.has(l.from)||!ids.has(l.to))){msgs.push(["warn","Synoptique · une liaison n'a pas de départ ou d'arrivée."]);return}
-    const lim=SIG_LIM[l.signal];if(lim&&+l.len>lim[0])msgs.push(["warn",`Synoptique · ${synName(l.from)} → ${synName(l.to)} : ${l.len} m en ${sigLabel(l.signal)}, au-delà de ${lim[0]} m (${lim[1]}).`])});
+  synEdges(A).forEach(l=>{if(!l.auto&&(!ids.has(l.from)||!ids.has(l.to))){const a=ids.has(l.from),b=ids.has(l.to);msgs.push(["warn",`Synoptique · liaison ${a?synName(l.from):"?"} → ${b?synName(l.to):"?"}${l.signal?` (${sigLabel(l.signal)})`:""} : ${!a&&!b?"son départ et son arrivée n'existent plus":!a?"son départ n'existe plus":"son arrivée n'existe plus"}. Relie-la ou supprime-la.`,GO("syn",{mode:"video",sel:{t:"l",id:l.id}})]);return}
+    const lim=SIG_LIM[l.signal];if(lim&&+l.len>lim[0])msgs.push(["warn",`Synoptique · ${synName(l.from)} → ${synName(l.to)} : ${l.len} m en ${sigLabel(l.signal)}, au-delà de ${lim[0]} m (${lim[1]}).`,GO("syn",{mode:"video",sel:l.auto?{t:"n",id:l.to}:{t:"l",id:l.id}})])});
   // CVT10 : 10 RJ45 utilisables derrière un appareil à 10 ou 20 ports, 8 seulement derrière un appareil à 8 ou 16 ports.
   synEdges(A).filter(l=>l.auto&&l.seg>0&&l.signal==="RJ45").forEach(l=>{const d=S.syn.devices.find(x=>x.id===l.from);if(!d||!/cvt\s?10/i.test(d.name+" "+(d.model||"")))return;
     const c=S.ctrls.find(k=>k.id===l.akey.replace(/^bk:/,"").split(">")[0]),mx=c&&c.ports%10!==0&&c.ports%8===0?8:10;
-    if(+l.qty>mx)msgs.push(["bad",`Synoptique · ${d.name} : ${l.qty} câbles RJ45 en sortie, ${mx} au maximum${mx===8?` derrière ${c.name} (${c.ports} ports)`:""}.`])});
-  synNodes(A).filter(q=>q.kind==="wall"&&q.need&&q.got!==q.need).forEach(q=>msgs.push(["warn",`Synoptique · ${q.label} : ${q.got} RJ45 raccordés pour ${q.need} à câbler.`]));
+    if(+l.qty>mx)msgs.push(["bad",`Synoptique · ${d.name} : ${l.qty} câbles RJ45 en sortie, ${mx} au maximum${mx===8?` derrière ${c.name} (${c.ports} ports)`:""}.`,GO("syn",{mode:"video",sel:{t:"n",id:d.id}})])});
+  synNodes(A).filter(q=>q.kind==="wall"&&q.need&&q.got!==q.need).forEach(q=>msgs.push(["warn",`Synoptique · ${q.label} : ${q.got} RJ45 raccordés pour ${q.need} à câbler.`,GO("syn",{mode:"video",sel:{t:"n",id:q.id}})]));
   const fib={};synEdges(A).filter(l=>l.sfp).forEach(l=>{fib[l.from]=(fib[l.from]||0)+(+l.qty||1)});
-  Object.entries(fib).forEach(([id,n])=>{const P={sfp:ctrlSfp(S.ctrls.find(c=>"ctrl:"+c.id===id))};if(P.sfp&&n>P.sfp)msgs.push(["bad",`Synoptique · ${synName(id)} : ${n} fibres en sortie pour ${P.sfp} ports SFP.`])});
+  Object.entries(fib).forEach(([id,n])=>{const P={sfp:ctrlSfp(S.ctrls.find(c=>"ctrl:"+c.id===id))};if(P.sfp&&n>P.sfp)msgs.push(["bad",`Synoptique · ${synName(id)} : ${n} fibres en sortie pour ${P.sfp} ports SFP.`,GO("syn",{mode:"video",sel:{t:"n",id}})])});
   return msgs}
 const synName=id=>synNodes().find(n=>n.id===id)?.label||"?";
 function cableList(A){const g={};synEdges(A).forEach(l=>{if(!l.from||!l.to)return;const q=Math.max(1,+l.qty||1);if(l.auto&&!l.qty)return;
@@ -891,7 +936,7 @@ document.addEventListener("keydown",ev=>{if(!S||S.ui.tab!=="syn"||!SYN.sel||/INP
 // Panneau de réglage de l'élément sélectionné.
 function synInspector(){if(SYN.msel.size>1)return`<div class="card" style="border-color:var(--accent);gap:6px"><h3>${SYN.msel.size} éléments sélectionnés</h3><div class="hint">Glisse l'un d'eux pour déplacer tout le groupe. Suppr efface les appareils sélectionnés (les contrôleurs et les murs restent). Clic sur le fond pour désélectionner.</div></div>`;
   const x=SYN.sel,nodes=synNodes(),opt=[["","—"],...nodes.map(n=>[n.id,n.label+(n.kind==="ctrl"?" (contrôleur)":n.kind==="wall"?" (mur)":"")])];
-  const box=c=>`<div class="card" style="border-color:var(--accent);gap:8px">${c}</div>`;
+  const box=c=>`<div class="card" id="synSel" style="border-color:var(--accent);gap:8px">${c}</div>`;
   if(!x)return`<div class="hint" style="padding:4px 2px">Glisse une boîte pour la placer, glisse le fond pour te déplacer, molette pour zoomer. Maj + glisser sur le fond : sélection rectangle ; Ctrl + clic : ajoute une boîte à la sélection. Tire depuis le rond orange à droite d'une boîte jusqu'à une autre pour créer une liaison. Clique une liaison ou une boîte pour la régler. Suppr efface l'élément sélectionné.</div>`;
   if(x.t==="l"){const l=synEdges(A).find(e=>e.id===x.id);if(!l)return"";
     if(l.auto){const k=l.akey,a=S.syn.auto[k]||{},via=(a.via||[]).filter(id=>S.syn.devices.some(d=>d.id===id)),devs=S.syn.devices.filter(d=>!via.includes(d.id));
@@ -990,7 +1035,7 @@ function elCompute(A){const E=elState(),loads=elLoads(A),byL=Object.fromEntries(
   // 1. circuits des consommateurs répartis sur leurs liaisons entrantes, dans l'ordre
   loads.forEach(l=>{let i=0;E.conns.filter(c=>c.to===l.id).forEach(c=>{const from=elNode(c.from),og=from&&elOuts(from).find(o=>o.id===c.out),t=og&&CT[og.type];const cap=t?Math.max(1,+c.qty||1)*t.n:0;
       conn[c.id]={cs:[],ph:{L1:0,L2:0,L3:0},type:og?.type};for(let k=0;k<cap&&i<l.cs.length;k++,i++){const ci=l.cs[i];res[ci.id]={board:c.from,via:c.id};conn[c.id].cs.push(ci.id)}});
-    const un=l.cs.length-i;if(un>0)msgs.push(["bad",`Élec · ${l.name} : ${un} circuit(s) non raccordé(s). Tire une liaison depuis une armoire.`])});
+    const un=l.cs.length-i;if(un>0)msgs.push(["bad",`Élec · ${l.name} : ${un} circuit(s) non raccordé(s). Tire une liaison depuis une armoire.`,GO("syn",{mode:"elec",sel:{t:"n",id:l.id}})])});
   // 2. charges par nœud (récursif), équilibrage des phases sur chaque armoire
   // Circuits sous un nœud (récursif) : base de la remontée des phases.
   const cmemo={},cvis=new Set();let LOOP=false;
@@ -1015,24 +1060,24 @@ function elCompute(A){const E=elState(),loads=elLoads(A),byL=Object.fromEntries(
   E.nodes.forEach(n=>{nodeLoad[n.id]=sumPh(circ(n.id))});
   E.conns.forEach(c=>{const k=conn[c.id];if(k)k.ph=sumPh(elNode(c.to)?circ(c.to):k.cs)});
   // 3. contrôles
-  if(LOOP)msgs.push(["bad","Élec · le schéma contient une boucle (un coffret finit par s'alimenter lui-même) : retire la liaison en trop."]);
-  E.nodes.filter(n=>n.kind==="board").forEach(n=>{const fr=new Set(E.conns.filter(c=>c.to===n.id&&elNode(c.from)).map(c=>c.from));if(fr.size>1)msgs.push(["bad",`Élec · ${n.name} est alimenté par ${fr.size} coffrets différents : ses charges seraient comptées plusieurs fois. Garde une seule alimentation.`])});
+  if(LOOP)msgs.push(["bad","Élec · le schéma contient une boucle (un coffret finit par s'alimenter lui-même) : retire la liaison en trop.",GO("syn",{mode:"elec"})]);
+  E.nodes.filter(n=>n.kind==="board").forEach(n=>{const fr=new Set(E.conns.filter(c=>c.to===n.id&&elNode(c.from)).map(c=>c.from));if(fr.size>1)msgs.push(["bad",`Élec · ${n.name} est alimenté par ${fr.size} coffrets différents : ses charges seraient comptées plusieurs fois. Garde une seule alimentation.`,GO("syn",{mode:"elec",sel:{t:"n",id:n.id}})])});
   E.nodes.forEach(n=>{const L=nodeLoad[n.id],mx=Math.max(L.L1,L.L2,L.L3),t=CT[n.conn],fb=E.conns.filter(c=>c.to===n.id).flatMap(c=>conn[c.id]?.bins||[]),cap=t?(t.ph===1?(fb.length?Math.max(...fb.map(b=>b.amp)):L.L1+L.L2+L.L3):mx):0;
-    if(t&&cap>(t.pp||t.a))msgs.push(["bad",`Élec · ${n.name} : ${fA(cap)} A ${t.ph===1?(fb.length>1?"sur une de ses entrées":"au total"):"sur une phase"}, au-dessus de son entrée ${t.l}.`]);
-    if(n.kind==="board"){const feed=E.conns.filter(c=>c.to===n.id);if(!feed.length)msgs.push(["warn",`Élec · ${n.name} n'a pas d'alimentation : tire une liaison depuis une arrivée ou une armoire.`]);
-      {const nin=feed.reduce((s,c)=>s+Math.max(1,+c.qty||1),0),mx2=+n.inQty||1;if(nin>mx2)msgs.push(["warn",`Élec · ${n.name} : ${nin} câbles arrivent pour ${mx2} entrée${mx2>1?"s":""}.`])}
-      feed.forEach(c=>{const ty=conn[c.id]?.type;if(ty&&ty!==n.conn)msgs.push(["warn",`Élec · ${n.name} : entrée ${CT[n.conn].l} alimentée par une sortie ${CT[ty]?.l||"?"}.`])});
-      n.outs.forEach(o=>{const used=E.conns.filter(c=>c.from===n.id&&c.out===o.id).reduce((s,c)=>s+Math.max(1,+c.qty||1),0);if(used>o.qty)msgs.push(["bad",`Élec · ${n.name} : ${used} ${CT[o.type].s} utilisées pour ${o.qty} disponibles.`])});
+    if(t&&cap>(t.pp||t.a))msgs.push(["bad",`Élec · ${n.name} : ${fA(cap)} A ${t.ph===1?(fb.length>1?"sur une de ses entrées":"au total"):"sur une phase"}, au-dessus de son entrée ${t.l}.`,GO("syn",{mode:"elec",sel:{t:"n",id:n.id}})]);
+    if(n.kind==="board"){const feed=E.conns.filter(c=>c.to===n.id);if(!feed.length)msgs.push(["warn",`Élec · ${n.name} n'a pas d'alimentation : tire une liaison depuis une arrivée ou une armoire.`,GO("syn",{mode:"elec",sel:{t:"n",id:n.id}})]);
+      {const nin=feed.reduce((s,c)=>s+Math.max(1,+c.qty||1),0),mx2=+n.inQty||1;if(nin>mx2)msgs.push(["warn",`Élec · ${n.name} : ${nin} câbles arrivent pour ${mx2} entrée${mx2>1?"s":""}.`,GO("syn",{mode:"elec",sel:{t:"n",id:n.id}})])}
+      feed.forEach(c=>{const ty=conn[c.id]?.type;if(ty&&ty!==n.conn)msgs.push(["warn",`Élec · ${n.name} : entrée ${CT[n.conn].l} alimentée par une sortie ${CT[ty]?.l||"?"}.`,GO("syn",{mode:"elec",sel:{t:"l",id:c.id}})])});
+      n.outs.forEach(o=>{const used=E.conns.filter(c=>c.from===n.id&&c.out===o.id).reduce((s,c)=>s+Math.max(1,+c.qty||1),0);if(used>o.qty)msgs.push(["bad",`Élec · ${n.name} : ${used} ${CT[o.type].s} utilisées pour ${o.qty} disponibles.`,GO("syn",{mode:"elec",sel:{t:"n",id:n.id}})])});
       // Déséquilibre : seulement pour un coffret alimenté en triphasé (une multiprise PC16 n'a qu'une phase).
       // Écart toléré : un circuit (8 circuits sur 3 phases donnent forcément 3/3/2).
-      if(mx>4&&CT[n.conn]?.ph===3&&(+n.inQty||1)===1){const mn=Math.min(L.L1,L.L2,L.L3),one=Math.max(0,...circ(n.id).map(ci=>Cby[ci].amp||0));if((mx-mn)/mx>.3&&mx-mn>one*1.05)msgs.push(["warn",`Élec · ${n.name} : phases déséquilibrées (L1 ${fA(L.L1)} A, L2 ${fA(L.L2)} A, L3 ${fA(L.L3)} A).`])}}});
-  E.conns.forEach(c=>{const k=conn[c.id];if(!k)return;const t=CT[k.type];if(!c.out||!t){msgs.push(["warn","Élec · une liaison n'a pas de prise de sortie choisie."]);return}
-    if(k.feeder){const v=t.ph===1?(k.bins?Math.max(...k.bins.map(b=>b.amp)):k.ph.L1+k.ph.L2+k.ph.L3):Math.max(k.ph.L1,k.ph.L2,k.ph.L3);if(v>(t.pp||t.a))msgs.push(["bad",`Élec · liaison ${elNode(c.from)?.name} → ${elNode(c.to)?.name} : ${fA(v)} A sur une ${t.l}.`])}
-    else{if(!byL[c.to]){msgs.push(["warn","Élec · une liaison de distribution n'arrive sur aucun consommateur."]);return}
-      k.cs.forEach(ci=>{const q=Cby[ci];if(q&&q.amp!=null&&q.amp>t.a)msgs.push(["bad",`Élec · ${q.name} : ${fA(q.amp)} A sur une sortie ${t.l} (${t.a} A par circuit).`])});
-      const wl=byL[c.to];if(wl.kind==="wall"){const w=S.walls.find(x=>"wall:"+x.id===wl.id);if(w&&+w.elec.breaker>t.a)msgs.push(["warn",`Élec · ${w.name} : protection de ${w.elec.breaker} A choisie, mais raccordé sur ${t.l} (${t.a} A par circuit).`])}}});
-  if(loads.some(l=>l.cs.length)&&!E.nodes.length)msgs.push(["warn","Élec · ajoute une arrivée et des armoires pour raccorder les murs."]);
-  if(C.some(c=>c.amp==null))msgs.push(["warn","Élec · puissance de dalle manquante sur certains murs : renseigne-la (Liaisons élec) pour calculer les charges."]);
+      if(mx>4&&CT[n.conn]?.ph===3&&(+n.inQty||1)===1){const mn=Math.min(L.L1,L.L2,L.L3),one=Math.max(0,...circ(n.id).map(ci=>Cby[ci].amp||0));if((mx-mn)/mx>.3&&mx-mn>one*1.05)msgs.push(["warn",`Élec · ${n.name} : phases déséquilibrées (L1 ${fA(L.L1)} A, L2 ${fA(L.L2)} A, L3 ${fA(L.L3)} A).`,GO("syn",{mode:"elec",sel:{t:"n",id:n.id}})])}}});
+  E.conns.forEach(c=>{const k=conn[c.id];if(!k)return;const t=CT[k.type];if(!c.out||!t){msgs.push(["warn",`Élec · liaison ${elNode(c.from)?.name||"?"} → ${elNode(c.to)?.name||byL[c.to]?.name||"?"} : choisis sa prise de sortie.`,GO("syn",{mode:"elec",sel:{t:"l",id:c.id}})]);return}
+    if(k.feeder){const v=t.ph===1?(k.bins?Math.max(...k.bins.map(b=>b.amp)):k.ph.L1+k.ph.L2+k.ph.L3):Math.max(k.ph.L1,k.ph.L2,k.ph.L3);if(v>(t.pp||t.a))msgs.push(["bad",`Élec · liaison ${elNode(c.from)?.name} → ${elNode(c.to)?.name} : ${fA(v)} A sur une ${t.l}.`,GO("syn",{mode:"elec",sel:{t:"l",id:c.id}})])}
+    else{if(!byL[c.to]){msgs.push(["warn",`Élec · liaison depuis ${elNode(c.from)?.name||"?"} : elle n'arrive sur aucun consommateur.`,GO("syn",{mode:"elec",sel:{t:"l",id:c.id}})]);return}
+      k.cs.forEach(ci=>{const q=Cby[ci];if(q&&q.amp!=null&&q.amp>t.a)msgs.push(["bad",`Élec · ${q.name} : ${fA(q.amp)} A sur une sortie ${t.l} (${t.a} A par circuit).`,GO("syn",{mode:"elec",sel:{t:"l",id:c.id}})])});
+      const wl=byL[c.to];if(wl.kind==="wall"){const w=S.walls.find(x=>"wall:"+x.id===wl.id);if(w&&+w.elec.breaker>t.a)msgs.push(["warn",`Élec · ${w.name} : protection de ${w.elec.breaker} A choisie, mais raccordé sur ${t.l} (${t.a} A par circuit).`,GO("elec",{wall:w.id})])}}});
+  if(loads.some(l=>l.cs.length)&&!E.nodes.length)msgs.push(["warn","Élec · ajoute une arrivée et des armoires pour raccorder les murs.",GO("syn",{mode:"elec"})]);
+  if(C.some(c=>c.amp==null))msgs.push(["warn","Élec · puissance de dalle manquante sur certains murs : renseigne-la (Liaisons élec) pour calculer les charges.",GO("elec",{wall:S.walls.find(w=>C.some(c=>c.amp==null&&c.load==="wall:"+w.id))?.id})]);
   const tot={L1:0,L2:0,L3:0};E.nodes.filter(n=>n.kind==="src").forEach(n=>["L1","L2","L3"].forEach(p=>tot[p]+=nodeLoad[n.id][p]));
   // Neutre : somme vectorielle des trois phases (charges linéaires) ; les alimentations à découpage peuvent l'augmenter.
   const kva=(tot.L1+tot.L2+tot.L3)*V_MONO/1000,neutral=Math.sqrt(Math.max(0,tot.L1**2+tot.L2**2+tot.L3**2-tot.L1*tot.L2-tot.L2*tot.L3-tot.L3*tot.L1));
@@ -1065,7 +1110,7 @@ function elAutoWire(){const E=elState(),R=A.el;let made=0;
       const free=o.qty-E.conns.filter(c=>c.from===n.id&&c.out===o.id).reduce((s,c)=>s+Math.max(1,+c.qty||1),0);if(free<=0)return;const q=Math.min(free,Math.ceil(need/CT[o.type].n));
       E.conns.push({id:uid("c"),from:n.id,out:o.id,to:l.id,qty:q});need-=q*CT[o.type].n;made++})})});
   toast(made?`${made} liaison(s) créée(s).`:"Aucune sortie libre : ajoute des sorties (Harting, PC16…) aux armoires.")}
-function elInspector(){const E=elState(),R=A.el,x=SYN.sel,box=c=>`<div class="card" style="border-color:var(--accent);gap:8px">${c}</div>`;
+function elInspector(){const E=elState(),R=A.el,x=SYN.sel,box=c=>`<div class="card" id="synSel" style="border-color:var(--accent);gap:8px">${c}</div>`;
   if(SYN.msel.size>1)return box(`<h3>${SYN.msel.size} éléments sélectionnés</h3><div class="hint">Glisse l'un d'eux pour déplacer le groupe. Suppr efface les arrivées et armoires sélectionnées.</div>`);
   if(!x)return`<div class="hint" style="padding:4px 2px">Glisse une boîte pour la placer, glisse le fond pour te déplacer, molette pour zoomer. Tire depuis le rond orange d'une arrivée ou d'une armoire jusqu'à une armoire ou un mur pour le raccorder. Clique une boîte ou une liaison pour la régler.</div>`;
   if(x.t==="l"){const c=E.conns.find(z=>z.id===x.id);if(!c)return"";const from=elNode(c.from),outs=from?elOuts(from):[],k=R.conn[c.id];
@@ -1248,7 +1293,7 @@ function normalize(s){
   s.logos=s.logos||{client:null,presta:null};s.label=Object.assign({style:"L1",rows:"top",cols:"front"},s.label||{});if(s.label.v!==2){if(s.label.style==="A1")s.label.style="L1";s.label.v=2}s.pages=s.pages||{};s.chains=s.chains||{};
   s.mire=Object.assign({geo:true,cart:true,tileX:false},s.mire||{});s.sig=Object.assign({fps:60,bits:8,maxTilesPort:0},s.sig||{});
   if(!s.ctrls?.length){s.ctrls=[];makeCtrl(s,"nova-mx30")}
-  s.ctrls.forEach(c=>{c.cw=Math.max(1,+c.cw||1920);c.ch=Math.max(1,+c.ch||1080);const P=procById(c.model);if(P?.ports)c.ports=P.ports;else if(c.ports==null)c.ports=0});
+  s.ctrls.forEach(c=>{c.cw=Math.max(1,+c.cw||1920);c.ch=Math.max(1,+c.ch||1080);const P=procById(c.model);if(P?.ports&&!(+c.ports>P.ports))c.ports=P.ports;else if(c.ports==null)c.ports=0});
   s.power=s.power||{};s.rules=Object.assign(DEF_RULES(),s.rules||{});{const r=s.rules,c=(v,lo,hi,d)=>{v=+v;return Number.isFinite(v)?Math.min(hi,Math.max(lo,v)):d};r.fp=c(r.fp,0.5,1,0.95);r.fill=c(r.fill,30,100,80);r.rig=c(r.rig,0,50,10)}
   s.el=Object.assign({sources:[],boards:[],extra:[],ctrlW:{},assign:{},auto:true},s.el||{});
   s.syn=Object.assign({devices:[],links:[],auto:{}},s.syn||{});s.syn.net=Object.assign({base:null,mask:"255.255.255.0"},s.syn.net||{});
@@ -1316,10 +1361,12 @@ function labeled(){
   ts.forEach(t=>{t.lab=tileLabel(t.c,t.r,t.nc,t.nr);t.wn=wn[t.wid]?.name||"";t.full=multi?`${t.wn} ${t.lab}`:t.lab});
   return ts}
 // Chevauchements : dalles rangées par cases de la taille de la plus grande dalle, comparées seulement entre voisines.
+// Destination d'un point à traiter : onglet + mur, dalle, port, liaison, appareil… (voir goMsg).
+const GO=(tab,o)=>Object.assign({tab},o||{});
 function overlaps(ts){const o=[];if(ts.length<2)return o;const cs=Math.max(1,...ts.map(t=>Math.max(t.w,t.h))),G=new Map(),seen=new Set();
   ts.forEach((t,n)=>{for(let i=Math.floor(t.x/cs);i<=Math.floor((t.x+t.w-1e-6)/cs);i++)for(let j=Math.floor(t.y/cs);j<=Math.floor((t.y+t.h-1e-6)/cs);j++){const k=i+","+j;if(!G.has(k))G.set(k,[]);G.get(k).push(n)}});
   G.forEach(a=>{for(let p=0;p<a.length;p++)for(let q=p+1;q<a.length;q++){const i=Math.min(a[p],a[q]),j=Math.max(a[p],a[q]),k=i+"_"+j;if(seen.has(k))continue;seen.add(k);
-    const A=ts[i],B=ts[j];if(A.x<B.x+B.w&&B.x<A.x+A.w&&A.y<B.y+B.h&&B.y<A.y+A.h)o.push([A.full,B.full])}});return o}
+    const A=ts[i],B=ts[j];if(A.x<B.x+B.w&&B.x<A.x+A.w&&A.y<B.y+B.h&&B.y<A.y+A.h)o.push(Object.assign([A.full,B.full],{a:A,b:B}))}});return o}
 
 /* ============ Ports & routage ============ */
 function orderTiles(ts,order,serp,corner){
@@ -1329,11 +1376,16 @@ function orderTiles(ts,order,serp,corner){
   const subRev=byCol?fromBottom:fromRight,out=[];
   gk.forEach((g,i)=>{const arr=groups[g].sort((a,b)=>a[sub]-b[sub]);const rev=serp?(i%2===0?subRev:!subRev):subRev;out.push(...(rev?arr.reverse():arr))});
   return out}
-function portCap(){const f=+S?.sig?.fps||60,b=+S?.sig?.bits||8;return Math.round(PORT_PX*(60/f)*(8/b))}
+// Pixels par port Ethernet : valeur de la fiche du contrôleur (à 60 Hz), ramenée à la fréquence choisie (proportionnelle, comme
+// les tableaux des fiches COEX). En 10 ou 12 bits : valeur de la fiche pour cette profondeur (colonne « A10s Pro / A8s Pro » si la
+// carte de réception de la dalle en est une), sinon la moitié de la valeur 8 bits (règle des fiches MCTRL et NovaPro).
+function portCap(c,T){const P=c?procById(c.model):null,f=+S?.sig?.fps||60,b=+S?.sig?.bits||8,p8=P?.port8||PORT_PX;let v=p8;
+  if(b>8){const pro=P?.port10pro&&T&&(P.proCards||/A10s\s*Pro|A8s\s*Pro/i).test(T.rv||"");v=b===10?(pro?P.port10pro:(P?.port10||Math.round(p8/2))):(P?.port12||P?.port10||Math.round(p8/2))}
+  return Math.round(v*60/f)}
 // Nombre de dalles qu'un port peut porter pour un type de dalle.
-const tilesPerPort=T=>Math.max(1,Math.floor(portCap()/(T.pxW*T.pxH)));
+const tilesPerPort=(T,c)=>Math.max(1,Math.floor(portCap(c,T)/(T.pxW*T.pxH)));
 const portKeys=c=>Array.from({length:Math.max(0,+c.ports||0)},(_,i)=>c.id+":"+i);
-function quickGroups(wt,w){const cap=portCap(),mx=+w.data.max||0,g=[];let cur=[],px=0;
+function quickGroups(wt,w){const cap=portCap(S.ctrls.find(k=>k.id===w.ctrl),wt[0]?.T),mx=+w.data.max||0,g=[];let cur=[],px=0;
   orderTiles(wt,w.data.order,w.data.serp,w.data.corner).forEach(t=>{const p=t.w*t.h;if(cur.length&&(px+p>cap||(mx&&cur.length>=mx))){g.push(cur);cur=[];px=0}cur.push(t.id);px+=p});
   if(cur.length)g.push(cur);return g}
 // Par contrôleur : les murs en manuel gardent leurs ports ; les murs en automatique prennent les ports libres suivants, dans l'ordre des murs.
@@ -1375,10 +1427,11 @@ function rigCalc(wt,w){const R=w.rig,msgs=[],pre=S.walls.length>1?w.name+" · ":
   const bumpers=[],bc=Math.max(1,+R.bumperCols||1);
   const mg=1+(+RU().rig||0)/100;for(let i=0;i<colRows.length;i+=bc){const g=colRows.slice(i,i+bc),tk=g.reduce((s,x)=>s+x.kg,0),load=tk*mg,kg=load+(+R.bumperKg||0);
     bumpers.push({i:bumpers.length,cols:g.map(x=>x.c),lab:g.map(x=>colName(x.c,wt[0].nc)).join(", "),tiles:g.reduce((s,x)=>s+x.n,0),tilesKg:tk,loadKg:load,kg,perPt:kg/Math.max(1,+R.points||1),missing:g.some(x=>x.missing)})}
-  bumpers.forEach(b=>{if(b.missing)return;
-    if(b.loadKg>+R.bumperWLL)msgs.push(["bad",`${pre}Bumper ${b.i+1} : ${b.loadKg.toFixed(0)} kg suspendus (marge comprise), au-dessus de la CMU du bumper (${R.bumperWLL} kg).`]);
-    if(b.perPt>+R.cmu)msgs.push(["bad",`${pre}Bumper ${b.i+1} : ${b.perPt.toFixed(0)} kg par point, au-dessus de la CMU par point (${R.cmu} kg).`])});
-  colRows.forEach(c=>{if(c.n>+R.maxRows)msgs.push(["bad",`${pre}Colonne ${colName(c.c,wt[0].nc)} : ${c.n} dalles suspendues, maximum ${R.maxRows}.`])});
+  // Un message par règle (et non par bumper ou par colonne) : « Bumpers 1, 2, 3 : … ».
+  const lst=(a,f)=>a.slice(0,8).map(f).join(", ")+(a.length>8?"…":""),ok=bumpers.filter(b=>!b.missing);
+  {const o=ok.filter(b=>b.loadKg>+R.bumperWLL);if(o.length)msgs.push(["bad",`${pre}${o.length>1?"Bumpers ":"Bumper "}${lst(o,b=>b.i+1)} : jusqu'à ${Math.max(...o.map(b=>b.loadKg)).toFixed(0)} kg suspendus (marge comprise), au-dessus de la CMU du bumper (${R.bumperWLL} kg).`,GO("rig",{wall:w.id})])}
+  {const o=ok.filter(b=>b.perPt>+R.cmu);if(o.length)msgs.push(["bad",`${pre}${o.length>1?"Bumpers ":"Bumper "}${lst(o,b=>b.i+1)} : jusqu'à ${Math.max(...o.map(b=>b.perPt)).toFixed(0)} kg par point, au-dessus de la CMU par point (${R.cmu} kg).`,GO("rig",{wall:w.id})])}
+  {const o=colRows.filter(c=>c.n>+R.maxRows);if(o.length)msgs.push(["bad",`${pre}${o.length>1?"Colonnes ":"Colonne "}${lst(o,c=>colName(c.c,wt[0].nc))} : jusqu'à ${Math.max(...o.map(c=>c.n))} dalles suspendues, maximum ${R.maxRows}.`,GO("rig",{wall:w.id})])}
   return{colRows,bumpers,msgs,total:bumpers.reduce((s,b)=>s+b.kg,0),missing:bumpers.some(b=>b.missing)}}
 
 // Matériel d'accroche d'un mur : bumpers, et par point d'accroche une élingue (spanset) ou un crochet, plus les manilles.
@@ -1394,9 +1447,9 @@ function analyse(){if(!S.syn||!S.power)normalize(S);
   Object.keys(S.chains).forEach(k=>{const i=k.lastIndexOf(":"),c=S.ctrls.find(x=>x.id===k.slice(0,i));if(!c||(c.ports!=null&&+k.slice(i+1)>=c.ports))delete S.chains[k]});
   const ts=labeled(),byId=Object.fromEntries(ts.map(t=>[t.id,t])),msgs=[],notes=[],cap=portCap(),multi=S.walls.length>1;
   const {chains,need,conflict,backups,rneed}=computeChains(ts);
-  let j=0;const portRows=[];S.ctrls.forEach(c=>portKeys(c).forEach((k,i)=>{const bk=backups[k],ids=chains[k]||bk?.ids||[],px=ids.reduce((s,id)=>s+(byId[id]?byId[id].w*byId[id].h:0),0);
+  let j=0;const portRows=[];S.ctrls.forEach(c=>portKeys(c).forEach((k,i)=>{const bk=backups[k],ids=chains[k]||bk?.ids||[],px=ids.reduce((s,id)=>s+(byId[id]?byId[id].w*byId[id].h:0),0),pc=portCap(c,byId[ids[0]]?.T);
     const wn=[...new Set(ids.map(id=>byId[id]?.wn))].join(" + ");
-    portRows.push({key:k,c,i,j:j++,ids,n:ids.length,px,over:px>cap,first:byId[ids[0]]?.full,last:byId[ids[ids.length-1]]?.full,label:`${c.name} P${i+1}`,wid:bk?bk.wid:byId[ids[0]]?.wid,wn,backup:!!bk,mainKey:bk?.main})}));
+    portRows.push({key:k,c,i,j:j++,ids,n:ids.length,px,cap:pc,over:px>pc,first:byId[ids[0]]?.full,last:byId[ids[ids.length-1]]?.full,label:`${c.name} P${i+1}`,wid:bk?bk.wid:byId[ids[0]]?.wid,wn,backup:!!bk,mainKey:bk?.main})}));
   portRows.forEach(r=>{if(!r.backup)return;const m=portRows.find(x=>x.key===r.mainKey);if(m){m.bkLabel=r.label;m.bkRow=r;r.color=m.j}});
   const used=portRows.filter(r=>r.n);
   const W={};S.walls.forEach(w=>{const wt=ts.filter(t=>t.wid===w.id),c=S.ctrls.find(k=>k.id===w.ctrl),pre=multi?w.name+" · ":"";
@@ -1404,36 +1457,45 @@ function analyse(){if(!S.syn||!S.power)normalize(S);
     const pw=ln.map(l=>{let mx=0,av=0,ok=true;l.forEach(id=>{const q=tplPower(byId[id].T);if(q.max==null)ok=false;mx+=q.max||0;av+=q.avg??0});return ok?{max:mx,avg:av,amp:ampOf(mx)}:null});
     const pwOk=pw.length&&pw.every(Boolean),pwr={links:pw,known:pwOk,max:pwOk?pw.reduce((a,x)=>a+x.max,0):null,avg:pwOk?pw.reduce((a,x)=>a+x.avg,0):null};
     if(pwOk)pw.forEach((x,i)=>{const b=+w.elec.breaker,lim=b*RU().fill/100,a=fA(x.amp);
-      if(x.amp>b)msgs.push(["bad",`${pre}L${i+1} : ${a} A en pointe, au-dessus de la protection de ${b} A. Réduis le nombre de dalles par liaison.`]);
-      else if(x.amp>lim+1e-9)msgs.push(["warn",`${pre}L${i+1} : ${a} A en pointe, au-delà de ${RU().fill} % de la protection (${fA(lim)} A) : pas assez de marge pour les pointes de puissance.`])});
-    {const M=elecMax(wt,w.elec);if(M.L)ln.forEach((l,i)=>{if(l.length>M.L)msgs.push(["bad",`${pre}L${i+1} : ${l.length} dalles sur la même ligne, la fiche de la dalle en autorise ${M.L} au maximum.`])})}
-    const tp=wt.length?tilesPerPort(wt[0].T):0;if(+w.data.max>tp&&w.data.live)msgs.push(["warn",`${pre}${w.data.max} dalles par port demandées : un port n'en porte que ${tp} de ce type, le câblage est limité à ${tp}.`]);
-    const rn=rneed[w.id];if(rn&&rn.n>rn.got)msgs.push(["bad",`${pre}Secours : ${rn.n} ports de secours nécessaires, ${rn.got} libre(s) sur ${rn.c.name}. Choisis un autre contrôleur de secours ou réduis le nombre de câbles.`]);
+      if(x.amp>b)msgs.push(["bad",`${pre}L${i+1} : ${a} A en pointe, au-dessus de la protection de ${b} A. Réduis le nombre de dalles par liaison.`,GO("elec",{wall:w.id,link:i})]);
+      else if(x.amp>lim+1e-9)msgs.push(["warn",`${pre}L${i+1} : ${a} A en pointe, au-delà de ${RU().fill} % de la protection (${fA(lim)} A) : pas assez de marge pour les pointes de puissance.`,GO("elec",{wall:w.id,link:i})])});
+    {const M=elecMax(wt,w.elec);if(M.L)ln.forEach((l,i)=>{if(l.length>M.L)msgs.push(["bad",`${pre}L${i+1} : ${l.length} dalles sur la même ligne, la fiche de la dalle en autorise ${M.L} au maximum.`,GO("elec",{wall:w.id,link:i})])})}
+    const tp=wt.length?tilesPerPort(wt[0].T,c):0;if(+w.data.max>tp&&w.data.live)msgs.push(["warn",`${pre}${w.data.max} dalles par port demandées : un port n'en porte que ${tp} de ce type, le câblage est limité à ${tp}.`,GO("data",{wall:w.id})]);
+    const rn=rneed[w.id];if(rn&&rn.n>rn.got)msgs.push(["bad",`${pre}Secours : ${rn.n} ports de secours nécessaires, ${rn.got} libre(s) sur ${rn.c.name}. Choisis un autre contrôleur de secours ou réduis le nombre de câbles.`,GO("data",{wall:w.id})]);
     W[w.id]={w,c,ts:wt,b:bounds(wt),ln,pwr,rig,ports:used.filter(r=>r.wid===w.id&&!r.backup),bks:used.filter(r=>r.wid===w.id&&r.backup),pre};
-    if(!wt.length)msgs.push(["bad",`${pre}Mur vide.`]);
-    wt.filter(t=>t.T.missing).forEach(t=>msgs.push(["bad",`${t.full} : type de dalle introuvable.`]));
-    const out=wt.filter(t=>t.x<0||t.y<0||t.x+t.w>c.cw||t.y+t.h>c.ch);if(out.length)msgs.push(["bad",`${pre}${out.length} dalle(s) en dehors du canvas de ${c.name} (${c.cw}×${c.ch}). Agrandis le canvas ou clique « Ajuster le canvas ».`]);
-    const nd=need[w.id];if(nd&&nd.n>nd.got)msgs.push(["bad",`${pre}${nd.n} port${nd.n>1?"s":""} data nécessaire${nd.n>1?"s":""}, ${nd.got} disponible${nd.got>1?"s":""} sur ${c.name}. Ajoute des ports ou un contrôleur.`]);
-    const as=new Set(Object.values(chains).flat()),un=wt.filter(t=>!as.has(t.id));if(un.length)msgs.push(["bad",`${pre}${un.length} dalle(s) sans câble data : ${un.slice(0,6).map(t=>t.lab).join(", ")}${un.length>6?"…":""}`]);
-    const la=new Set(ln.flat()),ue=wt.filter(t=>!la.has(t.id));if(ue.length)msgs.push(["bad",`${pre}${ue.length} dalle(s) sans alimentation électrique.`]);
+    if(!wt.length)msgs.push(["bad",`${pre}Mur vide.`,GO("mur",{wall:w.id})]);
+    wt.filter(t=>t.T.missing).forEach(t=>msgs.push(["bad",`${t.full} : type de dalle introuvable.`,GO("mur",{wall:w.id,tile:t.id})]));
+    const out=wt.filter(t=>t.x<0||t.y<0||t.x+t.w>c.cw||t.y+t.h>c.ch);if(out.length)msgs.push(["bad",`${pre}${out.length} dalle(s) en dehors du canvas de ${c.name} (${c.cw}×${c.ch}). Agrandis le canvas ou clique « Ajuster le canvas ».`,GO("mur",{wall:w.id,tile:out[0].id})]);
+    const nd=need[w.id];if(nd&&nd.n>nd.got)msgs.push(["bad",`${pre}${nd.n} port${nd.n>1?"s":""} data nécessaire${nd.n>1?"s":""}, ${nd.got} disponible${nd.got>1?"s":""} sur ${c.name}. Ajoute des ports ou un contrôleur.`,GO("gen",{ctrl:c.id})]);
+    const as=new Set(Object.values(chains).flat()),un=wt.filter(t=>!as.has(t.id));if(un.length)msgs.push(["bad",`${pre}${un.length} dalle(s) sans câble data : ${un.slice(0,6).map(t=>t.lab).join(", ")}${un.length>6?"…":""}`,GO("data",{wall:w.id,tile:un[0].id})]);
+    const la=new Set(ln.flat()),ue=wt.filter(t=>!la.has(t.id));if(ue.length)msgs.push(["bad",`${pre}${ue.length} dalle(s) sans alimentation électrique.`,GO("elec",{wall:w.id,tile:ue[0].id})]);
     rig.msgs.forEach(m=>msgs.push(m));});
   S.ctrls.forEach(c=>{const ts2=ts.filter(t=>S.walls.find(w=>w.id===t.wid)?.ctrl===c.id),ov=overlaps(ts2);
-    if(ov.length)msgs.push(["bad",`Dalles superposées sur ${c.name} : ${ov.slice(0,3).map(p=>p.join(" / ")).join(", ")}`]);
-    const usedBy=S.walls.filter(w=>w.ctrl===c.id);if(usedBy.length&&!(+c.ports>0))msgs.push(["bad",`${c.name} : indique le nombre de ports (onglet Général).`]);
-    const P=procById(c.model),px=portRows.filter(r=>r.c===c).reduce((s,r)=>s+r.px,0);
-    if(P?.totalPx&&px>P.totalPx)msgs.push(["warn",`${c.name} : ${fmt(px)} px pour une capacité ${P.name} estimée à ${fmt(P.totalPx)} px (valeur à confirmer sur la fiche).`]);
+    if(ov.length)msgs.push(["bad",`Dalles superposées sur ${c.name} : ${ov.slice(0,3).map(p=>p.join(" / ")).join(", ")}`,GO("mur",{wall:ov[0].a.wid,tile:ov[0].a.id})]);
+    const usedBy=S.walls.filter(w=>w.ctrl===c.id);if(usedBy.length&&!(+c.ports>0))msgs.push(["bad",`${c.name} : indique le nombre de ports (onglet Général).`,GO("gen",{ctrl:c.id})]);
+    const P=procById(c.model),px=portRows.filter(r=>r.c===c&&!r.backup).reduce((s,r)=>s+r.px,0);
+    if(P?.ports&&+c.ports>P.ports)msgs.push(["warn",`${c.name} : ${c.ports} ports saisis, la fiche du ${P.name} en donne ${P.ports} (${P.src.replace(/^Fiche/,"fiche")}).`,GO("gen",{ctrl:c.id})]);
+    if(P?.totalPx&&px>P.totalPx){if(P.capVerified)msgs.push(["bad",`${c.name} : ${fmt(px)} px à piloter, au-delà de la capacité de charge du ${P.name} : ${fmt(P.totalPx)} px${P.capText&&/[×(]/.test(P.capText)?` (${P.capText})`:""} d'après la ${(P.capSrc||P.src).replace(/^Fiche/,"fiche")}.`,GO("gen",{ctrl:c.id})]);
+      else notes.push(`${c.name} : ${fmt(px)} px à piloter ; capacité du ${P.name} non vérifiée sur sa fiche technique.`)}
+    {const b=bounds(ts2);if(P?.maxW&&b.w>P.maxW)msgs.push(["bad",`${c.name} : ${fmt(b.w)} px de large, au-delà des ${fmt(P.maxW)} px de sortie du ${P.name} (${P.src.replace(/^Fiche/,"fiche")}).`,GO("gen",{ctrl:c.id})]);
+     if(P?.maxH&&b.h>P.maxH)msgs.push(["bad",`${c.name} : ${fmt(b.h)} px de haut, au-delà des ${fmt(P.maxH)} px de sortie du ${P.name} (${P.src.replace(/^Fiche/,"fiche")}).`,GO("gen",{ctrl:c.id})]);
+     const bits=+S.sig.bits||8;if(usedBy.length&&bits>8&&(P?.no10||(bits===12&&P?.no12)))msgs.push(["bad",`${c.name} : le ${P.name} ne gère pas le ${bits} bits d'après sa fiche (${P.src.replace(/^Fiche/,"fiche")}).`,GO("data",{wall:usedBy[0].id})]);
+     if(usedBy.length&&P?.ports5g)notes.push(`${c.name} : ports Ethernet 5 Gbps du ${P.name}, à utiliser avec des cartes de réception 5G (CA50E, XA50 Pro).`)}
   });
-  used.filter(r=>r.over).forEach(r=>msgs.push(["bad",`${r.label} : ${fmt(r.px)} px, au-dessus des ${fmt(cap)} px qu'un port peut porter.`]));
-  conflict.forEach(k=>{const r=portRows.find(x=>x.key===k);msgs.push(["bad",`${r?.label||k} est utilisé par deux murs. Vide ce port et recâble.`])});
-  const all=Object.values(chains).flat();if(all.length!==new Set(all).size)msgs.push(["bad","Une dalle est câblée sur deux ports : vide les ports concernés et recâble."]);
-  const names=S.ctrls.map(c=>c.name);if(new Set(names).size!==names.length)msgs.push(["warn","Deux contrôleurs portent le même nom."]);
-  const ips=S.ctrls.map(c=>c.ip).filter(Boolean);if(new Set(ips).size!==ips.length)msgs.push(["warn","Deux contrôleurs ont la même adresse IP."]);
+  used.filter(r=>r.over).forEach(r=>msgs.push(["bad",`${r.label} : ${fmt(r.px)} px, au-dessus des ${fmt(r.cap)} px qu'un port de ${r.c.name} peut porter.`,GO("data",{wall:r.wid,port:r.key})]));
+  conflict.forEach(k=>{const r=portRows.find(x=>x.key===k);msgs.push(["bad",`${r?.label||k} est utilisé par deux murs. Vide ce port et recâble.`,GO("data",{wall:r?.wid,port:k})])});
+  const all=Object.values(chains).flat();if(all.length!==new Set(all).size){const d=all.find((x,i)=>all.indexOf(x)!==i);msgs.push(["bad",`La dalle ${byId[d]?.full||"?"} est câblée sur deux ports : vide les ports concernés et recâble.`,GO("data",{wall:byId[d]?.wid,tile:d})])}
+  const names=S.ctrls.map(c=>c.name);if(new Set(names).size!==names.length)msgs.push(["warn","Deux contrôleurs portent le même nom.",GO("gen")]);
+  const ips=S.ctrls.map(c=>c.ip).filter(Boolean);if(new Set(ips).size!==ips.length)msgs.push(["warn","Deux contrôleurs ont la même adresse IP.",GO("gen")]);
   const types=[...new Set(ts.map(t=>t.t))].map(id=>({T:tplById(id)||MISSING,n:ts.filter(t=>t.t===id).length}));
-  types.filter(x=>x.T.kg==null&&!x.T.missing).forEach(x=>msgs.push(["bad",`Poids inconnu pour « ${x.T.name} » : renseigne-le (Bibliothèques) pour calculer l'accroche.`]));
+  types.filter(x=>x.T.kg==null&&!x.T.missing).forEach(x=>msgs.push(["bad",`Poids inconnu pour « ${x.T.name} » : renseigne-le (Bibliothèques) pour calculer l'accroche.`,GO("mur",{wall:ts.find(t=>t.t===x.T.id)?.wid})]));
   types.filter(x=>!x.T.verified&&!x.T.missing).forEach(x=>notes.push(`Dalle « ${x.T.name} » : ${x.T.note||"données non vérifiées sur fiche"}.`));
-  notes.push(`Capacité d'un port : 650 000 px à 60 Hz / 8 bits, ramenée à ${+S.sig.fps||60} Hz / ${+S.sig.bits||8} bits : ${fmt(cap)} px.`);
+  S.ctrls.filter(ctrlUsed).forEach(c=>{const P=procById(c.model);notes.push(`${c.name} (${P?.name||"?"}) : ${fmt(portCap(c,ts.find(t=>S.walls.find(w=>w.id===t.wid)?.ctrl===c.id)?.T))} px par port à ${+S.sig.fps||60} Hz / ${+S.sig.bits||8} bits`+(P?.port8?` (${P.portSrc||P.src.replace(/^Fiche/,"fiche")} : ${fmt(P.port8)} px par port en 8 bits${P.family==="COEX"?" à 60 Hz":""})`:" (règle générale 650 000 px par port : modèle sans valeur sur sa fiche)")+".")});
   notes.push(`Électricité : courant = puissance ÷ (230 V × ${pctTxt(RU().fp)}), protections remplies à ${RU().fill} % au plus. Accroche : poids des dalles + ${RU().rig} % (câblage et accessoires).`);
   synCheck({W}).forEach(m=>msgs.push(m));const el=elCompute({W});el.msgs.forEach(m=>msgs.push(m));
+  // Messages en double : regroupés s'ils mènent au même endroit (« × 2 »), sinon numérotés (1/2, 2/2) pour pouvoir aller à chacun.
+  {const seen=new Map();msgs.forEach(m=>{const k=m[0]+"|"+m[1]+"|"+JSON.stringify(m[2]||null);if(seen.has(k))seen.get(k).n++;else seen.set(k,{m,n:1})});msgs.length=0;seen.forEach(({m,n})=>msgs.push(n>1?[m[0],`${m[1]} (× ${n})`,m[2]]:m));
+   const cnt={},idx={};msgs.forEach(m=>{const k=m[0]+"|"+m[1];cnt[k]=(cnt[k]||0)+1});msgs.forEach((m,i)=>{const k=m[0]+"|"+m[1];if(cnt[k]>1){idx[k]=(idx[k]||0)+1;msgs[i]=[m[0],`${m[1]} (${idx[k]}/${cnt[k]})`,m[2]]}})}
   const status=msgs.some(m=>m[0]==="bad")?"bad":msgs.some(m=>m[0]==="warn")?"warn":"ok";
   const total=Object.values(W).reduce((s,x)=>s+x.rig.total,0),kgKnown=!types.some(x=>x.T.kg==null);
   return{ts,byId,cap,chains,portRows,used,W,msgs,notes,status,types,total,kgKnown,el}}
@@ -1605,7 +1667,7 @@ async function buildPdf(){
   const mireDone=new Set();for(const w of wallsStageOrder()){const X0=A.W[w.id];if(!X0.ts.length)continue;
     if(on(`dataF:${w.id}`)){head(`${w.name} · Câblage data, vue face`);img(w.id,"data",false,`${w.name} · câblage data`)}
     if(on(`dataB:${w.id}`)){head(`${w.name} · Câblage data, vue arrière`);img(w.id,"data",true,`${w.name} · câblage data`)}
-    if(on(`ports:${w.id}`)){head(`${w.name} · Ports data`);table(["Port","Départ","Arrivée","Dalles","Pixels","Charge","Secours"],X0.ports.map(r=>[r.label,tileLab(A,r.ids[0]),tileLab(A,r.ids[r.ids.length-1]),r.n,fmt(r.px),`${Math.round(r.px/A.cap*100)} %${r.over?" (trop chargé)":""}`,r.bkLabel?`${r.bkLabel} (depuis ${tileLab(A,r.ids[r.ids.length-1])})`:"—"]))}
+    if(on(`ports:${w.id}`)){head(`${w.name} · Ports data`);table(["Port","Départ","Arrivée","Dalles","Pixels","Charge","Secours"],X0.ports.map(r=>[r.label,tileLab(A,r.ids[0]),tileLab(A,r.ids[r.ids.length-1]),r.n,fmt(r.px),`${Math.round(r.px/r.cap*100)} %${r.over?" (trop chargé)":""}`,r.bkLabel?`${r.bkLabel} (depuis ${tileLab(A,r.ids[r.ids.length-1])})`:"—"]))}
     if(on(`elec:${w.id}`)){const pw=tplPower(wallDims(w).T);head(`${w.name} · Liaisons électriques, vue arrière`);img(w.id,"elec",true,`${w.name} · liaisons électriques · par dalle : ${pw.max??"?"} W max / ${pw.avg??"?"} W moy. · protection ${w.elec.breaker} A par liaison`);
       head(`${w.name} · Liaisons électriques`);const P=X0.pwr;const y=table(["Liaison","Départ","Arrivée","Dalles","Max (W)","Moyenne (W)","Courant max (A)"],X0.ln.map((l,i)=>{const q=P.links[i];return[`L${i+1}`,tileLab(A,l[0]),tileLab(A,l[l.length-1]),l.length,q?fmt(q.max):"—",q?fmt(q.avg):"—",q?q.amp.toFixed(1):"—"]}));
       // Ligne de total en gras, puis un encadré de synthèse (pas de phrase).
@@ -1785,7 +1847,7 @@ const CORNERS=[["BL","En bas à gauche"],["BR","En bas à droite"],["TL","En hau
 // Après chaque mise à jour de l'écran, le champ qui avait le focus le retrouve (navigation au clavier).
 function render(){const ae=document.activeElement,fid=ae&&ae!==document.body&&ae.id?ae.id:null;let ss=null;try{ss=ae&&typeof ae.selectionStart==="number"?[ae.selectionStart,ae.selectionEnd]:null}catch(_){}
   render0();if(fid){const e=document.getElementById(fid);if(e&&e!==document.activeElement&&!e.disabled&&e.offsetParent){e.focus({preventScroll:true});if(ss)try{e.setSelectionRange(ss[0],ss[1])}catch(_){}}}}
-function render0(){
+function render0(){MSGT=[];
   const home=APP.screen==="home"||!S;document.body.classList.toggle("work",!home);$("#home").hidden=!home;$("#editor").hidden=home;$("#hdrEdit").hidden=home;$("#tabsWrap").hidden=home;
   $("#crumb").innerHTML=home?"préparation écran LED":`<b>${esc(S.project.name)}</b>${S.project.venue?" · "+esc(S.project.venue):""}`;
   if(home){renderHome();return}
@@ -1799,7 +1861,21 @@ function kpisWall(){const X0=A.W[S.ui.wall],w=W_(),d=wallDims(w);if(!X0)return""
   return`<div class="kpis"><div class="kpi"><span>Dalles</span><b>${X0.ts.length}</b></div><div class="kpi"><span>Taille (m)</span><b>${m2(d.wm)}×${m2(d.hm)}</b></div><div class="kpi"><span>Pixels</span><b>${X0.b.w} × ${X0.b.h}</b></div>
    <div class="kpi"><span>Contrôleur</span><b>${esc(X0.c.name)}</b></div><div class="kpi"><span>Ports data</span><b>${X0.ports.length}</b></div><div class="kpi"><span>Liaisons élec</span><b>${X0.ln.length}</b></div>
    <div class="kpi"><span>Suspendu</span><b>${X0.rig.missing?"? kg":X0.rig.total.toFixed(0)+" kg"}</b></div></div>`}
-function msgsHtml(list){return`<div class="msgs">${list.length?list.map(([k,t])=>`<div class="msg ${k}">${esc(t)}</div>`).join(""):`<div class="msg ok">Rien à signaler.</div>`}</div>`}
+// Points à traiter : un clic mène à l'endroit concerné (goMsg).
+let MSGT=[];
+function msgsHtml(list){return`<div class="msgs">${list.length?list.map(([k,t,g])=>{if(!g)return`<div class="msg ${k}">${esc(t)}</div>`;MSGT.push(g);
+  return`<button class="msg ${k} go" data-msg="${MSGT.length-1}" title="Aller au problème"><span>${esc(t)}</span><span class="goarr" aria-hidden="true">→</span></button>`}).join(""):`<div class="msg ok">Rien à signaler.</div>`}</div>`}
+function goMsg(g){if(!g||!S)return;if(g.wall&&S.walls.some(w=>w.id===g.wall))S.ui.wall=g.wall;S.ui.tab=g.tab;MSEL.clear();
+  if(g.tab==="syn"){S.ui.synMode=g.mode==="elec"?"elec":"video";SYN.msel.clear();let sel=g.sel||null;
+    if(!sel&&g.find){const n=DG().nodes(A).find(x=>x.label===g.find);if(n)sel={t:"n",id:n.id}}SYN.sel=sel}
+  if(g.port)S.ui.port=g.port;if(g.link!=null)S.ui.curLink=g.link;render();
+  // On amène à l'écran l'élément en cause (liaison ou appareil du synoptique, port, contrôleur, plan du mur), avec un contour bref ;
+  // la dalle en cause est mise en évidence sur le plan, comme au survol.
+  setTimeout(()=>{let el=null;const i=g.ctrl?S.ctrls.findIndex(c=>c.id===g.ctrl):-1;
+    if(g.tab==="syn")el=$("#synSel")||$("#synCv");else if(g.port)el=[...document.querySelectorAll("[data-port]")].find(e=>e.dataset.port===g.port);
+    else if(i>=0)el=$(`#kP_${i}`)?.closest("tr")||$(`#kM_${i}`)?.closest("tr");else if(g.tile||g.wall)el=$("#cv");
+    if(el){el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.remove("flash");void el.offsetWidth;el.classList.add("flash")}else window.scrollTo({top:0,behavior:"smooth"});
+    if(g.tile&&A?.byId[g.tile]&&$("#cv")){TIP=g.tile;drawCv()}},80)}
 const wallMsgs=()=>{const w=W_(),pre=S.walls.length>1?w.name+" · ":"";return A.msgs.filter(m=>S.walls.length<2||m[1].startsWith(pre)||m[1].startsWith(w.name+" ")||A.W[w.id]?.ts.some(t=>m[1].startsWith(t.full)))};
 function libList(){const q=norm(S.ui.q),m=t=>!q||norm(`${t.name} ${t.pxW}x${t.pxH} ${t.rv}`).includes(q),w=W_();
   const groups=[["recent",S.recent.map(tplById).filter(Boolean)],["stock",T_STOCK],["perso",uniq([...LIB.tpls,...(S.libs.tpls||[])])],["gen",T_GEN],["vmp",T_VMP]];
@@ -1851,7 +1927,7 @@ function renderSide(){const t=S.ui.tab,w=W_(),c=C_(),main=$("#main");let h="";ma
      :`<div class="hint" style="padding:0 2px">Maj + glisser sur le plan : sélectionne une zone de dalles pour choisir son sens de câblage. Ctrl + clic : ajoute ou retire une dalle.</div>`;
     h=selCard+`<div class="card"><h3>Contrôleur de ce mur</h3>${f("Contrôleur",sel("mCtrl",[...S.ctrls.map(k=>[k.id,`${k.name} (${procById(k.model)?.name||"?"})`]),["new","＋ Nouveau contrôleur"]],w.ctrl))}
       ${f("Modèle",sel("dkM",procOpts(c.model),c.model),true)}${f("Nom",`<input id="dkN" value="${esc(c.name)}">`)}${f("Adresse IP",`<input id="dkI" value="${esc(c.ip)}">`)}${P?.ports?f("Ports",`<b class="big">${c.ports}</b>`):f("Ports (modèle modulaire)",num("dkP",c.ports,1,0))}${f("Ports fibre (SFP)",num("dkF",ctrlSfp(c),1,0))}</div>
-     <div class="card"><h3>Signal</h3>${f("Fréquence",sel("sFps",[[30,"30 Hz"],[50,"50 Hz"],[60,"60 Hz"],[100,"100 Hz"],[120,"120 Hz"]],+S.sig.fps||60))}${f("Profondeur de couleur",sel("sBits",[[8,"8 bits"],[10,"10 bits"],[12,"12 bits"]],+S.sig.bits||8))}<div class="hint">Un port porte ${fmt(portCap())} px avec ces réglages (650 000 px à 60 Hz / 8 bits). Vaut pour tout le projet.</div></div><div class="card"><h3>Câblage automatique</h3>${f("Dalles par port (0 = le maximum)",num("dMax",w.data.max,1,0))}<div class="src">Avec cette dalle, un port porte au plus ${A.W[w.id]?.ts.length?tilesPerPort(A.W[w.id].ts[0].T):"—"} dalles.</div>
+     <div class="card"><h3>Signal</h3>${f("Fréquence",sel("sFps",[[30,"30 Hz"],[50,"50 Hz"],[60,"60 Hz"],[100,"100 Hz"],[120,"120 Hz"]],+S.sig.fps||60))}${f("Profondeur de couleur",sel("sBits",[[8,"8 bits"],[10,"10 bits"],[12,"12 bits"]],+S.sig.bits||8))}<div class="hint">Un port de ${esc(c.name)} porte ${fmt(portCap(c,wallDims(w).T))} px avec ces réglages${P?.port8?` (${esc(P.portSrc||"fiche "+P.name)} : ${fmt(P.port8)} px par port en 8 bits${P.family==="COEX"?" à 60 Hz":""})`:" (règle générale : 650 000 px par port)"}. Fréquence et profondeur valent pour tout le projet.</div></div><div class="card"><h3>Câblage automatique</h3>${f("Dalles par port (0 = le maximum)",num("dMax",w.data.max,1,0))}<div class="src">Avec cette dalle, un port porte au plus ${A.W[w.id]?.ts.length?tilesPerPort(A.W[w.id].ts[0].T,c):"—"} dalles.</div>
       <b style="font-size:13px">Sens du câble</b>${patternPicker("d",w.data)}
       ${f("Recâbler quand le mur change",`<input id="dLive" type="checkbox"${w.data.live?" checked":""}>`)}<div class="btns"><button class="primary" id="dQuick">Câbler ce mur</button></div>
       <div class="hint">Pour câbler à la main : choisis un port sous le plan, puis clique les dalles dans l'ordre du câble.</div></div>
@@ -1885,7 +1961,7 @@ function renderSide(){const t=S.ui.tab,w=W_(),c=C_(),main=$("#main");let h="";ma
   $("#side").innerHTML=h;document.querySelectorAll("#side [data-mixed]").forEach(x=>x.indeterminate=true)}
 function portBar(){const w=W_(),c=C_(),rows=A.portRows.filter(r=>r.c===c);
   return`<div class="ports"><div class="pg"><span class="pl">${esc(c.name)}${c.ip?" · "+esc(c.ip):""}</span>${rows.map(r=>{const other=r.n&&(r.wid!==w.id||r.backup),col=PORT_COLORS[(r.backup?r.color:r.j)%PORT_COLORS.length];
-    return`<button class="pb${S.ui.port===r.key?" sel":""}${r.over?" over":""}${other?" other":""}" data-port="${esc(r.key)}" style="border-left-color:${col};${r.backup?"border-left-style:dashed":""}" title="${esc(r.label)}${r.backup?" · secours de "+esc(A.portRows.find(x=>x.key===r.mainKey)?.label||""):other?" · utilisé par "+esc(r.wn):""}"><b>${r.i+1}</b><span>${r.backup?"secours":other?esc(r.wn).slice(0,10):`${r.n} dalle${r.n>1?"s":""}`}</span><span>${Math.round(r.px/A.cap*100)} %</span></button>`}).join("")||`<span class="hint">Indique le nombre de ports du contrôleur.</span>`}</div>
+    return`<button class="pb${S.ui.port===r.key?" sel":""}${r.over?" over":""}${other?" other":""}" data-port="${esc(r.key)}" style="border-left-color:${col};${r.backup?"border-left-style:dashed":""}" title="${esc(r.label)}${r.backup?" · secours de "+esc(A.portRows.find(x=>x.key===r.mainKey)?.label||""):other?" · utilisé par "+esc(r.wn):""}"><b>${r.i+1}</b><span>${r.backup?"secours":other?esc(r.wn).slice(0,10):`${r.n} dalle${r.n>1?"s":""}`}</span><span>${Math.round(r.px/r.cap*100)} %</span></button>`}).join("")||`<span class="hint">Indique le nombre de ports du contrôleur.</span>`}</div>
    <div class="btns"><button id="pClear">Vider le port choisi</button><button id="pClearAll">Vider les ports de ce mur</button></div></div>`}
 function renderStage(){const t=S.ui.tab,w=W_(),X0=A.W[w?.id];let h="";
   // Général : totaux du projet, puis 3 colonnes (projet / murs + contrôleurs / points à traiter).
@@ -1905,7 +1981,7 @@ function renderStage(){const t=S.ui.tab,w=W_(),X0=A.W[w?.id];let h="";
   // Onglets de travail : réglages à gauche (#side), plan au centre sur toute la hauteur, informations du mur à droite.
   else if(["mur","data","elec","rig"].includes(t)){let info="";
     if(t==="mur")info=msgsHtml(wallMsgs().filter(m=>/canvas|superposées|type de dalle|Poids|vide/i.test(m[1])));
-    if(t==="data")info=`<div class="card"><h3>Ports de ce mur</h3><div class="tblw"><table class="fit nw"><tr><th>Port</th><th>Trajet</th><th>Dalles</th><th>Charge</th></tr>${X0.ports.map(r=>`<tr><td><span class="sw" style="background:${PORT_COLORS[r.j%PORT_COLORS.length]}"></span>P${r.i+1}${r.bkLabel?` <span class="src" title="secours ${esc(r.bkLabel)}">↺ ${esc(r.bkLabel.replace(r.c.name+" ",""))}</span>`:""}</td><td class="mono">${tileLab(A,r.ids[0])} → ${tileLab(A,r.ids[r.ids.length-1])}</td><td>${r.n}</td><td style="color:var(--${r.over?"bad":"fg"})">${Math.round(r.px/A.cap*100)} %</td></tr>`).join("")}</table></div></div>`+msgsHtml(wallMsgs().filter(m=>/port|câble data|chargé|contrôleur|secours/i.test(m[1])));
+    if(t==="data")info=`<div class="card"><h3>Ports de ce mur</h3><div class="tblw"><table class="fit nw"><tr><th>Port</th><th>Trajet</th><th>Dalles</th><th>Charge</th></tr>${X0.ports.map(r=>`<tr><td><span class="sw" style="background:${PORT_COLORS[r.j%PORT_COLORS.length]}"></span>P${r.i+1}${r.bkLabel?` <span class="src" title="secours ${esc(r.bkLabel)}">↺ ${esc(r.bkLabel.replace(r.c.name+" ",""))}</span>`:""}</td><td class="mono">${tileLab(A,r.ids[0])} → ${tileLab(A,r.ids[r.ids.length-1])}</td><td>${r.n}</td><td style="color:var(--${r.over?"bad":"fg"})">${Math.round(r.px/r.cap*100)} %</td></tr>`).join("")}</table></div></div>`+msgsHtml(wallMsgs().filter(m=>/port|câble data|chargé|contrôleur|secours/i.test(m[1])));
     let top="";if(t==="elec"){const P=X0.pwr,kw=v=>v==null?"—":(v/1000).toLocaleString("fr-FR",{maximumFractionDigits:2})+" kW",amp=v=>v==null?"—":v.toFixed(1).replace(".",",")+" A";
       top=`<div class="kpi"><span>Puissance max</span><b>${kw(P.max)}</b></div><div class="kpi"><span>Puissance moyenne</span><b>${kw(P.avg)}</b></div><div class="kpi"><span>Courant (mono)</span><b>${amp(P.max==null?null:ampOf(P.max))}</b></div><div class="kpi"><span>Par phase (tri)</span><b>${amp(P.max==null?null:ampOf(P.max)/3)}</b></div>`;info=`
       ${P.known?"":`<div class="msg warn">Renseigne la puissance de la dalle (à gauche) pour calculer les charges.</div>`}${msgsHtml(wallMsgs().filter(m=>/alimentation|protection|même ligne/i.test(m[1])))}
@@ -2000,9 +2076,9 @@ function renderConfig(){const ct=APP.cfgTab||"me",q=norm(APP.cq||""),hid=LIB.hid
       ${gone.length?`<details><summary>Dalles retirées (${gone.length})</summary><div class="tblw"><table>${gone.map(t=>`<tr><td>${esc(t.name)}</td><td><button data-crest="${esc(t.id)}">Rétablir</button></td></tr>`).join("")}</table></div></details>`:""}
       <div class="hint">W max / W moy. : puissance par dalle utilisée pour les calculs électriques (enregistrée sur ce PC).</div></div><div class="cfgside">${libForms("tpl")}</div></div>`}
   else{const fam={};allProcs().filter(x=>!isHidden(x.id)&&(!q||norm(`${x.brand} ${x.name} ${x.family}`).includes(q))).forEach(x=>(fam[(x.brand||"Perso")+" · "+(x.family||"—")]??=[]).push(x));
-    const rows=Object.keys(fam).sort().map(k=>`<tr class="grp"><td colspan="6">${esc(k)} · ${fam[k].length}</td></tr>`+fam[k].sort((a,b)=>a.name.localeCompare(b.name,"fr",{numeric:true})).map(x=>`<tr><td>${esc(x.name)}</td><td>${esc(x.ports??"à saisir")}</td><td>${esc(x.sfp??"—")}</td><td>${fmt(x.totalPx)}</td><td class="src">${esc(x.sfpNote||"")}</td><td><button data-cdel="${esc(x.id)}">Supprimer</button></td></tr>`).join("")).join("");
+    const rows=Object.keys(fam).sort().map(k=>`<tr class="grp"><td colspan="9">${esc(k)} · ${fam[k].length}</td></tr>`+fam[k].sort((a,b)=>a.name.localeCompare(b.name,"fr",{numeric:true})).map(x=>`<tr><td>${esc(x.name)}</td><td>${esc(x.ports??"à saisir")}</td><td>${esc(x.sfp??"—")}</td><td title="${esc((x.capText||"")+(x.capSrc?" · "+x.capSrc:""))}">${x.totalPx?fmt(x.totalPx):"—"}${x.capSrc?"*":""}</td><td title="${esc(x.portSrc||"")}">${x.port8?fmt(x.port8):"—"}${x.portSrc?"*":""}</td><td>${x.maxW?fmt(x.maxW)+" × "+fmt(x.maxH):"—"}</td><td class="src">${esc(x.sfpNote||"")}${x.note?"<br>"+esc(x.note):""}</td><td class="src">${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.src.replace(/^Fiche NovaStar /,""))}</a>`:esc(x.src||"")}</td><td><button data-cdel="${esc(x.id)}">Supprimer</button></td></tr>`).join("")).join("");
     const gone=PROCS.filter(x=>hid.includes(x.id));
-    body=`<div class="cfggrid"><div class="card"><div class="tblw"><table><tr><th>Contrôleur</th><th>Ports</th><th>Ports fibre</th><th>Pixels max</th><th>Fibre</th><th></th></tr>${rows||`<tr><td colspan="6" class="src">Aucun contrôleur.</td></tr>`}</table></div>
+    body=`<div class="cfggrid"><div class="card"><div class="tblw"><table><tr><th>Contrôleur</th><th>Ports</th><th>Ports fibre</th><th>Capacité (px)</th><th>Par port (px, 8 bits)</th><th>Sortie max (px)</th><th>Fibre et remarques</th><th>Fiche technique</th><th></th></tr>${rows||`<tr><td colspan="9" class="src">Aucun contrôleur.</td></tr>`}</table></div><div class="hint">Valeurs relevées sur les fiches techniques NovaStar (lien dans la dernière colonne). * : valeur tirée de la page produit ou du manuel NovaStar ; survole le chiffre pour voir la source.</div>
       ${gone.length?`<details><summary>Contrôleurs retirés (${gone.length})</summary><div class="tblw"><table>${gone.map(x=>`<tr><td>${esc(x.name)}</td><td><button data-crest="${esc(x.id)}">Rétablir</button></td></tr>`).join("")}</table></div></details>`:""}</div><div class="cfgside">${libForms("ctrl")}</div></div>`}
   return`<div class="hhead"><h2>Configuration</h2><input id="cq" placeholder="Rechercher" value="${esc(APP.cq||"")}"></div><div class="btns">${tab("me","Technicien")}${tab("logos","Logos")}${tab("tpl","Dalles")}${tab("ctrl","Contrôleurs")}${tab("upd","Mises à jour")}</div>${body}
    <div class="hint">La bibliothèque est enregistrée sur ce PC et sert à tous les projets. Un élément retiré n'apparaît plus dans les listes ; un projet qui l'utilise déjà le garde.</div>`}
@@ -2082,7 +2158,7 @@ function wireSelection(){const w=W_(),c=C_(),pat=S.ui.selPat||{order:"rows",corn
   const first=w.data.live;if(first){const ids=new Set(X0.ts.map(t=>t.id));Object.keys(S.chains).forEach(k=>{S.chains[k]=S.chains[k].filter(i=>!ids.has(i));if(!S.chains[k].length)delete S.chains[k]});w.data.live=false}
   Object.keys(S.chains).forEach(k=>{S.chains[k]=S.chains[k].filter(i=>!MSEL.has(i));if(!S.chains[k].length)delete S.chains[k]});
   const rest=X0.ts.length-tiles.length;
-  const cap=tilesPerPort(tiles[0].T),mx=Math.min(cap,+S.ui.selMax>0?+S.ui.selMax:cap),order=orderTiles(tiles,pat.order,pat.serp,pat.corner),groups=[];
+  const cap=tilesPerPort(tiles[0].T,C_()),mx=Math.min(cap,+S.ui.selMax>0?+S.ui.selMax:cap),order=orderTiles(tiles,pat.order,pat.serp,pat.corner),groups=[];
   for(let i=0;i<order.length;i+=mx)groups.push(order.slice(i,i+mx).map(t=>t.id));
   const keys=portKeys(c),start=Math.max(0,keys.indexOf(S.ui.selPort)),busy=k=>!!S.chains[k]||A.portRows.some(r=>r.key===k&&r.n&&(r.backup||r.wid!==w.id));
   const free=keys.slice(start).concat(keys.slice(0,start)).filter(k=>!busy(k)),used=[];
@@ -2095,6 +2171,7 @@ function newCtrlFor(w){const old=S.ctrls.find(c=>c.id===w.ctrl),c=makeCtrl(S,old
 window.addEventListener("resize",()=>{if($("#cv"))drawCv();if($("#synCv"))paintSyn()});
 
 document.addEventListener("click",async ev=>{const b=ev.target.closest("button");if(!b)return;const id=b.id,d=b.dataset;
+  if(d.msg!=null){goMsg(MSGT[+d.msg]);return}
   // accueil
   if(d.popen){openProject(d.popen);return}
   if(d.pdup){const o=lsGet(PK(d.pdup)),e=projIndex().find(x=>x.id===d.pdup);if(o&&e){const nid=uid("p");o.pid=nid;o.project.name+=" (copie)";o.modified=Date.now();if(lsSet(PK(nid),o)){lsSet(IDX,[{...e,id:nid,name:o.project.name,modified:o.modified},...projIndex()]);render();toast("Projet dupliqué.")}}return}

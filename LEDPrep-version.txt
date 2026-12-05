@@ -1,7 +1,6 @@
-10.0
-sha256: 6a38d78830759079ccd0d073944c5f2b5fd0030bd31b2cd6855f57d15e0be49c
-Projets enregistrés en fichiers dans Documents\LEDPrep, avec sauvegardes, corbeille et Ctrl+Z.
-Calculs électriques : facteur de puissance 0,95, protections remplies à 80 % au plus, dalles max par ligne, contrôle par prise et par circuit.
-Accroche : poids des dalles + 10 % pour le câblage et les accessoires.
-Sécurité renforcée et mises à jour signées ; PDF plus lisible ; thème sombre par défaut.
-signature: MTiycljjIyrNzW6mgsrTMEW6hVhO1kRdWhOlqNPjVZ37EP9Ze+frr+tcRVCQUuVPxZ9M1mt4IRamHJcVKdl2CA==
+10.1
+sha256: 3716574554e3ed05f80a7f6c64cdb1e49b993e7ff9f8178c20521eca30a9681d
+Points à traiter cliquables : un clic mène au mur, à la dalle, au port, à l'appareil ou à la liaison concernés.
+Contrôleurs NovaStar : capacités relevées sur les fiches officielles, avec la version et le lien de chaque fiche (Configuration > Contrôleurs).
+Capacité d'un port selon le contrôleur, la fréquence, les 10 ou 12 bits et la carte de réception ; ports de secours exclus du total.
+signature: wJOfRCqOQNP72puyxCfuwpeY75YR1Zbm8nJu/tB7WwYPdITCBHE2DHTrvN7GZmsn9IcZy9VIATYHM1uhvgnLCw==
