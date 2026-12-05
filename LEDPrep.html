@@ -1,4 +1,5 @@
 <!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{margin:0;font-size:14px}[hidden]{display:none!important}img{max-width:100%}</style></head><body><title>LEDPrep</title>
+<script>/* Thème sombre par défaut ; clair au choix (bouton ◐), retenu sur ce PC. */try{document.documentElement.dataset.theme=localStorage.getItem("ledprep.theme")||"dark"}catch(e){document.documentElement.dataset.theme="dark"}</script>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="icon" type="image/png" href="data:image/png;base64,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">
 <style>
@@ -218,7 +219,6 @@ tr.grp td{background:var(--accent-soft);font-weight:700;font-size:12px;text-tran
 .cart{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .cart img{height:34px;max-width:110px;object-fit:contain;background:#fff;border-radius:4px;padding:2px}
 .wsinfo .card>button{width:100%}
-.prev-old{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
 .prev figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:8px;display:flex;flex-direction:column;gap:6px}
 .prev canvas{width:100%;height:auto;border:1px solid var(--line);background:#fff}
 .prev figcaption{font-size:12px;color:var(--muted)}
@@ -230,13 +230,15 @@ tr.grp td{background:var(--accent-soft);font-weight:700;font-size:12px;text-tran
 
 <div class="topbar">
 <header class="in">
-  <div class="brand"><img alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAABmJLR0QA/wD/AP+gvaeTAAAT30lEQVR4nO2da2wbV3bH/3c4JIekhg+JIinKkWTZkgw/YsdO4qCbbZLdItskux+23cDJZvN5u8U6LVKg2QWaJvsomgQogjy66PbbFsh2ky6CArtIEzRIFk2CTR3Xjp0otWRZtWyJD734GD6GHHJuP0gzkGzZ5h3OcEiZP0CASPHOHOqeuffcc889h8ACwuGw6Ha7/5BSegTAHgDjAPoBiAACADgr7rsNUAHkAEgAlgBMAzjHcdxJWZY/WF5elsy+ITHrQpFIJOp0Or9NKX0YwB0AeLOu3QUAUANwglL6b6qq/jKdTi+acdGmFWBwcPAuSulTAL7e7fSWUQPwG47jnp+fn//vZi5kWAHi8fhhAC8A+GozAnRpmncB/HUikThtpDGzAoyOjgZkWf4pgO8BcBi5aRfTqQP4mSAIT8/OzuZYGjIpwMDAwO0cx71OKR1lFrFLK7hECHlkYWHh9402aPgJjsfjTxBCXgcQNixeF6sJAHhcFMWMJEmfNNKgEQUg8Xj8WQDPdYf8jsAB4EFRFHslSXqnkQ9fDxKPx/8ZwJPmydelRRwVRTEuSdJvr/eh6ypAPB5/AcBx00Xr0iqOiKIoSJL07rU+cE0FiMfjTwD4iWWidWkVd4uiuHwtm2DLVUAsFruD47gPAbgsF69LK1AIIfdstTq4yic/Ojoa4DjujW7nbyuclNLXRkdHA1f+4aopwOPx/AOA+1smWpdWEarX6x5Jkt7e+OamKWDdvXuiu9zbttQJIbcvLCx8qr1x5RTwQrfztzUOSunzG9/QR4AdO3YcVVX1Y1vEagGjXh7uBqMQKiowW6pZLZJtqKp6ZyqV+gQbt29VVf2BrVJZyA939+CbAwJTmzeTZTw3U7RMJjvhOO6HAP4E2hQQjUYjAB6yWzCreCjK1vkA8PWoxxJZ2oRvRCKRKLQRgOf571BKnXZLZQaEEDgcDjidTjidzrXfDQSgOTkgFAqhXq+jVquhWq2iXq+DUmqF2K2G53n+GICXeQCglH7LbomageM4uN1uvdMJMSfSzeFwwOFwwOVywev1glKqK0OlUoGqqqbcxyYeBvAyHw6HRQC32y2NEVwuFwRBMLXTrwchRFcyn88HRVFQqVRQqVQ6cWS4KxwOi/x69G7HDP8cx8Hj8cDtdoPj7A0u1pTB6/VClmXIstxJowLvdDq/xFNKO+Lp1zpeEISWPO0scBwHr9erK0KpVOoIReA47nYewITdglwPQgg8Hg+8Xq/dojSEIAgQBAHlchnFYtsvIyf49UMbbYnT6URPTw8cjuackzUKOBkHjVqTU7o2TUmSBEVRmruYdUxwAKJ2S3ElhBCIoohAINB05wPA+zn23nw/3/RtwXEcAoEARFG03V7ZCkpphMTj8QyAoN3CaPA8D7/fb+o/jADYLQA9DepSoQ7MyICZdn29XockSajV2srFnCHxeFxplxM9Ho8HPp/PbjEspVAoQJZlu8XQqPHt0PmEEPh8PggCu8vWKJqTBwBqtVrLrPaenh7wPI9CodCS+90A3vbOx/o/xe12m35dbQ4OBAL6Ms3j8cDp3NrtoSgKyuUySqUSSqUScrkccrmc6cohCAI4jkM+b4Kh0SQkHo/b5sIihMDv91+zQ4zgcrkQi8XQ19eHQCCwyZZQVRWyLOt+/Xq9Dlzh8tU6R0Obu5eXl5FKpVCtVk2TVVEU5PN5W72ItiqA3++Hy9V86CEhBOFwGIODg+jt7dXfz+fzyGQyyGazKJVKKJfLDV1P8zuEQiGEQiGIoqj/bWVlBYlEAsvLy6Z0nKIoyOWYjvOZim0KYEbnE0IQi8UwNDSkG4+5XA7JZBJLS0umrb+dTicikQhisRgCgbW4ymKxiLm5OaTT6aYVoVqtQpIkW0YCWxTA5/PB42luvz0UCmF8fBw+nw+qqiKVSuHSpUsolUqmybkVXq8Xw8PDiEaj4DgOpVIJU1NTyGQyTV1XlmVbDMOWK0CzSz2n04mxsTHEYjEAwMLCAi5evIhKpWKilDdGEASMjIwgHo8DAFKpFM6fP9/UqGPHErGlCsDzPIJB4z6nYDCIffv26S7Wqakp2y1pURQxPj6OQCCASqWCyclJZLNZw9fLZrMtdRa1TAEIIQgGg4Zdu8PDwxgdXUtLcOHCBVy+fLlt9uAJIRgaGtLlm52dxdzcnKFrqaqKTCbTsu/WMgUQRdHwWn/Pnj2Ix+OQZRmTk5O2Ws3XQxRFHDhwAIIgIJlM4ty5c4Y6slKpQJJMTwi2JQ5RFJ+1+iYul8vQvM9xHPbv349YLIZ8Po9Tp05ZbuQ1Q7VaRTqdRigUQl9fH3p6egwtF3meh6IoLfFOWr5Fpbl5jbB371709/cjk8ng9OnT7bytqlOtVnHq1Cmsrq6iv78f+/btM3Sdjb4HK7FcATwej6F5f8+ePYhEIshkMjhz5ozutesE6vU6zp49i0wmg/7+fkxMsMfcaFFGVmOpAhj9EsPDw4jH48jn8/jss886IrzqSlRVxdmzZyFJEgYHBzE0NMR8DY/HY3kcgaVXN9L5wWAQo6OjkGUZZ86cabf9cybq9TrOnDkDWZaxa9cu3YvYKIQQy0cByxRAi9Vnwel06nPm5ORkR8z5N6JarWJychIAsG/fPuaNL6ujny27ssfjYY7eHRsbg9vtxoULF9p2qWeEXC6H2dlZCIKAsbExpraEEEvjJCxRAEII89MfDAb15d7ly5etEMtWLl26hHw+j1gshlAoxNTWyMPUKJYoAOuwRQjRLeWpqam28fCZCaVU/27j4+NMHUoIMWXbfCssUwAWYrEYfD4fFhYWWuYBswNJkpBMJuHz+RCNsgVjWxExBSsUgOM48AyRZpofnVJq2H/eSVy8eBGqqmJ4eJhpFHA6nZYYg6Zf0e12M32xcDgMn8+HZDLZTtGyliHLMtLpNHw+H8LhxtMuG7GrGsF0BWBd5gwODgLrRtLNgvZdBwYGmNqZGTupYaoCaMenG8XlcqG3txe5XK6tN3nMplgsIp/Po6+vj+mptuIYvKlh4Q6Hg0lALaonmUwaup/b7cJXv3LfpkDQVrKysoL33v8dKhX2SOFUKgW/349IJNLwslfLfmKmd9RUBWAdovr6+gAAS0tLzPdyu134+T+9irHdu5nbmsmxY9/Cd//s+8xKkE6nMTY2hnA4zOT3cLlc20MBHA4H/H6/4dOz9917z6bOP/7Ek6CU4q677sR3HnsUr732K/z+47V6Sq++8iLOz8zgpZf+EQDw+OPfxtE778Azz/4EKyurGB8fwxPH/xxv/cc7eOuttUSaP/7R34JSimeeXcuX/dBDD+CBP74fL7/yM0xPn0c43Idnn/kbjO3ejfvuvQdvv/OfTPIrioJisQi/3w+Hw9HwbqcZh2U3YvoU0Cjayd/V1VVD99KmD41Tpz9df39tfX3x0iWc/vQMsO6EKUhF/fWDD3wNAPD5518glU7r2RKTyZT+mapSBVVV/fXhw4cAAFPT0/j007Ob7n+lLI2yurqKoaEhiKLYcByh2QpgqhHIsk71+/3AehCkEdopS4hRWbTvzrJL2LYKwGoAatucHZBFwzK0lQ/Lli8hxFSHkGlXYhXK6/XqZ/VuVrRcQqx7/maOAqYpAOsw6PF4burO1yiXy8wKYOb0Z9sI4HQ6TT1p26nUajWmvROYrAC25AfQlMXM9eyrL78IEKB3fa/98cce1a19QgjGx3fj1VdeBAAM3XILAODHP3oaVUVBT08PAOChB7+mW/u9oV5QSvU2AwNrlv5f/sVxFAoFuE3anq3VarqDp9GlYFsqAItQmsabGex5220HN70eGroFQ0O36K99Ph9uO7T5M/v27d30OhaLXbWku7LN2O5dpsmM9bhBrM/rdihA+6Wu6tJSTFMAligebehvx9RprUaz6FnOPZgZMWVLD2hDP6vxsx3heR6U0s5XANb5XFEUy+LcOgme55mN4bZUAFahyuVyS9PCtSNaHmTWWIi2VADWEaBUKukZwG9WtIxkrApg5jlJ0xSAtZyKET/4dkM7Nc2iAJRSU5fPphqBLIJpJ3+aSRnT6WgHRFhOQZl9StpUBWARLp/Po16vM5+S2U4Eg0E9EWWjtLUCsFiz2hc3O1Nop+ByudDT04NcLsfUqW2tAKybO8vLywCASCRiphgdQSQSASEEKysrTO3M3kAzfQpgsQNSqRQopYZDqjqZWCwGSikWFxcbbsPqMGoEUxWAVcBqtYrV1VU9m/fNgs/ng9/vx8rKClOCS0VRTD84a7ormHWISiQSwHpaGBbaKX8Aa1yjli6G9TyEFfETpisAaxHFpaUlFItFxGIxJs/gf33wYVsUXZAkCR98+FHDnxcEAdFoFMViUbeBGoFSaokCmL4bo6oqs59/bm4Oe/fuxcjICM6dO9dQm+XlFXz3e8fx6LGHEY1d/6i132DKtfwNlmfpVBq//NUbWF5u3JDbuXMnOI7D3Nwc04NiVd5ASzKFut1upjx3hBAcPXoUXq8XJ0+eND3/70cfvGeo3Ze+/BVT5fD7/Thy5AiKxSJOnDjB1FaSJEsSYluyHVytVpm0m1KqP/lGcup1AmthaWuZQc6fP8/U1qrhH1YpAKW04eocGtlsFul0GqIoMhuEncDw8DD8fj+SySRzbQFZli1Lm2NZQIgRoaenp1GpVDA6OsqcU6+dCQaD2LlzJ2RZxszMDFNbIw8TC5YpgJFDH4qibMqptx0CRtxud1O5D62uSG5pTFa5XGbe789ms5idncWuXbtw8OBBnD59uunw8UQiCdZAWjNGXIfDgYMHD8LtdmNmZobZd2H1049W1AvQ6vWxMjExgcHBQT1ZdKflC3Y4HLj11lsRCoUwPz+P6elp5mto9QutxPKg0FKpZMh/PT09jcXFRYRCIRw6dMj0U7FW4nA4cODAAYRCISwtLRnq/Hq93pK0OS2JCjZyAphSii+++AKLi4sIBoM4fPhwR9gEbrcbR44cQW9vLxYXF3WbhpVWnZpuScWQer0Oh8PBHAau7Za5XC6Ew2FEo1Hk8/mWVwhrFL/fj0OHDsHr9WJ+ft5wyRhZli2f+zVaogBYt/CNZr5eWVmBqqoIh8MYGBgApdT2amFXMjIygr1794LneVy4cAGzs7OGrqOqakuLSLa0bJzD4WgqBMzv92P//v0QBAGSJGF6etr2XUFRFDExMQG/349KpYLPP/+8KZm2bdk4DUEQ9NO4RthYOJJSimQyiYsXL7Y814AgCNi5cydisRgIIUgmk5iZmekWjmwEM0rHBoNBTExMwOfz6Ypw+fJly40nn8+HoaEhveMLhQKmpqaaHolumtKxGs3UEdQghCASiWBkZGRT8eh0Oo10Om1axRGXy6UXj9aSW2nFo1OpVNPXb2WdwCvZVuXjBwYG0NfXB0LIWmq4QuGq8vE3Mq6041oby8f7fD79mqurq0gkEoaSW27FTVs+Huv/bLPDwt1uN6LRKPr6+hAIBDatOlRVRblcRq1WQ61W25Scged58Dx/VaUuVVWRzWaxsrKCdDpt6rasoijI5/O2FsiwVQE0zJgOtkLLRur3+3WXtMfjueaoU61WUS6XUSwWUS6XkcvlkM/nLXFD2znsb6QtFAAmGYYscBy3KTlDK/ca7DL4toIHULMrWdRGisUi6vV6U0tEFlRVtWWDyY6l3nWocQDaQxXXn4xsNttxO3+NUK/Xkc1m26nzAUBqKwXA+vnCbDbbtv5+I2iK3YZVUPMcgLTdUlyJ5g9nPTjZbqiqinw+j0Kh0Jal8AghixwA9s3qFqEoCjKZDIrFYlv+A68FpRSlUgmrq6vtng11igcwZbcUN6JcLqNSqcDj8UAQhLZKFb8RSqm+ldshdswUz3HcJ50grKqq+vpcEARLy6my0oEdD6z9T0+ScDgsulyuFQAdl6XB5XJBEARbIoUopajVapBlmfkgTJugKIrSSwAgHo9/BOAP7JbIKFqpeqfTCZ7nLctASimFoiioVquoVqsd9bRvwYeJROLLPNaswV9TSjtWATQff7lc1jNvu1wuOBwO/Yd1utByHWg/1WqVORNam/MGsF4uKRqNRhwOx3wnTgON4nA4wHEcCCGbfrDe2Rt/Wu0atoFarVbbsbi4mNYfi3g8/iaAb9orV5dWQAh5c2Fh4U+xMSyc47jnbJWqS8uo1+t6X+sKMD8/fwLAu7ZJ1aVVvJNKpT7RXmwylzmOe3J9d7DL9qRGCHlq4xubzlvl8/lFURT7ARxtuWhdLIdS+lIikfiXje9dtWAWBOFpAP/XUsm6WA4hZLZSqVx1COgqBZidnc2pqnoMQFvvYnRhQgHw2Orq6lXHqbY8clsoFBKiKGYAPNgS8bpYCiHk+wsLC/++1d+ueeZakqRPRFEUANxtqXRdLIVS+neJROKFa/39uofuJUl6TxTFOIAjlkjXxVIopT9PJpN/db3P3DDrgiRJv13P+XevmcJ1sZyXk8nkcQDX3bxoKO2GJEm/E0VxGcAfNdqmi21UCCHHE4nETxv5MNMW2cDAwBFCyOsAzK2f2sUs5gghjywsLHzcaAOmp7lQKCT7+/t/UavVvOt2Qbf0Z3tQI4S8LMvyscXFxQssDQ3HVA0ODh6ilD4P4H6j1+hiCm9zHPfU/Pz8WSONmw6q27Fjx52qqv4AwDfa4YTRTYJCCPmNqqp/n0wmTzZzIdOiKteDSh4B8PD6XsK2DS6xCQXAxwB+rarqv6ZSKVPOp1sSVtvf39/D8/zdHMfdTindA2ACQBhAAIC/u5K4JnUAeQA5QsgSpXSaEPK/qqr+j6qqH6TTadPTn/w/3mSoYg1d83cAAAAASUVORK5CYII="><h1>LEDPrep</h1><span class="ver" title="Version de LEDPrep">v9.8</span><span id="crumb">préparation écran LED</span></div>
+  <div class="brand"><img alt="" src="data:image/png;base64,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"><h1>LEDPrep</h1><span class="ver" title="Version de LEDPrep">v10.0</span><span id="crumb">préparation écran LED</span></div>
   <div class="row" id="hdrEdit" hidden>
     <span id="saved" class="hint"></span>
     <span id="status" class="badge bad" title="Points à traiter : voir l'onglet Export">À TRAITER</span>
+    <button id="bUndo" class="ghost" title="Annuler (Ctrl+Z)" aria-label="Annuler">↶</button><button id="bRedo" class="ghost" title="Rétablir (Ctrl+Y)" aria-label="Rétablir">↷</button>
     <button id="bHome">← Projets</button>
     <button id="bStore" class="primary">Enregistrer</button>
   </div>
+  <button id="bTheme" class="ghost" title="Thème clair / sombre" aria-label="Changer de thème" style="color:inherit">◐</button>
   <input id="fOpen" type="file" accept=".json,application/json" hidden>
 </header>
 <div class="in" id="tabsWrap" hidden><nav class="tabs" id="tabs"></nav></div>
@@ -251,7 +253,7 @@ tr.grp td{background:var(--accent-soft);font-weight:700;font-size:12px;text-tran
 </main>
 </div>
 </div>
-<div class="toast" id="toast"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 <datalist id="wallNames"><option value="Fond de scène"><option value="Jardin"><option value="Cour"><option value="Latéral jardin"><option value="Latéral cour"><option value="Avant-scène"><option value="Mur central"></datalist>
 <input id="fLogo" type="file" accept="image/*" hidden>
 
@@ -700,6 +702,9 @@ const PROCS=[
  PROCS.forEach(p=>{const v=F[p.name];p.sfp=v?v[0]:(p.ports==null?null:0);if(v)p.sfpNote=v[1]})}
 (p=>{p.src="Capture VMP de l'utilisateur : Port List 1 à 10 pour MX30_1 (nombre de ports).";p.note="Ports vérifiés, pixels max non vérifiés";p.portsVerified=true})(PROCS.find(p=>p.name==="MX30"));
 
+// Valeurs types des dalles extérieures (tableau de Thomas, déc. 2026) : puissance max / moyenne et dalles max par ligne.
+// 500×500 (P3.9 / P4.8) : 170 W / 50 W, 16 à 17 dalles. 500×1000 (P2.9 / P3.9 / P4.8) : 320–335 W / 100 W, 8 à 9 dalles. On garde la borne basse.
+const GEN_POWER=(p,w,h)=>w===500&&h===500&&[3.9,4.8].includes(p)?{wMax:170,wAvg:50,maxLine:16}:w===500&&h===1000&&[2.9,3.9,4.8].includes(p)?{wMax:335,wAvg:100,maxLine:8}:{};
 const T_GEN=[
  [1.2,600,337.5,480,270,8.5],[1.5,600,337.5,384,216,8.5],[1.9,500,500,256,256,8],[1.9,500,1000,256,512,13.5],
  [2.5,500,500,200,200,8],[2.5,640,480,256,192,7.5],[2.6,500,500,192,192,7.5],[2.6,500,1000,192,384,13],
@@ -707,17 +712,17 @@ const T_GEN=[
  [3.9,1000,1000,256,256,26],[4.8,500,500,104,104,7.5],[4.8,500,1000,104,208,13],[5.9,500,500,84,84,8],
  [6.9,500,1000,72,144,13],[10,960,960,96,96,30]
 ].map(([pitch,wmm,hmm,pxW,pxH,kg])=>({id:`g-${pitch}-${wmm}x${hmm}`,grp:"gen",name:`${pitch} mm pitch ${wmm}×${hmm}`,pitch,wmm,hmm,pxW,pxH,kg,rv:"",
-  src:"Gabarit générique LEDPrep",verified:false,note:"Poids indicatif : à remplacer par la fiche de la dalle réelle"}));
+  src:"Gabarit générique LEDPrep",verified:false,note:"Poids indicatif : à remplacer par la fiche de la dalle réelle",...GEN_POWER(pitch,wmm,hmm)}));
 // Modèles génériques de la bibliothèque VMP (pixels seulement ; mm déduits du pitch ; poids inconnu).
 const T_VMP=[[0.625,480,540],[0.78125,768,432],[0.9375,640,360],[1.0,256,256],[1.5,384,216],[2.5,200,200],[2.6,192,192],[3.9,128,128]]
  .map(([pitch,pxW,pxH])=>({id:`vmp-${pitch}-${pxW}x${pxH}`,grp:"vmp",name:`Générique ${pitch} – ${pxW}×${pxH}`,pitch,pxW,pxH,
   wmm:+(pitch*pxW).toFixed(1),hmm:+(pitch*pxH).toFixed(1),kg:null,rv:"A10s Pro",
   src:"Bibliothèque VMP (capture utilisateur) : pixels et carte. Dimensions mm déduites pitch × pixels.",verified:false,note:"Poids manquant"}));
 const T_STOCK=[
- {id:"likeled-p3.9-out-500x1000",grp:"stock",name:"P3.9 outdoor 500×1000 (LikeLED)",pitch:3.9,wmm:500,hmm:1000,pxW:128,pxH:256,kg:12.5,rv:"MRV208-1",wMax:350,wAvg:150,
+ {id:"likeled-p3.9-out-500x1000",grp:"stock",name:"P3.9 outdoor 500×1000 (LikeLED)",pitch:3.9,wmm:500,hmm:1000,pxW:128,pxH:256,kg:12.5,rv:"MRV208-1",wMax:350,wAvg:150,maxLine:8,
   src:"Fiche LikeLED « PROFORMA INVOICE For P3.9 outdoor Rental LED Display 500×1000mm » p.1 : « Dimension(W × H × D)(mm) 500x1000x70 », « Resolution(W × H) 128x256 », « Weight(Kg) 12.5 kg ». Carte Novastar MRV208-1. Max 700 W/m², moy. 300 W/m².",
   verified:true,note:""},
- {id:"likeled-p3.9-out-500x500",grp:"stock",name:"P3.9 outdoor 500×500 (LikeLED)",pitch:3.9,wmm:500,hmm:500,pxW:128,pxH:128,kg:7.5,rv:"MRV208-1",wMax:175,wAvg:75,
+ {id:"likeled-p3.9-out-500x500",grp:"stock",name:"P3.9 outdoor 500×500 (LikeLED)",pitch:3.9,wmm:500,hmm:500,pxW:128,pxH:128,kg:7.5,rv:"MRV208-1",wMax:175,wAvg:75,maxLine:16,
   src:"Même fiche LikeLED : format 500×500 cité dans la proforma, résolution déduite du pitch. Poids NON donné par la fiche (7,5 kg estimé).",verified:false,note:"Poids à peser"}];
 const TPLS=[...T_STOCK,...T_GEN,...T_VMP];
 const GRP_LABEL={recent:"Récents",stock:"Stock",perso:"Perso",gen:"Génériques LEDPrep",vmp:"Génériques VMP"};
@@ -777,7 +782,8 @@ function synCheck(A){const msgs=[],rows=synIpRows(),net=S.syn.net,mask=ip2n(net.
     if(seen[n])msgs.push(["bad",`Synoptique · ${r.name} et ${seen[n]} ont la même adresse IP (${r.ip}).`]);seen[n]=r.name;
     if(mask!=null&&ref!=null&&((n&mask)>>>0)!==((ref&mask)>>>0))msgs.push(["warn",`Synoptique · ${r.name} (${r.ip}) n'est pas dans le réseau ${net.base} / ${net.mask}.`])});
   const ids=new Set(synNodes().map(n=>n.id));
-  synEdges(A).forEach(l=>{if(l.auto)return;if(!ids.has(l.from)||!ids.has(l.to)){msgs.push(["warn","Synoptique · une liaison n'a pas de départ ou d'arrivée."]);return}
+  // Longueur max contrôlée aussi sur les départs automatiques du contrôleur vers le mur (RJ45 : 100 m).
+  synEdges(A).forEach(l=>{if(!l.auto&&(!ids.has(l.from)||!ids.has(l.to))){msgs.push(["warn","Synoptique · une liaison n'a pas de départ ou d'arrivée."]);return}
     const lim=SIG_LIM[l.signal];if(lim&&+l.len>lim[0])msgs.push(["warn",`Synoptique · ${synName(l.from)} → ${synName(l.to)} : ${l.len} m en ${sigLabel(l.signal)}, au-delà de ${lim[0]} m (${lim[1]}).`])});
   // CVT10 : 10 RJ45 utilisables derrière un appareil à 10 ou 20 ports, 8 seulement derrière un appareil à 8 ou 16 ports.
   synEdges(A).filter(l=>l.auto&&l.seg>0&&l.signal==="RJ45").forEach(l=>{const d=S.syn.devices.find(x=>x.id===l.from);if(!d||!/cvt\s?10/i.test(d.name+" "+(d.model||"")))return;
@@ -890,30 +896,30 @@ function synInspector(){if(SYN.msel.size>1)return`<div class="card" style="borde
   if(x.t==="l"){const l=synEdges(A).find(e=>e.id===x.id);if(!l)return"";
     if(l.auto){const k=l.akey,a=S.syn.auto[k]||{},via=(a.via||[]).filter(id=>S.syn.devices.some(d=>d.id===id)),devs=S.syn.devices.filter(d=>!via.includes(d.id));
       return box(`<div class="row" style="justify-content:space-between"><h3>${l.backup?"Secours":"Départs"} data · ${esc(synName(l.from))} → ${esc(synName(l.to))}${l.nseg>1?` (tronçon ${l.seg+1}/${l.nseg})`:""}</h3><button data-autodel="${esc(k)}">Supprimer la liaison automatique</button></div>
-      <div class="wgrid" style="grid-template-columns:repeat(auto-fit,minmax(170px,1fr))">${f("Signal",sel("",SIGNALS,l.signal).replace("<select ",`<select data-auto="${esc(k)}" data-seg="${l.seg}" data-k="sig" `),true)}
-       ${f("Quantité",`<input data-auto="${esc(k)}" data-seg="${l.seg}" data-k="qty" type="number" min="1" value="${l.qty}">`,true)}${f("Longueur (m)",`<input data-auto="${esc(k)}" data-seg="${l.seg}" data-k="len" type="number" min="0" value="${l.len??""}">`,true)}</div>
+      <div class="wgrid" style="grid-template-columns:repeat(auto-fit,minmax(170px,1fr))">${f("Signal",sel("",SIGNALS,l.signal).replace("<select ",`<select data-auto="${esc(k)}" data-seg="${esc(l.seg)}" data-k="sig" `),true)}
+       ${f("Quantité",`<input data-auto="${esc(k)}" data-seg="${esc(l.seg)}" data-k="qty" type="number" min="1" value="${esc(l.qty)}">`,true)}${f("Longueur (m)",`<input data-auto="${esc(k)}" data-seg="${esc(l.seg)}" data-k="len" type="number" min="0" value="${esc(l.len??"")}">`,true)}</div>
       ${(()=>{const C=S.ctrls.find(c=>c.id===k.replace(/^bk:/,"").split(">")[0]),P={sfp:ctrlSfp(C)};if(!P.sfp||!via.length||l.seg!==0)return"";
         return f(`Départ du contrôleur (${esc(C.name)} : ${P.sfp} port${P.sfp>1?"s":""} fibre${procById(C.model)?.sfpNote?" · "+procById(C.model).sfpNote:""})`,sel("",[["rj",`RJ45 (${l.sfp?"ports Ethernet":l.qty+" câbles"})`],["sfp","Fibre depuis un port SFP (LC)"]],autoSrc(k,a,via)).replace("<select ",`<select data-auto="${esc(k)}" data-seg="0" data-k="src" `))})()}
       <b style="font-size:13px">Parcours</b><div class="row" style="flex-wrap:wrap;gap:6px"><span class="pill">${esc(synName("ctrl:"+k.split(">")[0].replace(/^bk:/,"")))}</span>${via.map(id=>`→ <span class="pill">${esc(synName(id))} <button data-autovia="${esc(k)}|${id}" title="Retirer du parcours">✕</button></span>`).join("")} → <span class="pill">${esc(synName(l.akey.split(">")[1]?"wall:"+l.akey.split(">")[1]:""))}</span></div>
       <div class="row">${devs.length?sel("autoAddDev",devs.map(d=>[d.id,d.name]),devs[0].id)+`<button data-autoadd="${esc(k)}">＋ Faire passer par cet appareil</button>`:`<span class="src">Ajoute d'abord un appareil (ex. « ＋ CVT10 (régie) ») pour faire passer la liaison par lui.</span>`}</div>
       <div class="src">Le nombre de câbles RJ45 vient du câblage data du mur. Astuce : tire depuis le rond orange du contrôleur jusqu'au CVT10 pour faire passer les départs par lui, puis du CVT10 au suivant.</div>`)}
-    return box(`<div class="row" style="justify-content:space-between"><h3>Liaison</h3><button data-lnkdel="${l.id}">Supprimer la liaison</button></div><div class="wgrid" style="grid-template-columns:repeat(auto-fit,minmax(170px,1fr))">
-      ${f("De",sel("",opt,l.from).replace("<select ",`<select data-lnk="${l.id}" data-k="from" `),true)}${f("Vers",sel("",opt,l.to).replace("<select ",`<select data-lnk="${l.id}" data-k="to" `),true)}
-      ${f("Signal",sel("",SIGNALS,l.signal).replace("<select ",`<select data-lnk="${l.id}" data-k="signal" `),true)}${f("Quantité",`<input data-lnk="${l.id}" data-k="qty" type="number" min="1" value="${l.qty||1}">`,true)}
-      ${f("Longueur (m)",`<input data-lnk="${l.id}" data-k="len" type="number" min="0" value="${l.len??""}">`,true)}${f("Notes",`<input data-lnk="${l.id}" data-k="notes" value="${esc(l.notes||"")}">`,true)}</div>`)}
+    return box(`<div class="row" style="justify-content:space-between"><h3>Liaison</h3><button data-lnkdel="${esc(l.id)}">Supprimer la liaison</button></div><div class="wgrid" style="grid-template-columns:repeat(auto-fit,minmax(170px,1fr))">
+      ${f("De",sel("",opt,l.from).replace("<select ",`<select data-lnk="${esc(l.id)}" data-k="from" `),true)}${f("Vers",sel("",opt,l.to).replace("<select ",`<select data-lnk="${esc(l.id)}" data-k="to" `),true)}
+      ${f("Signal",sel("",SIGNALS,l.signal).replace("<select ",`<select data-lnk="${esc(l.id)}" data-k="signal" `),true)}${f("Quantité",`<input data-lnk="${esc(l.id)}" data-k="qty" type="number" min="1" value="${esc(l.qty||1)}">`,true)}
+      ${f("Longueur (m)",`<input data-lnk="${esc(l.id)}" data-k="len" type="number" min="0" value="${esc(l.len??"")}">`,true)}${f("Notes",`<input data-lnk="${esc(l.id)}" data-k="notes" value="${esc(l.notes||"")}">`,true)}</div>`)}
   const d=S.syn.devices.find(z=>z.id===x.id);
-  if(d)return box(`<div class="row" style="justify-content:space-between"><h3>Appareil</h3><button data-devdel="${d.id}">Supprimer l'appareil</button></div><div class="wgrid" style="grid-template-columns:repeat(auto-fit,minmax(170px,1fr))">
-    ${f("Type",sel("",SYN_TYPES.map(t=>[t[0],t[1]]),d.type).replace("<select ",`<select data-dev="${d.id}" data-k="type" `),true)}${f("Nom",`<input data-dev="${d.id}" data-k="name" value="${esc(d.name)}">`,true)}
-    ${f("Modèle",`<input data-dev="${d.id}" data-k="model" value="${esc(d.model||"")}">`,true)}${f("Zone",`<input data-dev="${d.id}" data-k="zone" list="synZones" value="${esc(d.zone||"")}">`,true)}
-    ${f("Adresse IP",`<input data-dev="${d.id}" data-k="ip" value="${esc(d.ip||"")}" style="font-family:var(--f-mono)">`,true)}</div>`);
-  if(x.id.startsWith("ctrl:")){const c=S.ctrls.find(k=>"ctrl:"+k.id===x.id);if(c)return box(`<h3>Contrôleur ${esc(c.name)}</h3><div class="row">${f("Adresse IP",`<input data-ctrlip="${c.id}" value="${esc(c.ip||"")}" style="font-family:var(--f-mono)">`)}</div><div class="src">Modèle, nom et canvas se règlent dans l'onglet Général.</div>`)}
+  if(d)return box(`<div class="row" style="justify-content:space-between"><h3>Appareil</h3><button data-devdel="${esc(d.id)}">Supprimer l'appareil</button></div><div class="wgrid" style="grid-template-columns:repeat(auto-fit,minmax(170px,1fr))">
+    ${f("Type",sel("",SYN_TYPES.map(t=>[t[0],t[1]]),d.type).replace("<select ",`<select data-dev="${esc(d.id)}" data-k="type" `),true)}${f("Nom",`<input data-dev="${esc(d.id)}" data-k="name" value="${esc(d.name)}">`,true)}
+    ${f("Modèle",`<input data-dev="${esc(d.id)}" data-k="model" value="${esc(d.model||"")}">`,true)}${f("Zone",`<input data-dev="${esc(d.id)}" data-k="zone" list="synZones" value="${esc(d.zone||"")}">`,true)}
+    ${f("Adresse IP",`<input data-dev="${esc(d.id)}" data-k="ip" value="${esc(d.ip||"")}" style="font-family:var(--f-mono)">`,true)}</div>`);
+  if(x.id.startsWith("ctrl:")){const c=S.ctrls.find(k=>"ctrl:"+k.id===x.id);if(c)return box(`<h3>Contrôleur ${esc(c.name)}</h3><div class="row">${f("Adresse IP",`<input data-ctrlip="${esc(c.id)}" value="${esc(c.ip||"")}" style="font-family:var(--f-mono)">`)}</div><div class="src">Modèle, nom et canvas se règlent dans l'onglet Général.</div>`)}
   if(x.id.startsWith("wall:")){const w=S.walls.find(k=>"wall:"+k.id===x.id);if(!w){SYN.sel=null;return""}const off=autoKeys().filter(z=>z.w===w&&S.syn.auto[z.k]?.off);const X=A.W[w.id],nm=X?.ports.length||0,nb=X?.bks.length||0,nd=synNodes().find(q=>q.id===x.id);if(w)return box(`<h3>Mur ${esc(w.name)}</h3>
       <div class="kpis"><div class="kpi"><span>Départs</span><b>${nm}</b></div><div class="kpi"><span>Secours</span><b>${nb}</b></div><div class="kpi"><span>RJ45 à câbler</span><b>${nm+nb}</b></div><div class="kpi"><span>Raccordés</span><b style="color:var(--${nd?.got===nm+nb?"ok":"warn"})">${nd?.got??0}/${nm+nb}</b></div></div>
       <div class="src">${esc(wallText(w))}. Le mur se règle dans l'onglet Écran.</div>${off.map(z=>`<div class="row"><span class="src">Liaison automatique ${z.k.startsWith("bk:")?"de secours ":""}supprimée.</span><button data-autoback="${esc(z.k)}">Rétablir</button></div>`).join("")}`)}
   return""}
 // Synoptique vidéo : ajout d'appareils et plan IP à gauche, schéma au centre, réglages et listes à droite.
 function synSide(){const ipRows=synIpRows();
-  return`<div class="card"><h3>Ajouter un appareil</h3><div class="addgrid">${SYN_PRESETS.map((p,i)=>`<button data-synadd="${i}">＋ ${esc(p[1])}</button>`).join("")}<button data-synadd="-1">＋ Autre</button></div>
+  return`<div class="card"><h3>Ajouter un appareil</h3><div class="addgrid">${SYN_PRESETS.map((p,i)=>`<button data-synadd="${esc(i)}">＋ ${esc(p[1])}</button>`).join("")}<button data-synadd="-1">＋ Autre</button></div>
     ${S.syn.devices.length?"":`<button id="synStarter" class="primary">Créer une chaîne type</button>`}<div class="hint">Le nouvel appareil se pose au centre de la vue. Tire depuis le rond orange d'une boîte vers une autre pour les relier.</div></div>
    <div class="card"><h3>Plan d'adressage IP</h3>${f("Réseau",`<input id="netBase" value="${esc(S.syn.net.base)}" style="font-family:var(--f-mono)">`)}${f("Masque",`<input id="netMask" value="${esc(S.syn.net.mask)}" style="font-family:var(--f-mono)">`)}
     <div class="tblw"><table class="fit"><tr><th>Appareil</th><th>Adresse IP</th></tr>${ipRows.map(r=>`<tr><td>${esc(r.name)}<div class="src">${esc(r.role)}</div></td><td class="mono">${esc(r.ip||"—")}</td></tr>`).join("")}</table></div></div>`}
@@ -921,7 +927,7 @@ const synToolbar=extra=>`<div class="syntb"><div class="btns"><button id="synZo"
 function synStage(){const A0=A,ed=synEdges(A0),cl=cableList(A0);
   const devRow=d=>`<tr><td>${esc(d.name)}<div class="src">${esc((SYN_TYPES.find(t=>t[0]===d.type)||["","Autre"])[1])}${d.zone?" · "+esc(d.zone):""}</div></td><td>${esc(d.model||"")}</td><td class="mono">${esc(d.ip||"—")}</td></tr>`;
   const lnkRow=l=>`<tr><td>${esc(synName(l.from))} → ${esc(synName(l.to))}</td><td>${esc(sigShort(l.signal))} ×${l.qty||1}</td><td>${l.len!=null&&l.len!==""?l.len+" m":"—"}</td></tr>`;
-  return`<datalist id="synZones">${SYN_ZONES.map(z=>`<option value="${z}">`).join("")}</datalist>${synToolbar()}
+  return`<datalist id="synZones">${SYN_ZONES.map(z=>`<option value="${esc(z)}">`).join("")}</datalist>${synToolbar()}
    <div class="ws"><div class="wsplan"><canvas class="cv" id="synCv"></canvas></div><div class="wsinfo">${synInspector()}${msgsHtml(A0.msgs.filter(m=>m[1].startsWith("Synoptique")))}
     <div class="card"><h3>Câbles à prévoir</h3><div class="tblw"><table class="fit"><tr><th>Type</th><th>Longueur</th><th>Qté</th></tr>${cl.map(c=>`<tr><td>${esc(c.signal)}</td><td>${c.len==null?"à définir":c.len+" m"}</td><td>${c.q}</td></tr>`).join("")||`<tr><td colspan="3" class="src">Aucune liaison.</td></tr>`}</table></div></div>
     <details class="card"><summary>Matériel (${S.syn.devices.length})</summary><div class="tblw"><table class="fit"><tr><th>Appareil</th><th>Modèle</th><th>IP</th></tr>${S.syn.devices.map(devRow).join("")}</table></div></details>
@@ -975,8 +981,8 @@ const elOuts=n=>n.kind==="src"?[{id:"in",type:n.conn,qty:1}]:n.outs||[];
 // Consommateurs : liaisons élec des murs (1 circuit chacune), contrôleurs et autres si une puissance est saisie.
 function elLoads(A){const E=elState(),L=[];
   S.walls.forEach(w=>{const X=A.W[w.id];if(!X)return;L.push({id:"wall:"+w.id,name:w.name,kind:"wall",cs:X.ln.map((l,i)=>{const q=X.pwr.links[i];return{id:`${w.id}:L${i}`,name:`${w.name} · L${i+1}`,w:q?q.max:null,amp:q?q.amp:null}})})});
-  S.ctrls.filter(ctrlUsed).forEach(c=>{const wv=+E.ctrlW[c.id];if(wv>0)L.push({id:"ctrl:"+c.id,name:c.name,kind:"ctrl",cs:[{id:"ctrl:"+c.id,name:c.name,w:wv,amp:wv/230}]})});
-  E.extra.forEach(x=>{if(+x.w>0)L.push({id:"x:"+x.id,name:x.name||"Consommateur",kind:"extra",cs:[{id:"x:"+x.id,name:x.name||"Consommateur",w:+x.w,amp:+x.w/230}]})});
+  S.ctrls.filter(ctrlUsed).forEach(c=>{const wv=+E.ctrlW[c.id];if(wv>0)L.push({id:"ctrl:"+c.id,name:c.name,kind:"ctrl",cs:[{id:"ctrl:"+c.id,name:c.name,w:wv,amp:ampOf(wv)}]})});
+  E.extra.forEach(x=>{if(+x.w>0)L.push({id:"x:"+x.id,name:x.name||"Consommateur",kind:"extra",cs:[{id:"x:"+x.id,name:x.name||"Consommateur",w:+x.w,amp:ampOf(+x.w)}]})});
   return L}
 // Calcul : circuits raccordés aux sorties, phases équilibrées par armoire, charges remontées jusqu'aux arrivées.
 function elCompute(A){const E=elState(),loads=elLoads(A),byL=Object.fromEntries(loads.map(l=>[l.id,l])),msgs=[],res={},conn={},nodeLoad={},C=[];
@@ -987,13 +993,13 @@ function elCompute(A){const E=elState(),loads=elLoads(A),byL=Object.fromEntries(
     const un=l.cs.length-i;if(un>0)msgs.push(["bad",`Élec · ${l.name} : ${un} circuit(s) non raccordé(s). Tire une liaison depuis une armoire.`])});
   // 2. charges par nœud (récursif), équilibrage des phases sur chaque armoire
   // Circuits sous un nœud (récursif) : base de la remontée des phases.
-  const cmemo={},cvis=new Set();
-  function circ(id){if(cmemo[id])return cmemo[id];if(cvis.has(id))return[];cvis.add(id);const out=[];
-    E.conns.filter(c=>c.from===id).forEach(c=>{if(elNode(c.to))out.push(...circ(c.to));else if(conn[c.id])conn[c.id].cs.forEach(ci=>out.push(ci))});cvis.delete(id);return cmemo[id]=out}
+  const cmemo={},cvis=new Set();let LOOP=false;
+  function circ(id){if(cmemo[id])return cmemo[id];if(cvis.has(id)){LOOP=true;return[]}cvis.add(id);const out=[];
+    E.conns.filter(c=>c.from===id).forEach(c=>{if(elNode(c.to))out.push(...circ(c.to));else if(conn[c.id])conn[c.id].cs.forEach(ci=>out.push(ci))});cvis.delete(id);return cmemo[id]=[...new Set(out)]}
   const visiting=new Set();
   // Une liaison mono vers un coffret (ex. 6 PC16 vers un fouet mâle) = autant de câbles que la quantité : les circuits en aval
   // sont répartis sur ces câbles, puis chaque câble est posé sur une phase de l'armoire, comme un départ PC16 normal.
-  function calc(id){if(nodeLoad[id])return nodeLoad[id];if(visiting.has(id))return{L1:0,L2:0,L3:0};visiting.add(id);const n=elNode(id),L={L1:0,L2:0,L3:0},mono=[];
+  function calc(id){if(nodeLoad[id])return nodeLoad[id];if(visiting.has(id)){LOOP=true;return{L1:0,L2:0,L3:0}}visiting.add(id);const n=elNode(id),L={L1:0,L2:0,L3:0},mono=[];
     E.conns.filter(c=>c.from===id).forEach(c=>{const tn=elNode(c.to);if(tn){const ch=calc(tn.id),og=elOuts(n).find(o=>o.id===c.out),t=og&&CT[og.type];
         conn[c.id]={cs:[],ph:{...ch},type:og?.type,feeder:true};
         if(t&&t.ph===1){const k=Math.max(1,+c.qty||1),bins=Array.from({length:k},()=>({amp:0,cs:[]}));
@@ -1009,6 +1015,8 @@ function elCompute(A){const E=elState(),loads=elLoads(A),byL=Object.fromEntries(
   E.nodes.forEach(n=>{nodeLoad[n.id]=sumPh(circ(n.id))});
   E.conns.forEach(c=>{const k=conn[c.id];if(k)k.ph=sumPh(elNode(c.to)?circ(c.to):k.cs)});
   // 3. contrôles
+  if(LOOP)msgs.push(["bad","Élec · le schéma contient une boucle (un coffret finit par s'alimenter lui-même) : retire la liaison en trop."]);
+  E.nodes.filter(n=>n.kind==="board").forEach(n=>{const fr=new Set(E.conns.filter(c=>c.to===n.id&&elNode(c.from)).map(c=>c.from));if(fr.size>1)msgs.push(["bad",`Élec · ${n.name} est alimenté par ${fr.size} coffrets différents : ses charges seraient comptées plusieurs fois. Garde une seule alimentation.`])});
   E.nodes.forEach(n=>{const L=nodeLoad[n.id],mx=Math.max(L.L1,L.L2,L.L3),t=CT[n.conn],fb=E.conns.filter(c=>c.to===n.id).flatMap(c=>conn[c.id]?.bins||[]),cap=t?(t.ph===1?(fb.length?Math.max(...fb.map(b=>b.amp)):L.L1+L.L2+L.L3):mx):0;
     if(t&&cap>(t.pp||t.a))msgs.push(["bad",`Élec · ${n.name} : ${fA(cap)} A ${t.ph===1?(fb.length>1?"sur une de ses entrées":"au total"):"sur une phase"}, au-dessus de son entrée ${t.l}.`]);
     if(n.kind==="board"){const feed=E.conns.filter(c=>c.to===n.id);if(!feed.length)msgs.push(["warn",`Élec · ${n.name} n'a pas d'alimentation : tire une liaison depuis une arrivée ou une armoire.`]);
@@ -1020,11 +1028,15 @@ function elCompute(A){const E=elState(),loads=elLoads(A),byL=Object.fromEntries(
       if(mx>4&&CT[n.conn]?.ph===3&&(+n.inQty||1)===1){const mn=Math.min(L.L1,L.L2,L.L3),one=Math.max(0,...circ(n.id).map(ci=>Cby[ci].amp||0));if((mx-mn)/mx>.3&&mx-mn>one*1.05)msgs.push(["warn",`Élec · ${n.name} : phases déséquilibrées (L1 ${fA(L.L1)} A, L2 ${fA(L.L2)} A, L3 ${fA(L.L3)} A).`])}}});
   E.conns.forEach(c=>{const k=conn[c.id];if(!k)return;const t=CT[k.type];if(!c.out||!t){msgs.push(["warn","Élec · une liaison n'a pas de prise de sortie choisie."]);return}
     if(k.feeder){const v=t.ph===1?(k.bins?Math.max(...k.bins.map(b=>b.amp)):k.ph.L1+k.ph.L2+k.ph.L3):Math.max(k.ph.L1,k.ph.L2,k.ph.L3);if(v>(t.pp||t.a))msgs.push(["bad",`Élec · liaison ${elNode(c.from)?.name} → ${elNode(c.to)?.name} : ${fA(v)} A sur une ${t.l}.`])}
-    else if(CT[k.type]&&!byL[c.to])msgs.push(["warn","Élec · une liaison de distribution n'arrive sur aucun consommateur."])});
+    else{if(!byL[c.to]){msgs.push(["warn","Élec · une liaison de distribution n'arrive sur aucun consommateur."]);return}
+      k.cs.forEach(ci=>{const q=Cby[ci];if(q&&q.amp!=null&&q.amp>t.a)msgs.push(["bad",`Élec · ${q.name} : ${fA(q.amp)} A sur une sortie ${t.l} (${t.a} A par circuit).`])});
+      const wl=byL[c.to];if(wl.kind==="wall"){const w=S.walls.find(x=>"wall:"+x.id===wl.id);if(w&&+w.elec.breaker>t.a)msgs.push(["warn",`Élec · ${w.name} : protection de ${w.elec.breaker} A choisie, mais raccordé sur ${t.l} (${t.a} A par circuit).`])}}});
   if(loads.some(l=>l.cs.length)&&!E.nodes.length)msgs.push(["warn","Élec · ajoute une arrivée et des armoires pour raccorder les murs."]);
   if(C.some(c=>c.amp==null))msgs.push(["warn","Élec · puissance de dalle manquante sur certains murs : renseigne-la (Liaisons élec) pour calculer les charges."]);
   const tot={L1:0,L2:0,L3:0};E.nodes.filter(n=>n.kind==="src").forEach(n=>["L1","L2","L3"].forEach(p=>tot[p]+=nodeLoad[n.id][p]));
-  return{C,res,conn,nodeLoad,loads,msgs,tot,W:C.reduce((s,c)=>s+(c.w||0),0)}}
+  // Neutre : somme vectorielle des trois phases (charges linéaires) ; les alimentations à découpage peuvent l'augmenter.
+  const kva=(tot.L1+tot.L2+tot.L3)*V_MONO/1000,neutral=Math.sqrt(Math.max(0,tot.L1**2+tot.L2**2+tot.L3**2-tot.L1*tot.L2-tot.L2*tot.L3-tot.L3*tot.L1));
+  return{C,res,conn,nodeLoad,loads,msgs,tot,kva,neutral,W:C.reduce((s,c)=>s+(c.w||0),0)}}
 // Adaptateur du schéma libre (mêmes outils que le synoptique vidéo : déplacer, relier, zoomer).
 const DGE={
   pos:()=>elState().pos,colW:340,view:()=>S.ui.elView||(S.ui.elView={z:1,px:0,py:0,fit:true}),canOut:n=>n.kind==="src"||n.kind==="board",
@@ -1057,32 +1069,32 @@ function elInspector(){const E=elState(),R=A.el,x=SYN.sel,box=c=>`<div class="ca
   if(SYN.msel.size>1)return box(`<h3>${SYN.msel.size} éléments sélectionnés</h3><div class="hint">Glisse l'un d'eux pour déplacer le groupe. Suppr efface les arrivées et armoires sélectionnées.</div>`);
   if(!x)return`<div class="hint" style="padding:4px 2px">Glisse une boîte pour la placer, glisse le fond pour te déplacer, molette pour zoomer. Tire depuis le rond orange d'une arrivée ou d'une armoire jusqu'à une armoire ou un mur pour le raccorder. Clique une boîte ou une liaison pour la régler.</div>`;
   if(x.t==="l"){const c=E.conns.find(z=>z.id===x.id);if(!c)return"";const from=elNode(c.from),outs=from?elOuts(from):[],k=R.conn[c.id];
-    return box(`<div class="row" style="justify-content:space-between"><h3>Liaison ${esc(from?.name||"?")} → ${esc(elNode(c.to)?.name||A.el.loads.find(l=>l.id===c.to)?.name||"?")}</h3><button data-econdel="${c.id}">Supprimer la liaison</button></div>
-      <div class="wgrid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">${f("Prise de sortie",sel("",[["","—"],...outs.map(o=>[o.id,`${CT[o.type].l} (${o.qty} dispo.)`])],c.out||"").replace("<select ",`<select data-econ="${c.id}" data-k="out" `),true)}
-      ${f("Nombre de câbles (prises utilisées)",`<input data-econ="${c.id}" data-k="qty" type="number" min="1" value="${c.qty||1}">`,true)}
-      ${f("Longueur (m) — rallonges : 25+10",`<input data-econ="${c.id}" data-k="len" value="${esc(c.len??"")}" placeholder="ex. 25 ou 25+10">`,true)}${f("Note",`<input data-econ="${c.id}" data-k="note" value="${esc(c.note||"")}">`,true)}</div>
+    return box(`<div class="row" style="justify-content:space-between"><h3>Liaison ${esc(from?.name||"?")} → ${esc(elNode(c.to)?.name||A.el.loads.find(l=>l.id===c.to)?.name||"?")}</h3><button data-econdel="${esc(c.id)}">Supprimer la liaison</button></div>
+      <div class="wgrid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">${f("Prise de sortie",sel("",[["","—"],...outs.map(o=>[o.id,`${CT[o.type].l} (${o.qty} dispo.)`])],c.out||"").replace("<select ",`<select data-econ="${esc(c.id)}" data-k="out" `),true)}
+      ${f("Nombre de câbles (prises utilisées)",`<input data-econ="${esc(c.id)}" data-k="qty" type="number" min="1" value="${esc(c.qty||1)}">`,true)}
+      ${f("Longueur (m) — rallonges : 25+10",`<input data-econ="${esc(c.id)}" data-k="len" value="${esc(c.len??"")}" placeholder="ex. 25 ou 25+10">`,true)}${f("Note",`<input data-econ="${esc(c.id)}" data-k="note" value="${esc(c.note||"")}">`,true)}</div>
       ${k?`<div class="src">${k.cs?.length?`${k.cs.length} circuit(s) : `+k.cs.map(i=>`${esc(R.C.find(q=>q.id===i)?.name||"")} (${R.res[i]?.ph||"—"})`).join(", ")+" · ":""}L1 ${fA(k.ph.L1)} A · L2 ${fA(k.ph.L2)} A · L3 ${fA(k.ph.L3)} A</div>`:""}`)}
   const n=elNode(x.id);
-  if(n?.kind==="src")return box(`<div class="row" style="justify-content:space-between"><h3>Arrivée</h3><button data-enodel="${n.id}">Supprimer</button></div><div class="wgrid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
-    ${f("Nom",`<input data-en="${n.id}" data-k="name" value="${esc(n.name)}">`,true)}${f("Prise",sel("",CT_FEED.map(k=>[k,CT[k].l]),n.conn).replace("<select ",`<select data-en="${n.id}" data-k="conn" `),true)}</div>`);
-  if(n?.kind==="board"){const L=R.nodeLoad[n.id];return box(`<div class="row" style="justify-content:space-between"><h3>${formName(n.form)}</h3><button data-enodel="${n.id}">Supprimer</button></div>
-    <div class="wgrid" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))">${f("Nom",`<input data-en="${n.id}" data-k="name" value="${esc(n.name)}">`,true)}${f("Forme",sel("",EL_FORMS,n.form).replace("<select ",`<select data-en="${n.id}" data-k="form" `),true)}${f("Entrée",sel("",CT_ALL.map(k=>[k,CT[k].l]),n.conn).replace("<select ",`<select data-en="${n.id}" data-k="conn" `),true)}${f("Nombre d'entrées",`<input data-en="${n.id}" data-k="inQty" type="number" min="1" value="${n.inQty||1}">`,true)}</div>
+  if(n?.kind==="src")return box(`<div class="row" style="justify-content:space-between"><h3>Arrivée</h3><button data-enodel="${esc(n.id)}">Supprimer</button></div><div class="wgrid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
+    ${f("Nom",`<input data-en="${esc(n.id)}" data-k="name" value="${esc(n.name)}">`,true)}${f("Prise",sel("",CT_FEED.map(k=>[k,CT[k].l]),n.conn).replace("<select ",`<select data-en="${esc(n.id)}" data-k="conn" `),true)}</div>`);
+  if(n?.kind==="board"){const L=R.nodeLoad[n.id];return box(`<div class="row" style="justify-content:space-between"><h3>${formName(n.form)}</h3><button data-enodel="${esc(n.id)}">Supprimer</button></div>
+    <div class="wgrid" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))">${f("Nom",`<input data-en="${esc(n.id)}" data-k="name" value="${esc(n.name)}">`,true)}${f("Forme",sel("",EL_FORMS,n.form).replace("<select ",`<select data-en="${esc(n.id)}" data-k="form" `),true)}${f("Entrée",sel("",CT_ALL.map(k=>[k,CT[k].l]),n.conn).replace("<select ",`<select data-en="${esc(n.id)}" data-k="conn" `),true)}${f("Nombre d'entrées",`<input data-en="${esc(n.id)}" data-k="inQty" type="number" min="1" value="${esc(n.inQty||1)}">`,true)}</div>
     <b style="font-size:13px">Sorties</b>${n.outs.map(o=>{const used=E.conns.filter(c=>c.from===n.id&&c.out===o.id).reduce((s,c)=>s+Math.max(1,+c.qty||1),0);
-      return`<div class="row" style="flex-wrap:nowrap">${sel("",CT_ALL.map(k=>[k,CT[k].l]),o.type).replace("<select ",`<select data-eo="${n.id}|${o.id}" data-k="type" `)}<input data-eo="${n.id}|${o.id}" data-k="qty" type="number" min="1" value="${o.qty}" style="width:70px"><span class="src" style="white-space:nowrap">${used} utilisée${used>1?"s":""}</span><button data-eodel="${n.id}|${o.id}">✕</button></div>`}).join("")}
-    <div class="btns"><button data-eoadd="${n.id}">＋ Sortie</button></div><div class="src">Charge : L1 ${fA(L.L1)} A · L2 ${fA(L.L2)} A · L3 ${fA(L.L3)} A</div>`)}
+      return`<div class="row" style="flex-wrap:nowrap">${sel("",CT_ALL.map(k=>[k,CT[k].l]),o.type).replace("<select ",`<select data-eo="${esc(n.id)}|${o.id}" data-k="type" `)}<input data-eo="${esc(n.id)}|${o.id}" data-k="qty" type="number" min="1" value="${esc(o.qty)}" style="width:70px"><span class="src" style="white-space:nowrap">${used} utilisée${used>1?"s":""}</span><button data-eodel="${esc(n.id)}|${o.id}">✕</button></div>`}).join("")}
+    <div class="btns"><button data-eoadd="${esc(n.id)}">＋ Sortie</button></div><div class="src">Charge : L1 ${fA(L.L1)} A · L2 ${fA(L.L2)} A · L3 ${fA(L.L3)} A</div>`)}
   if(x.id.startsWith("wall:")){const l=R.loads.find(z=>z.id===x.id);if(!l)return"";return box(`<h3>${esc(l.name)}</h3><div class="tblw"><table><tr><th>Circuit</th><th>Puissance</th><th>Armoire</th><th>Phase</th></tr>${l.cs.map(c=>{const r=R.res[c.id];return`<tr><td>${esc(c.name)}</td><td>${c.w==null?"—":fmt(c.w)+" W"}</td><td>${esc(elNode(r?.board)?.name||"non raccordé")}</td><td>${r?.ph||"—"}</td></tr>`}).join("")}</table></div>`)}
-  if(x.id.startsWith("ctrl:")){const id=x.id.slice(5),c=S.ctrls.find(k=>k.id===id);return box(`<h3>${esc(c?.name||"")}</h3>${f("Puissance (W)",`<input data-elc="${id}" type="number" min="0" value="${E.ctrlW[id]??""}">`)}`)}
-  if(x.id.startsWith("x:")){const id=x.id.slice(2),z=E.extra.find(k=>k.id===id);if(z)return box(`<div class="row" style="justify-content:space-between"><h3>Consommateur</h3><button data-elxdel="${id}">Supprimer</button></div>${f("Nom",`<input data-elx="${id}" data-k="name" value="${esc(z.name)}">`)}${f("Puissance (W)",`<input data-elx="${id}" data-k="w" type="number" min="0" value="${z.w??""}">`)}`)}
+  if(x.id.startsWith("ctrl:")){const id=x.id.slice(5),c=S.ctrls.find(k=>k.id===id);return box(`<h3>${esc(c?.name||"")}</h3>${f("Puissance (W)",`<input data-elc="${esc(id)}" type="number" min="0" value="${esc(E.ctrlW[id]??"")}">`)}`)}
+  if(x.id.startsWith("x:")){const id=x.id.slice(2),z=E.extra.find(k=>k.id===id);if(z)return box(`<div class="row" style="justify-content:space-between"><h3>Consommateur</h3><button data-elxdel="${esc(id)}">Supprimer</button></div>${f("Nom",`<input data-elx="${esc(id)}" data-k="name" value="${esc(z.name)}">`)}${f("Puissance (W)",`<input data-elx="${esc(id)}" data-k="w" type="number" min="0" value="${esc(z.w??"")}">`)}`)}
   return""}
 // Synoptique électrique : ajouts à gauche, puissance et schéma au centre, réglages, matériel et répartition à droite.
 function elSide(){const E=elState();
   return`<div class="card"><h3>Ajouter</h3><div class="addgrid"><button id="elSrcAdd">＋ Arrivée</button><button id="elBoardAdd">＋ Coffret vide</button><button id="elXAdd">＋ Consommateur</button></div>
     <b style="font-size:13px">Coffret, fouet ou boîtier type</b>${sel("elTpl",EL_TPL.map((t,i)=>[i,t[0]]),S.ui.elTpl||0)}<button id="elTplAdd">＋ Ajouter ce modèle</button>
     <button id="elAutoWire">Raccorder les murs automatiquement</button></div>
-   <div class="card"><h3>Contrôleurs (puissance)</h3>${S.ctrls.filter(ctrlUsed).map(c=>f(esc(c.name),`<input data-elc="${c.id}" type="number" min="0" value="${E.ctrlW[c.id]??""}" placeholder="W">`)).join("")}</div>
+   <div class="card"><h3>Contrôleurs (puissance)</h3>${S.ctrls.filter(ctrlUsed).map(c=>f(esc(c.name),`<input data-elc="${esc(c.id)}" type="number" min="0" value="${esc(E.ctrlW[c.id]??"")}" placeholder="W">`)).join("")}</div>
    <div class="hint">Couleurs : orange = alimentation d'armoire (P17), bleu = Harting, violet = Socapex, gris pointillé = PC16 / P17 16 A. Phases : L1 marron, L2 noir, L3 gris. Un fouet ou un boîtier est un coffret comme un autre : forme, entrées et sorties se règlent à droite quand il est sélectionné.</div>`}
 function elStage(){const E=elState(),R=A.el,M=elMaterial();
-  return`<div class="kpis"><div class="kpi"><span>Puissance max</span><b>${(R.W/1000).toLocaleString("fr-FR",{maximumFractionDigits:2})} kW</b></div>${["L1","L2","L3"].map(p=>`<div class="kpi"><span>Arrivées ${p}</span><b>${fA(R.tot[p])} A</b></div>`).join("")}<div class="kpi"><span>Circuits raccordés</span><b>${R.C.filter(c=>R.res[c.id]).length}/${R.C.length}</b></div><div class="kpi"><span>Coffrets</span><b>${E.nodes.filter(n=>n.kind==="board").length}</b></div></div>
+  return`<div class="kpis"><div class="kpi"><span>Puissance max</span><b>${(R.W/1000).toLocaleString("fr-FR",{maximumFractionDigits:2})} kW</b></div>${["L1","L2","L3"].map(p=>`<div class="kpi"><span>Arrivées ${p}</span><b>${fA(R.tot[p])} A</b></div>`).join("")}<div class="kpi"><span>Puissance apparente</span><b>${(R.kva||0).toLocaleString("fr-FR",{maximumFractionDigits:1})} kVA</b></div><div class="kpi" title="Somme vectorielle des phases. Les alimentations de dalles à découpage peuvent l'augmenter : prévois un neutre au moins égal à la phase."><span>Neutre estimé</span><b>${fA(R.neutral)} A</b></div><div class="kpi"><span>Circuits raccordés</span><b>${R.C.filter(c=>R.res[c.id]).length}/${R.C.length}</b></div><div class="kpi"><span>Coffrets</span><b>${E.nodes.filter(n=>n.kind==="board").length}</b></div></div>
    ${synToolbar()}
    <div class="ws"><div class="wsplan"><canvas class="cv" id="synCv"></canvas></div><div class="wsinfo">${elInspector()}${msgsHtml(A.msgs.filter(m=>m[1].startsWith("Élec")))}
     <div class="card"><h3>Coffrets à prévoir</h3><div class="tblw"><table class="fit"><tr><th>Coffret</th><th>Qté</th></tr>${M.boxes.map(b=>`<tr><td>${esc(b.name)}</td><td>${b.q}</td></tr>`).join("")||`<tr><td colspan="2" class="src">Aucun coffret.</td></tr>`}</table></div></div>
@@ -1124,16 +1136,75 @@ const slug=s=>(s||"projet").normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^\
 function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("show");clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove("show"),2800)}
 
 /* ============ Stockage ============ */
+// Servi par LEDPrep.exe (10.0) : projets et bibliothèque en fichiers dans Documents\LEDPrep (via le serveur local),
+// gardés en mémoire pendant la session. Ouvert en simple fichier (LEDPrep.html) : stockage du navigateur, comme avant.
 const IDX="ledprep.index",PK=id=>"ledprep.p."+id,LIBK="ledprep.libs";
-function lsGet(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}
-function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){toast("Impossible d'enregistrer sur ce PC (stockage plein ou bloqué) : exporte le projet en .json, ou allège les logos.");return false}}
+const DISK=location.protocol==="http:"&&location.hostname==="127.0.0.1";
+const MEM=new Map(),DQ={p:new Set(),d:new Set(),lib:false};let DISKOFF=false,DISKDIR="",DT=null,DBUSY=null,DERR=false;
+const onDisk=k=>DISK&&!DISKOFF&&(k===IDX||k===LIBK||k.startsWith("ledprep.p."));
+function lsGet(k){try{return JSON.parse(onDisk(k)?(MEM.get(k)??"null"):localStorage.getItem(k))}catch(e){return null}}
+function lsSet(k,v){try{const j=JSON.stringify(v);if(onDisk(k)){const prev=MEM.get(k);MEM.set(k,j);diskQueue(k,prev);return true}localStorage.setItem(k,j);return true}
+  catch(e){toast("Impossible d'enregistrer sur ce PC (stockage plein ou bloqué) : exporte le projet en .json, ou allège les logos.");return false}}
+function lsDel(k){if(onDisk(k)){MEM.delete(k);diskQueue(k,null);return}try{localStorage.removeItem(k)}catch(e){}}
+// Écritures sur le disque : regroupées 300 ms après le dernier changement, une à la fois, réessayées en cas d'échec.
+function diskQueue(k,prev){if(k===LIBK)DQ.lib=true;
+  else if(k===IDX){const old=Object.fromEntries((JSON.parse(prev||"[]")||[]).map(x=>[x.id,JSON.stringify(x)]));(lsGet(IDX)||[]).forEach(x=>{if(old[x.id]!==JSON.stringify(x)&&MEM.has(PK(x.id)))DQ.p.add(x.id)})}
+  else{const id=k.slice(10);if(MEM.has(k)){DQ.p.add(id);DQ.d.delete(id)}else{DQ.p.delete(id);DQ.d.add(id)}}
+  clearTimeout(DT);DT=setTimeout(diskFlush,300)}
+async function diskFlush(){clearTimeout(DT);while(DBUSY)await DBUSY;if(!DISK||DISKOFF)return;
+  DBUSY=(async()=>{const ps=[...DQ.p],ds=[...DQ.d],lib=DQ.lib;DQ.p.clear();DQ.d.clear();DQ.lib=false;let fail=0;const ix=Object.fromEntries((lsGet(IDX)||[]).map(x=>[x.id,x]));
+    const send=async(u,o)=>{try{const r=await api(u,o);if(!r.ok)throw 0;return true}catch(_){fail++;return false}};
+    for(const id of ps){const j=MEM.get(PK(id));if(j!=null&&!await send("/api/store/project?id="+encodeURIComponent(id),{method:"PUT",body:'{"project":'+j+',"index":'+JSON.stringify(ix[id]||null)+"}"}))DQ.p.add(id)}
+    for(const id of ds)if(!await send("/api/store/project?id="+encodeURIComponent(id),{method:"DELETE"}))DQ.d.add(id);
+    if(lib&&!await send("/api/store/library",{method:"PUT",body:MEM.get(LIBK)||"{}"}))DQ.lib=true;
+    if(fail){if(!DERR)toast("Enregistrement sur le disque impossible pour l'instant : nouvel essai dans 10 s. Exporte le projet si ça dure.");DERR=true;DT=setTimeout(diskFlush,10000)}
+    else if(DERR){DERR=false;toast("Enregistrement sur le disque rétabli.")}})();
+  await DBUSY;DBUSY=null}
+// Au démarrage : projets et bibliothèque lus sur le disque. La première fois, ceux du navigateur y sont recopiés
+// (le navigateur garde sa copie). Une copie de secours laissée à la fermeture de la fenêtre est reprise si elle est plus récente.
+async function storeInit(){if(!DISK)return;let d;
+  try{const r=await api("/api/store");if(!r.ok)throw new Error(await r.text());d=await r.json()}
+  catch(e){DISKOFF=true;toast("Dossier des projets inaccessible ("+(e.message||e)+") : les projets restent dans le navigateur pour cette session.");return}
+  DISKDIR=d.dir||"";const idx=[],byId={},lsJ=k=>{try{return JSON.parse(localStorage.getItem(k))}catch(_){return null}};
+  (d.projects||[]).forEach(p=>{const o=p.data||{},ix=Object.assign({name:o.project?.name||"Projet",modified:o.modified||0},o._index||{},{id:p.id});delete o._index;MEM.set(PK(p.id),JSON.stringify(o));idx.push(ix);byId[p.id]=ix});
+  if(d.library)MEM.set(LIBK,JSON.stringify(d.library));
+  const mig=localStorage.getItem("ledprep.disk")!=="1";if(mig){const oix=Object.fromEntries((lsJ(IDX)||[]).map(x=>[x.id,x]));
+    for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(!k||!k.startsWith("ledprep.p."))continue;const id=k.slice(10),o=lsJ(k);if(!o||byId[id])continue;
+      MEM.set(PK(id),JSON.stringify(o));const ix=Object.assign({name:o.project?.name||"Projet",modified:o.modified||0},oix[id]||{},{id});idx.push(ix);byId[id]=ix;DQ.p.add(id)}
+    if(!d.library&&localStorage.getItem(LIBK)){MEM.set(LIBK,localStorage.getItem(LIBK));DQ.lib=true}}
+  for(let i=localStorage.length-1;i>=0;i--){const k=localStorage.key(i);if(!k||!k.startsWith("ledprep.pending."))continue;const id=k.slice(16),o=lsJ(k);
+    if(o&&o.data&&(!byId[id]||(o.ix?.modified||0)>(byId[id].modified||0))){MEM.set(PK(id),o.data);const ix=Object.assign({},o.ix||{},{id});const j=idx.findIndex(x=>x.id===id);if(j>=0)idx[j]=ix;else idx.push(ix);byId[id]=ix;DQ.p.add(id)}
+    try{localStorage.removeItem(k)}catch(_){}}
+  idx.sort((a,b)=>(b.modified||0)-(a.modified||0));MEM.set(IDX,JSON.stringify(idx));LIB=lsGet(LIBK)||{tpls:[],procs:[]};(LIB.tpls||[]).forEach(cleanTpl);
+  // Recopie marquée faite seulement quand tout est bien écrit (sinon elle reprend au prochain démarrage, sans doublon).
+  const done=()=>{if(mig&&!DQ.p.size&&!DQ.lib&&!DERR)try{localStorage.setItem("ledprep.disk","1")}catch(_){}};
+  if(DQ.p.size||DQ.lib)diskFlush().then(done);else done()}
+// Relit la liste et la bibliothèque sur le disque (une autre fenêtre LEDPrep a pu les changer).
+// Les projets en cours d'écriture et le projet ouvert ne sont pas touchés.
+async function storeRefresh(){if(!onDisk(IDX))return;let d;try{const r=await api("/api/store");if(!r.ok)return;d=await r.json()}catch(_){return}
+  const keep=id=>DQ.p.has(id)||DQ.d.has(id)||id===S?.pid,old=Object.fromEntries((lsGet(IDX)||[]).map(x=>[x.id,x])),idx=[];
+  (d.projects||[]).forEach(p=>{if(keep(p.id)){if(old[p.id])idx.push(old[p.id]);return}const o=p.data||{},ix=Object.assign({name:o.project?.name||"Projet",modified:o.modified||0},o._index||{},{id:p.id});delete o._index;MEM.set(PK(p.id),JSON.stringify(o));idx.push(ix)});
+  Object.values(old).forEach(x=>{if(keep(x.id)&&!idx.some(y=>y.id===x.id))idx.push(x)});
+  [...MEM.keys()].forEach(k=>{if(k.startsWith("ledprep.p.")&&!idx.some(x=>PK(x.id)===k))MEM.delete(k)});
+  idx.sort((a,b)=>(b.modified||0)-(a.modified||0));MEM.set(IDX,JSON.stringify(idx));
+  if(!DQ.lib&&d.library){MEM.set(LIBK,JSON.stringify(d.library));LIB=lsGet(LIBK)||LIB;(LIB.tpls||[]).forEach(cleanTpl)}}
+// Un projet est relu sur le disque au moment de l'ouvrir (s'il n'a pas de changement en attente d'écriture ici).
+async function storeFetch(id){if(!onDisk(IDX)||DQ.p.has(id))return;try{const r=await api("/api/store/project?id="+encodeURIComponent(id));if(!r.ok)return;const o=await r.json(),ix=o._index;delete o._index;
+  MEM.set(PK(id),JSON.stringify(o));if(ix){const a=lsGet(IDX)||[],i=a.findIndex(x=>x.id===id);if(i>=0){a[i]=Object.assign(a[i],ix,{id});MEM.set(IDX,JSON.stringify(a))}}}catch(_){}}
+window.addEventListener("focus",()=>{if(APP.screen==="home"&&onDisk(IDX))storeRefresh().then(()=>{if(APP.screen==="home")render()})});
+// Fenêtre fermée avant la fin des écritures : copie de secours dans le navigateur, reprise au prochain démarrage.
+window.addEventListener("pagehide",()=>{if(S&&S.pid&&APP.screen==="edit")saveProject();if(!DISK||DISKOFF||!DQ.p.size)return;
+  const ix=Object.fromEntries((lsGet(IDX)||[]).map(x=>[x.id,x]));DQ.p.forEach(id=>{try{localStorage.setItem("ledprep.pending."+id,JSON.stringify({ix:ix[id]||null,data:MEM.get(PK(id))}))}catch(_){}})});
 const projIndex=()=>lsGet(IDX)||[];
-let LIB=lsGet(LIBK)||{tpls:[],procs:[]};
-function mergeLibs(l){if(!l)return;let ch=false;(l.tpls||[]).forEach(t=>{if(!LIB.tpls.some(x=>x.id===t.id)&&!TPLS.some(x=>x.id===t.id)&&!(LIB.hidden||[]).includes(t.id)){LIB.tpls.push(t);ch=true}});
+let LIB=lsGet(LIBK)||{tpls:[],procs:[]};(LIB.tpls||[]).forEach(cleanTpl);
+function cleanTpl(t){if(!t)return t;["wmm","hmm","pxW","pxH"].forEach(k=>{const v=+t[k];if(!(v>0)){t[k]=k[0]==="p"?128:500;t.note="Dimensions invalides dans le fichier : à corriger"}else t[k]=v});
+  ["kg","wMax","wAvg","maxLine"].forEach(k=>{if(t[k]!=null&&!(+t[k]>=0))t[k]=null;else if(t[k]!=null)t[k]=+t[k]});return t}
+function mergeLibs(l){if(!l)return;let ch=false;(l.tpls||[]).forEach(cleanTpl);(l.tpls||[]).forEach(t=>{if(!LIB.tpls.some(x=>x.id===t.id)&&!TPLS.some(x=>x.id===t.id)&&!(LIB.hidden||[]).includes(t.id)){LIB.tpls.push(t);ch=true}});
   (l.procs||[]).forEach(p=>{if(!LIB.procs.some(x=>x.id===p.id)&&!PROCS.some(x=>x.id===p.id)){LIB.procs.push(p);ch=true}});if(ch)lsSet(LIBK,LIB)}
 let S=null,APP={screen:"home",newOpen:false,q:"",savedAt:null,np:null,pdf:null};
 const allTpls=()=>uniq([...TPLS,...LIB.tpls,...(S?.libs?.tpls||[])]), allProcs=()=>uniq([...PROCS,...LIB.procs,...(S?.libs?.procs||[])]);
-const tplById=id=>allTpls().find(t=>t.id===id);
+let TPLC=null;const tplById=id=>{const a=LIB.tpls,b=S?.libs?.tpls;if(!TPLC||TPLC.a!==a||TPLC.an!==a.length||TPLC.b!==b||TPLC.bn!==(b?.length||0)||TPLC.h!==(LIB.hidden||[]).length)
+  TPLC={a,an:a.length,b,bn:b?.length||0,h:(LIB.hidden||[]).length,m:new Map(allTpls().map(t=>[t.id,t]))};return TPLC.m.get(id)};
 const procById=id=>allProcs().find(p=>p.id===id);
 const MISSING={id:"?",name:"Type inconnu",pitch:0,wmm:500,hmm:500,pxW:128,pxH:128,kg:null,rv:"",src:"",verified:false,missing:true};
 const DEF_T="likeled-p3.9-out-500x1000";
@@ -1145,14 +1216,19 @@ const WALL_NAMES=["Fond de scène","Jardin","Cour","Latéral jardin","Latéral c
 const DEF_DATA=()=>({live:true,order:"rows",serp:true,corner:"TL",max:0});
 const DEF_ELEC=()=>({mode:"auto",order:"rows",serp:true,corner:"C",max:0,links:[],breaker:16});
 const DEF_RIG=()=>({bumperCols:2,bumperKg:12,bumperWLL:500,points:2,cmu:500,maxRows:12,attach:"spanset",slingLen:2,shackles:1});
+// Règles de calcul (10.0), réglables par projet : facteur de puissance, remplissage max des disjoncteurs (%),
+// marge d'accroche pour le câblage et les accessoires (%). Tension monophasée 230 V ; capacité de port à 60 Hz / 8 bits.
+const V_MONO=230,PORT_PX=650000,DEF_RULES=()=>({fp:0.95,fill:80,rig:10});
+const RU=()=>S?.rules||DEF_RULES(),ampOf=W=>W/(V_MONO*RU().fp),pctTxt=v=>String(v).replace(".",",");
 function sizeOf(T,rot){const r=((rot||0)%180)!==0;return r?{w:T.pxH,h:T.pxW,wmm:T.hmm,hmm:T.wmm}:{w:T.pxW,h:T.pxH,wmm:T.wmm,hmm:T.hmm}}
-function wallDims(w){const T=tplById(w.t)||MISSING;let cols=Math.max(1,Math.round(+w.cols||1)),rows=Math.max(1,Math.round(+w.rows||1));
-  if(w.mode==="m"){cols=Math.max(1,Math.round((+w.wm||0)*1000/T.wmm));rows=Math.max(1,Math.round((+w.hm||0)*1000/T.hmm))}
+const MAXCR=400;const clampN=(v,lo,hi,d)=>{v=Math.round(+v);return Number.isFinite(v)?Math.min(hi,Math.max(lo,v)):d};
+function wallDims(w){const T=tplById(w.t)||MISSING;let cols=clampN(w.cols,1,MAXCR,1),rows=clampN(w.rows,1,MAXCR,1);
+  if(w.mode==="m"&&T.wmm>0&&T.hmm>0){cols=clampN((+w.wm||0)*1000/T.wmm,1,MAXCR,1);rows=clampN((+w.hm||0)*1000/T.hmm,1,MAXCR,1)}
   const wm=cols*T.wmm/1000,hm=rows*T.hmm/1000;
   return{T,cols,rows,wm,hm,pxW:cols*T.pxW,pxH:rows*T.pxH,n:cols*rows,exact:w.mode!=="m"||(Math.abs(wm-(+w.wm||0))<.001&&Math.abs(hm-(+w.hm||0))<.001)}}
 function wallText(w){const d=wallDims(w);return`${d.cols} × ${d.rows} dalles · ${m2(d.wm)} × ${m2(d.hm)} m · ${d.pxW} × ${d.pxH} px`+(d.exact?"":` (demandé ${m2(w.wm)} × ${m2(w.hm)} m, arrondi à la dalle la plus proche)`)}
 function buildWall(s,w){const d=wallDims(w);s.tiles=s.tiles.filter(t=>t.wid!==w.id);
-  for(let r=0;r<d.rows;r++)for(let c=0;c<d.cols;c++)s.tiles.push({id:uid("t"),wid:w.id,t:w.t,x:w.x+c*d.T.pxW,y:w.y+r*d.T.pxH,rot:0});w.custom=false}
+  for(let r=0;r<d.rows;r++)for(let c=0;c<d.cols;c++)s.tiles.push({id:`${w.id}:${c}:${r}`,wid:w.id,t:w.t,x:w.x+c*d.T.pxW,y:w.y+r*d.T.pxH,rot:0});w.custom=false}
 function tileBox(t){const T=tplById(t.t)||MISSING;return{...t,...sizeOf(T,t.rot)}}
 function ctrlBounds(s,cid){const ids=new Set(s.walls.filter(w=>w.ctrl===cid).map(w=>w.id));return bounds(s.tiles.filter(t=>ids.has(t.wid)).map(tileBox))}
 function fitCtrl(s,c){const b=ctrlBounds(s,c.id);if(b.w){c.cw=b.x+b.w;c.ch=b.y+b.h}}
@@ -1173,7 +1249,7 @@ function normalize(s){
   s.mire=Object.assign({geo:true,cart:true,tileX:false},s.mire||{});s.sig=Object.assign({fps:60,bits:8,maxTilesPort:0},s.sig||{});
   if(!s.ctrls?.length){s.ctrls=[];makeCtrl(s,"nova-mx30")}
   s.ctrls.forEach(c=>{c.cw=Math.max(1,+c.cw||1920);c.ch=Math.max(1,+c.ch||1080);const P=procById(c.model);if(P?.ports)c.ports=P.ports;else if(c.ports==null)c.ports=0});
-  s.power=s.power||{};
+  s.power=s.power||{};s.rules=Object.assign(DEF_RULES(),s.rules||{});{const r=s.rules,c=(v,lo,hi,d)=>{v=+v;return Number.isFinite(v)?Math.min(hi,Math.max(lo,v)):d};r.fp=c(r.fp,0.5,1,0.95);r.fill=c(r.fill,30,100,80);r.rig=c(r.rig,0,50,10)}
   s.el=Object.assign({sources:[],boards:[],extra:[],ctrlW:{},assign:{},auto:true},s.el||{});
   s.syn=Object.assign({devices:[],links:[],auto:{}},s.syn||{});s.syn.net=Object.assign({base:null,mask:"255.255.255.0"},s.syn.net||{});
   if(!s.syn.net.base){const ip=s.ctrls.find(c=>/^\d+\.\d+\.\d+\.\d+$/.test(c.ip||""))?.ip;s.syn.net.base=ip?ip.replace(/\.\d+$/,".0"):"192.168.0.0"}
@@ -1184,9 +1260,17 @@ function normalize(s){
   const kids=new Set(s.ctrls.map(c=>c.id));
   s.walls.forEach(w=>{if(!kids.has(w.ctrl))w.ctrl=s.ctrls[0].id;const hadMax=w.data&&w.data.max!=null;w.data=Object.assign(DEF_DATA(),w.data||{});if(!hadMax)w.data.max=+s.sig.maxTilesPort||0;w.elec=Object.assign(DEF_ELEC(),w.elec||{});w.rig=Object.assign(DEF_RIG(),w.rig||{});w.mode=w.mode||"cols";
     w.red=Object.assign({mode:"none",ctrl:null},w.red||{});if(w.red.mode==="ctrl"&&(!kids.has(w.red.ctrl)||w.red.ctrl===w.ctrl))w.red.mode="none"});
-  const wids=new Set(s.walls.map(w=>w.id));s.tiles=s.tiles||[];s.tiles.forEach(t=>{if(!wids.has(t.wid))t.wid=s.walls[0]?.id});
+  const num=(v,lo,d)=>{v=+v;return Number.isFinite(v)&&v>=lo?v:d},int=(v,lo,d)=>{v=Math.round(+v);return Number.isFinite(v)&&v>=lo?v:d};
+  s.walls.forEach(w=>{w.cols=clampN(w.cols,1,MAXCR,6);w.rows=clampN(w.rows,1,MAXCR,3);w.wm=num(w.wm,0,3);w.hm=num(w.hm,0,1.5);w.x=num(w.x,-1e6,0);w.y=num(w.y,-1e6,0);
+    const R=w.rig;R.bumperCols=int(R.bumperCols,1,2);R.points=int(R.points,1,2);R.maxRows=int(R.maxRows,1,12);R.shackles=int(R.shackles,0,1);
+    ["bumperKg","bumperWLL","cmu","slingLen"].forEach(k=>R[k]=num(R[k],0,DEF_RIG()[k]));w.elec.max=int(w.elec.max,0,0);w.data.max=int(w.data.max,0,0);
+    if(![10,16,20,25,32].includes(+w.elec.breaker))w.elec.breaker=16;else w.elec.breaker=+w.elec.breaker});
+  s.ctrls.forEach(c=>{c.ports=int(c.ports,0,0)});
+  Object.values(s.power||{}).forEach(p=>{["max","avg"].forEach(k=>{if(p[k]!=null&&!(+p[k]>=0))p[k]=null})});
+  (s.libs?.tpls||[]).forEach(cleanTpl);
+  const wids=new Set(s.walls.map(w=>w.id));s.tiles=s.tiles||[];s.tiles.forEach(t=>{t.x=num(t.x,-1e6,0);t.y=num(t.y,-1e6,0);t.rot=[0,90,180,270].includes(+t.rot)?+t.rot:0});s.tiles.forEach(t=>{if(!wids.has(t.wid))t.wid=s.walls[0]?.id});
   const seen=new Set();s.tiles.forEach(t=>{if(!t.id||seen.has(t.id)){t.id=uid("t");s._fixed=(s._fixed||0)+1}seen.add(t.id)});
-  s.ui=Object.assign({tab:"gen",view:"front",port:null,sel:null,curLink:0,free:false,pick:false,q:""},s.ui||{});
+  s.ui=Object.assign({tab:"gen",view:"front",port:null,sel:null,curLink:0,free:false,pick:false,q:""},s.ui||{});if(typeof s.ui.cvCustom!=="object"||!s.ui.cvCustom)s.ui.cvCustom={};
   if(!wids.has(s.ui.wall))s.ui.wall=s.walls[0]?.id;
   return s}
 // Anciennes versions : v2 (un mur, un contrôleur), v3 (canvas unique, murs sans contrôleur propre).
@@ -1231,7 +1315,11 @@ function labeled(){
   Object.values(groups).forEach(g=>{const nc=band("x","w","c",g),nr=band("y","h","r",g);g.forEach(t=>{t.nc=nc;t.nr=nr})});
   ts.forEach(t=>{t.lab=tileLabel(t.c,t.r,t.nc,t.nr);t.wn=wn[t.wid]?.name||"";t.full=multi?`${t.wn} ${t.lab}`:t.lab});
   return ts}
-function overlaps(ts){const o=[];for(let i=0;i<ts.length;i++)for(let j=i+1;j<ts.length;j++){const a=ts[i],b=ts[j];if(a.x<b.x+b.w&&b.x<a.x+a.w&&a.y<b.y+b.h&&b.y<a.y+a.h)o.push([a.full,b.full])}return o}
+// Chevauchements : dalles rangées par cases de la taille de la plus grande dalle, comparées seulement entre voisines.
+function overlaps(ts){const o=[];if(ts.length<2)return o;const cs=Math.max(1,...ts.map(t=>Math.max(t.w,t.h))),G=new Map(),seen=new Set();
+  ts.forEach((t,n)=>{for(let i=Math.floor(t.x/cs);i<=Math.floor((t.x+t.w-1e-6)/cs);i++)for(let j=Math.floor(t.y/cs);j<=Math.floor((t.y+t.h-1e-6)/cs);j++){const k=i+","+j;if(!G.has(k))G.set(k,[]);G.get(k).push(n)}});
+  G.forEach(a=>{for(let p=0;p<a.length;p++)for(let q=p+1;q<a.length;q++){const i=Math.min(a[p],a[q]),j=Math.max(a[p],a[q]),k=i+"_"+j;if(seen.has(k))continue;seen.add(k);
+    const A=ts[i],B=ts[j];if(A.x<B.x+B.w&&B.x<A.x+A.w&&A.y<B.y+B.h&&B.y<A.y+A.h)o.push([A.full,B.full])}});return o}
 
 /* ============ Ports & routage ============ */
 function orderTiles(ts,order,serp,corner){
@@ -1241,7 +1329,7 @@ function orderTiles(ts,order,serp,corner){
   const subRev=byCol?fromBottom:fromRight,out=[];
   gk.forEach((g,i)=>{const arr=groups[g].sort((a,b)=>a[sub]-b[sub]);const rev=serp?(i%2===0?subRev:!subRev):subRev;out.push(...(rev?arr.reverse():arr))});
   return out}
-function portCap(){return 650000}
+function portCap(){const f=+S?.sig?.fps||60,b=+S?.sig?.bits||8;return Math.round(PORT_PX*(60/f)*(8/b))}
 // Nombre de dalles qu'un port peut porter pour un type de dalle.
 const tilesPerPort=T=>Math.max(1,Math.floor(portCap()/(T.pxW*T.pxH)));
 const portKeys=c=>Array.from({length:Math.max(0,+c.ports||0)},(_,i)=>c.id+":"+i);
@@ -1262,10 +1350,13 @@ function computeChains(ts){const res={},need={},conflict=[];
     const free=portKeys(tc).filter(k=>!res[k]&&!backups[k]);rneed[w.id]={n:mains.length,got:Math.min(mains.length,free.length),c:tc};
     mains.forEach(k=>{const bk=free.shift();if(bk)backups[bk]={main:k,wid:w.id,ids:[...res[k]].reverse()}})});
   return{chains:res,need,conflict,backups,rneed}}
+function warnLostPorts(c){const n=Object.keys(S.chains).filter(k=>k.startsWith(c.id+":")&&+k.split(":").pop()>=(+c.ports||0)).length;
+  if(n)toast(`${c.name} : ${n} port(s) câblé(s) à la main n'existent pas sur ce modèle, leur câblage est retiré (Ctrl+Z pour revenir).`)}
 const ctrlUsed=c=>S.walls.some(w=>w.ctrl===c.id||(w.red?.mode==="ctrl"&&w.red.ctrl===c.id));
 // Départ au centre : chaque ligne est coupée en deux, chaque moitié part du centre vers son bord.
 // Dalles max par liaison : valeur saisie, sinon automatique = ce que la protection supporte à la puissance max de la dalle.
-function elecMax(wt,e){if(+e.max>0)return{n:+e.max,auto:false};const P=wt[0]?tplPower(wt[0].T).max:null;return{n:P?Math.max(1,Math.floor((+e.breaker||16)*230/P)):Infinity,auto:true,P}}
+function elecMax(wt,e){const qs=[...new Set(wt.map(t=>t.T))].map(tplPower),P=qs.length&&qs.every(q=>q.max>0)?Math.max(...qs.map(q=>q.max)):null,ls=qs.map(q=>+q.line).filter(x=>x>0),L=ls.length?Math.min(...ls):null;
+  if(+e.max>0)return{n:+e.max,auto:false,P,L};const byA=P?Math.max(1,Math.floor((+e.breaker||16)*RU().fill/100*V_MONO*RU().fp/P)):Infinity;return{n:Math.min(byA,L||Infinity),auto:true,P,L,byA}}
 function autoElec(wt,e){const M=elecMax(wt,e),mx=M.n,out=[],chunk=a=>{for(let i=0;i<a.length;i+=mx)out.push(a.slice(i,i+mx).map(t=>t.id))};
   // Ligne coupée en parts égales (14 dalles, 10 max -> 7 + 7) : utilisé quand chaque ligne est câblée à part.
   const chunkB=a=>{if(!a.length)return;const k=Math.ceil(a.length/Math.min(mx,a.length)),sz=Math.ceil(a.length/k);for(let i=0;i<a.length;i+=sz)out.push(a.slice(i,i+sz).map(t=>t.id))};
@@ -1276,16 +1367,16 @@ function autoElec(wt,e){const M=elecMax(wt,e),mx=M.n,out=[],chunk=a=>{for(let i=
   if(e.corner==="C"){const rows={};wt.forEach(t=>(rows[t.r]??=[]).push(t));Object.keys(rows).map(Number).sort((a,b)=>a-b).forEach(r=>{const row=rows[r].sort((a,b)=>a.c-b.c),mid=Math.ceil(row.length/2);chunkB(row.slice(0,mid).reverse());chunkB(row.slice(mid))});return out}
   chunk(orderTiles(wt,e.order,e.serp,e.corner));return out}
 // Consommation d'une dalle (W) : saisie utilisateur (projet puis bibliothèque) sinon valeur de la fiche.
-function tplPower(T){const a=S?.power?.[T.id]||{},b=LIB.power?.[T.id]||{},o={max:b.max??a.max,avg:b.avg??a.avg};return{max:o.max??T.wMax??null,avg:o.avg??T.wAvg??null}}
+function tplPower(T){const a=S?.power?.[T.id]||{},b=LIB.power?.[T.id]||{},o=k=>a[k]??b[k];return{max:o("max")??T.wMax??null,avg:o("avg")??T.wAvg??null,line:o("line")??T.maxLine??null}}
 function wallLinks(w,wt){const ids=new Set(wt.map(t=>t.id));return(w.elec.mode==="auto"?autoElec(wt,w.elec):w.elec.links).map(p=>p.filter(i=>ids.has(i))).filter(p=>p.length)}
 function rigCalc(wt,w){const R=w.rig,msgs=[],pre=S.walls.length>1?w.name+" · ":"";
   const cols=[...new Set(wt.map(t=>t.c))].sort((a,b)=>a-b);
   const colRows=cols.map(c=>{const ct=wt.filter(t=>t.c===c);return{c,lab:tileLabel(c,1,ct[0].nc,ct[0].nr).replace(/\d+$/,"")||"C"+c,n:ct.length,kg:ct.reduce((s,t)=>s+(t.T.kg||0),0),missing:ct.some(t=>t.T.kg==null)}});
   const bumpers=[],bc=Math.max(1,+R.bumperCols||1);
-  for(let i=0;i<colRows.length;i+=bc){const g=colRows.slice(i,i+bc),load=g.reduce((s,x)=>s+x.kg,0),kg=load+(+R.bumperKg||0);
-    bumpers.push({i:bumpers.length,cols:g.map(x=>x.c),lab:g.map(x=>colName(x.c,wt[0].nc)).join(", "),tiles:g.reduce((s,x)=>s+x.n,0),loadKg:load,kg,perPt:kg/Math.max(1,+R.points||1),missing:g.some(x=>x.missing)})}
+  const mg=1+(+RU().rig||0)/100;for(let i=0;i<colRows.length;i+=bc){const g=colRows.slice(i,i+bc),tk=g.reduce((s,x)=>s+x.kg,0),load=tk*mg,kg=load+(+R.bumperKg||0);
+    bumpers.push({i:bumpers.length,cols:g.map(x=>x.c),lab:g.map(x=>colName(x.c,wt[0].nc)).join(", "),tiles:g.reduce((s,x)=>s+x.n,0),tilesKg:tk,loadKg:load,kg,perPt:kg/Math.max(1,+R.points||1),missing:g.some(x=>x.missing)})}
   bumpers.forEach(b=>{if(b.missing)return;
-    if(b.loadKg>+R.bumperWLL)msgs.push(["bad",`${pre}Bumper ${b.i+1} : ${b.loadKg.toFixed(0)} kg suspendus, au-dessus de la CMU du bumper (${R.bumperWLL} kg).`]);
+    if(b.loadKg>+R.bumperWLL)msgs.push(["bad",`${pre}Bumper ${b.i+1} : ${b.loadKg.toFixed(0)} kg suspendus (marge comprise), au-dessus de la CMU du bumper (${R.bumperWLL} kg).`]);
     if(b.perPt>+R.cmu)msgs.push(["bad",`${pre}Bumper ${b.i+1} : ${b.perPt.toFixed(0)} kg par point, au-dessus de la CMU par point (${R.cmu} kg).`])});
   colRows.forEach(c=>{if(c.n>+R.maxRows)msgs.push(["bad",`${pre}Colonne ${colName(c.c,wt[0].nc)} : ${c.n} dalles suspendues, maximum ${R.maxRows}.`])});
   return{colRows,bumpers,msgs,total:bumpers.reduce((s,b)=>s+b.kg,0),missing:bumpers.some(b=>b.missing)}}
@@ -1310,9 +1401,12 @@ function analyse(){if(!S.syn||!S.power)normalize(S);
   const used=portRows.filter(r=>r.n);
   const W={};S.walls.forEach(w=>{const wt=ts.filter(t=>t.wid===w.id),c=S.ctrls.find(k=>k.id===w.ctrl),pre=multi?w.name+" · ":"";
     const ln=wallLinks(w,wt),rig=rigCalc(wt,w);
-    const pw=ln.map(l=>{let mx=0,av=0,ok=true;l.forEach(id=>{const q=tplPower(byId[id].T);if(q.max==null)ok=false;mx+=q.max||0;av+=q.avg??0});return ok?{max:mx,avg:av,amp:mx/230}:null});
+    const pw=ln.map(l=>{let mx=0,av=0,ok=true;l.forEach(id=>{const q=tplPower(byId[id].T);if(q.max==null)ok=false;mx+=q.max||0;av+=q.avg??0});return ok?{max:mx,avg:av,amp:ampOf(mx)}:null});
     const pwOk=pw.length&&pw.every(Boolean),pwr={links:pw,known:pwOk,max:pwOk?pw.reduce((a,x)=>a+x.max,0):null,avg:pwOk?pw.reduce((a,x)=>a+x.avg,0):null};
-    if(pwOk)pw.forEach((x,i)=>{if(x.amp>+w.elec.breaker)msgs.push(["bad",`${pre}L${i+1} : ${x.amp.toFixed(1).replace(".",",")} A en pointe, au-dessus de la protection de ${w.elec.breaker} A. Réduis le nombre de dalles par liaison.`])});
+    if(pwOk)pw.forEach((x,i)=>{const b=+w.elec.breaker,lim=b*RU().fill/100,a=fA(x.amp);
+      if(x.amp>b)msgs.push(["bad",`${pre}L${i+1} : ${a} A en pointe, au-dessus de la protection de ${b} A. Réduis le nombre de dalles par liaison.`]);
+      else if(x.amp>lim+1e-9)msgs.push(["warn",`${pre}L${i+1} : ${a} A en pointe, au-delà de ${RU().fill} % de la protection (${fA(lim)} A) : pas assez de marge pour les pointes de puissance.`])});
+    {const M=elecMax(wt,w.elec);if(M.L)ln.forEach((l,i)=>{if(l.length>M.L)msgs.push(["bad",`${pre}L${i+1} : ${l.length} dalles sur la même ligne, la fiche de la dalle en autorise ${M.L} au maximum.`])})}
     const tp=wt.length?tilesPerPort(wt[0].T):0;if(+w.data.max>tp&&w.data.live)msgs.push(["warn",`${pre}${w.data.max} dalles par port demandées : un port n'en porte que ${tp} de ce type, le câblage est limité à ${tp}.`]);
     const rn=rneed[w.id];if(rn&&rn.n>rn.got)msgs.push(["bad",`${pre}Secours : ${rn.n} ports de secours nécessaires, ${rn.got} libre(s) sur ${rn.c.name}. Choisis un autre contrôleur de secours ou réduis le nombre de câbles.`]);
     W[w.id]={w,c,ts:wt,b:bounds(wt),ln,pwr,rig,ports:used.filter(r=>r.wid===w.id&&!r.backup),bks:used.filter(r=>r.wid===w.id&&r.backup),pre};
@@ -1327,7 +1421,7 @@ function analyse(){if(!S.syn||!S.power)normalize(S);
     if(ov.length)msgs.push(["bad",`Dalles superposées sur ${c.name} : ${ov.slice(0,3).map(p=>p.join(" / ")).join(", ")}`]);
     const usedBy=S.walls.filter(w=>w.ctrl===c.id);if(usedBy.length&&!(+c.ports>0))msgs.push(["bad",`${c.name} : indique le nombre de ports (onglet Général).`]);
     const P=procById(c.model),px=portRows.filter(r=>r.c===c).reduce((s,r)=>s+r.px,0);
-    if(P?.totalPx&&px>P.totalPx)notes.push(`${c.name} : ${fmt(px)} px pour une capacité ${P.name} estimée à ${fmt(P.totalPx)} px (valeur à confirmer sur la fiche).`);
+    if(P?.totalPx&&px>P.totalPx)msgs.push(["warn",`${c.name} : ${fmt(px)} px pour une capacité ${P.name} estimée à ${fmt(P.totalPx)} px (valeur à confirmer sur la fiche).`]);
   });
   used.filter(r=>r.over).forEach(r=>msgs.push(["bad",`${r.label} : ${fmt(r.px)} px, au-dessus des ${fmt(cap)} px qu'un port peut porter.`]));
   conflict.forEach(k=>{const r=portRows.find(x=>x.key===k);msgs.push(["bad",`${r?.label||k} est utilisé par deux murs. Vide ce port et recâble.`])});
@@ -1337,7 +1431,8 @@ function analyse(){if(!S.syn||!S.power)normalize(S);
   const types=[...new Set(ts.map(t=>t.t))].map(id=>({T:tplById(id)||MISSING,n:ts.filter(t=>t.t===id).length}));
   types.filter(x=>x.T.kg==null&&!x.T.missing).forEach(x=>msgs.push(["bad",`Poids inconnu pour « ${x.T.name} » : renseigne-le (Bibliothèques) pour calculer l'accroche.`]));
   types.filter(x=>!x.T.verified&&!x.T.missing).forEach(x=>notes.push(`Dalle « ${x.T.name} » : ${x.T.note||"données non vérifiées sur fiche"}.`));
-  notes.push(`Capacité d'un port calculée avec la règle 650 000 px à 60 Hz / 8 bits : ${fmt(cap)} px.`);
+  notes.push(`Capacité d'un port : 650 000 px à 60 Hz / 8 bits, ramenée à ${+S.sig.fps||60} Hz / ${+S.sig.bits||8} bits : ${fmt(cap)} px.`);
+  notes.push(`Électricité : courant = puissance ÷ (230 V × ${pctTxt(RU().fp)}), protections remplies à ${RU().fill} % au plus. Accroche : poids des dalles + ${RU().rig} % (câblage et accessoires).`);
   synCheck({W}).forEach(m=>msgs.push(m));const el=elCompute({W});el.msgs.forEach(m=>msgs.push(m));
   const status=msgs.some(m=>m[0]==="bad")?"bad":msgs.some(m=>m[0]==="warn")?"warn":"ok";
   const total=Object.values(W).reduce((s,x)=>s+x.rig.total,0),kgKnown=!types.some(x=>x.T.kg==null);
@@ -1454,7 +1549,10 @@ async function offer(filename,data){
     const u=URL.createObjectURL(blob),a=document.createElement("a");a.href=u;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),5000);
     toast("Fichier enregistré dans Téléchargements : "+filename);return}
   try{await DL.save({filename,data});toast("Fichier enregistré : "+filename)}catch(e){toast(e.code==="declined"?"Enregistrement annulé.":"Échec de l'enregistrement ("+(e.code||"erreur")+").")}}
-const toBlob=(cv,type,q)=>new Promise(r=>cv.toBlob(r,type,q));
+const toBlob=(cv,type,q)=>new Promise((r,j)=>cv.toBlob(b=>b?r(b):j(new Error(`image trop grande pour être enregistrée (${cv.width} × ${cv.height} px)`)),type,q));
+// Erreur imprévue : un message plutôt que rien.
+window.addEventListener("unhandledrejection",e=>toast("Erreur : "+(e.reason?.message||e.reason||"inconnue")));
+window.addEventListener("error",e=>{if(e.message)toast("Erreur inattendue : "+e.message)});
 function readLogo(file){return new Promise((ok,ko)=>{const fr=new FileReader();fr.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,300/Math.max(im.width,im.height)),cv=document.createElement("canvas");
   cv.width=Math.max(1,Math.round(im.width*k));cv.height=Math.max(1,Math.round(im.height*k));const g2=cv.getContext("2d");g2.drawImage(im,0,0,cv.width,cv.height);
   // Logo opaque : JPEG (bien plus léger) ; logo avec transparence : PNG.
@@ -1478,7 +1576,11 @@ async function buildPdf(){
   const img=(wid,mode,mirror,title,fit="wall")=>{const cv=document.createElement("canvas");cv.width=2400;cv.height=1300;drawWall(cv.getContext("2d"),2400,1300,{mode,mirror,print:true,A,title,fit,wall:wid});d.addImage(cv.toDataURL("image/jpeg",.9),"JPEG",12,23,273,147.9)};
   const table=(cols,rows,y=30,widths)=>{d.setFontSize(9);const ws=widths||cols.map(()=>(PW-24)/cols.length),xs=ws.map((w,i)=>12+ws.slice(0,i).reduce((a,b)=>a+b,0));
     const hdr=()=>{d.setFont("helvetica","bold");d.setTextColor(95,95,92);cols.forEach((c,i)=>d.text(String(c),xs[i],y));d.setFont("helvetica","normal");d.setTextColor(28,28,28)};hdr();
-    rows.forEach(r=>{y+=6.2;if(y>PH-FOOT-4){head(titles[titles.length-1].replace(/ \(suite\)$/,"")+" (suite)");d.setFontSize(9);y=30;hdr();y+=6.2}r.forEach((c,i)=>d.text(d.splitTextToSize(String(c??""),ws[i]-2)[0]||"",xs[i],y))});return y};
+    rows.forEach(r=>{const cells=r.map((c,i)=>d.splitTextToSize(String(c??""),ws[i]-2).slice(0,6)),n=Math.max(1,...cells.map(x=>x.length)),ex=(n-1)*4.4;
+      y+=6.2;if(y+ex>PH-FOOT-4){head(titles[titles.length-1].replace(/ \(suite\)$/,"")+" (suite)");d.setFontSize(9);y=30;hdr();y+=6.2}
+      cells.forEach((ls,i)=>ls.forEach((t,j)=>d.text(t,xs[i],y+j*4.4)));y+=ex});return y};
+  // Place pour un bloc de hauteur h à partir de y : sinon nouvelle page « (suite) ».
+  const room=(y,h)=>{if(y+h<=PH-FOOT-4)return y;head(titles[titles.length-1].replace(/ \(suite\)$/,"")+" (suite)");return 30};
   const on=k=>pageList().find(p=>p.k===k)?.on;
   // Couverture : bandeau titre, logos, vue des murs, chiffres clés, contact. Pas de points à traiter (document pour le client et la prod).
   if(on("cover")){if(page++)d.addPage();titles.push("Couverture");const L=S.logos,Ws=Object.values(A.W);
@@ -1500,7 +1602,7 @@ async function buildPdf(){
   if(on("walls")){head("Synthèse des murs");const cv=document.createElement("canvas");cv.width=2400;cv.height=700;drawOverview(cv.getContext("2d"),2400,700,A,true);d.addImage(cv.toDataURL("image/jpeg",.9),"JPEG",12,23,273,79.6);
     table(["Mur","Dalle","Dalles","Taille","Pixels","Contrôleur","Poids (bumpers inclus)","Position canvas"],wallsStageOrder().map(w=>{const z=wallDims(w),X0=A.W[w.id];return[w.name,z.T.name,X0.ts.length,`${m2(z.wm)} × ${m2(z.hm)} m`,`${X0.b.w} × ${X0.b.h}`,X0.c.name,X0.rig.missing?"incomplet":X0.rig.total.toFixed(0)+" kg",`X ${X0.b.x} · Y ${X0.b.y}`]}),112,[36,58,16,30,28,30,42,33])}
   if(on("ip")){head("Plan d'adressage IP");d.setFontSize(10);d.text(`Réseau ${S.syn.net.base} · masque ${S.syn.net.mask}`,12,28);table(["Appareil","Rôle","Zone","Adresse IP"],synIpRows().map(r=>[r.name,r.role,r.zone||"",r.ip||"—"]),37,[70,90,50,63])}
-  for(const w of wallsStageOrder()){const X0=A.W[w.id];if(!X0.ts.length)continue;
+  const mireDone=new Set();for(const w of wallsStageOrder()){const X0=A.W[w.id];if(!X0.ts.length)continue;
     if(on(`dataF:${w.id}`)){head(`${w.name} · Câblage data, vue face`);img(w.id,"data",false,`${w.name} · câblage data`)}
     if(on(`dataB:${w.id}`)){head(`${w.name} · Câblage data, vue arrière`);img(w.id,"data",true,`${w.name} · câblage data`)}
     if(on(`ports:${w.id}`)){head(`${w.name} · Ports data`);table(["Port","Départ","Arrivée","Dalles","Pixels","Charge","Secours"],X0.ports.map(r=>[r.label,tileLab(A,r.ids[0]),tileLab(A,r.ids[r.ids.length-1]),r.n,fmt(r.px),`${Math.round(r.px/A.cap*100)} %${r.over?" (trop chargé)":""}`,r.bkLabel?`${r.bkLabel} (depuis ${tileLab(A,r.ids[r.ids.length-1])})`:"—"]))}
@@ -1509,8 +1611,8 @@ async function buildPdf(){
       // Ligne de total en gras, puis un encadré de synthèse (pas de phrase).
       let yy=y+2;d.setDrawColor(200,200,195);d.setLineWidth(.3);d.line(12,yy,PW-12,yy);yy+=5.5;const xs=[12,12+(PW-24)/7*3,12+(PW-24)/7*4,12+(PW-24)/7*5,12+(PW-24)/7*6];
       d.setFont("helvetica","bold");d.setFontSize(9);d.text("Total",12,yy);d.text(String(X0.ln.reduce((s,l)=>s+l.length,0)),xs[1],yy);
-      if(P.known){d.text(fmt(P.max),xs[2],yy);d.text(fmt(P.avg),xs[3],yy);d.text((P.max/230).toFixed(1),xs[4],yy)}d.setFont("helvetica","normal");
-      const pwT=tplPower(wallDims(w).T),K=P.known?[["Par dalle (max / moy.)",`${fmt(pwT.max)} / ${fmt(pwT.avg)} W`],["Puissance max",`${fmt(P.max)} W`],["Puissance moyenne",`${fmt(P.avg)} W`],["Courant total (mono 230 V)",`${(P.max/230).toFixed(1)} A`],["Par phase (tri 400 V)",`${(P.max/690).toFixed(1)} A`],["Protection par liaison",`${w.elec.breaker} A`]]:[["Puissance de dalle","non renseignée"]];
+      if(P.known){d.text(fmt(P.max),xs[2],yy);d.text(fmt(P.avg),xs[3],yy);d.text(ampOf(P.max).toFixed(1),xs[4],yy)}d.setFont("helvetica","normal");
+      const pwT=tplPower(wallDims(w).T),K=P.known?[["Par dalle (max / moy.)",`${fmt(pwT.max)} / ${fmt(pwT.avg)} W`],["Puissance max",`${fmt(P.max)} W`],["Puissance moyenne",`${fmt(P.avg)} W`],[`Courant total (mono 230 V, FP ${pctTxt(RU().fp)})`,`${ampOf(P.max).toFixed(1)} A`],["Par phase (tri 400 V)",`${(ampOf(P.max)/3).toFixed(1)} A`],["Protection par liaison",`${w.elec.breaker} A`]]:[["Puissance de dalle","non renseignée"]];
       yy+=8;if(yy+20>PH-FOOT){head(`${w.name} · Liaisons électriques (suite)`);yy=30}
       const bw=(PW-24-(K.length-1)*4)/K.length;K.forEach(([l,v],k)=>{const x=12+k*(bw+4);d.setFillColor(247,246,243);d.setDrawColor(217,80,42);d.setLineWidth(.4);d.roundedRect(x,yy,bw,18,2,2,"FD");
         d.setFontSize(8);d.setTextColor(95,95,92);d.text(l,x+4,yy+6);d.setFont("helvetica","bold");d.setFontSize(14);d.setTextColor(28,28,28);d.text(v,x+4,yy+14);d.setFont("helvetica","normal")});d.setFontSize(9)}
@@ -1518,18 +1620,18 @@ async function buildPdf(){
       head(`${w.name} · Charges d'accroche`);let yr=table(["Bumper","Colonnes","Dalles","Dalles (kg)","Bumper (kg)","Total (kg)","Par point (kg)","CMU point (kg)"],X0.rig.bumpers.map(b=>[`B${b.i+1}`,b.lab,b.tiles,b.missing?"?":b.loadKg.toFixed(0),w.rig.bumperKg,b.missing?"?":b.kg.toFixed(0),b.missing?"?":b.perPt.toFixed(0),w.rig.cmu]),30,[25,40,22,32,32,32,45,45]);
       yr+=3;d.setDrawColor(200,200,195);d.setLineWidth(.3);d.line(12,yr,PW-12,yr);yr+=5.5;d.setFont("helvetica","bold");d.setFontSize(9);
       d.text("Total",12,yr);d.text(String(X0.ts.length),12+65,yr);d.text(X0.rig.missing?"?":X0.rig.bumpers.reduce((a,b)=>a+b.loadKg,0).toFixed(0),12+87,yr);d.text(String(X0.rig.bumpers.length*w.rig.bumperKg),12+119,yr);d.text(X0.rig.missing?"?":X0.rig.total.toFixed(0),12+151,yr);d.setFont("helvetica","normal");
-      yr+=10;const KR=[["Poids par dalle",`${tk==null?"?":String(tk).replace(".",",")} kg`],["Poids d'un bumper",`${w.rig.bumperKg} kg`],["Points par bumper",String(w.rig.points)],["Poids total du mur",X0.rig.missing?"incomplet":X0.rig.total.toFixed(0)+" kg"]];
+      yr=room(yr+10,18);const KR=[["Poids par dalle",`${tk==null?"?":String(tk).replace(".",",")} kg`],["Poids d'un bumper",`${w.rig.bumperKg} kg`],["Points par bumper",String(w.rig.points)],[`Poids total (marge ${RU().rig} % incluse)`,X0.rig.missing?"incomplet":X0.rig.total.toFixed(0)+" kg"]];
       const bw=(PW-24-3*4)/4;KR.forEach(([l,v],k)=>{const x=12+k*(bw+4);d.setFillColor(247,246,243);d.setDrawColor(217,80,42);d.setLineWidth(.4);d.roundedRect(x,yr,bw,16,2,2,"FD");d.setFontSize(8);d.setTextColor(95,95,92);d.text(l,x+4,yr+5.5);d.setFont("helvetica","bold");d.setFontSize(13);d.setTextColor(28,28,28);d.text(v,x+4,yr+12.5);d.setFont("helvetica","normal")});
-      yr+=24;d.setFont("helvetica","bold");d.setFontSize(10);d.text("Matériel d'accroche",12,yr);d.setFont("helvetica","normal");table(["Article","Quantité"],rigMaterial(w,X0),yr+7,[120,40])}
-    if(on(`mire:${w.id}`)){head(`${w.name} · Mire (aperçu, le PNG 1:1 sert à la diffusion)`);const m=drawMire(A,w.ctrl),r=Math.min(273/m.width,148/m.height);d.addImage(m.toDataURL("image/jpeg",.85),"JPEG",12,23,m.width*r,m.height*r)}}
+      yr=room(yr+24,26);d.setFont("helvetica","bold");d.setFontSize(10);d.text("Matériel d'accroche",12,yr);d.setFont("helvetica","normal");table(["Article","Quantité"],rigMaterial(w,X0),yr+7,[120,40])}
+    if(on(`mire:${w.id}`)&&!mireDone.has(w.ctrl)){mireDone.add(w.ctrl);head(`Mire ${X0.c.name} · ${S.walls.filter(x=>x.ctrl===w.ctrl).map(x=>x.name).join(", ")} (aperçu, le PNG 1:1 sert à la diffusion)`);const m=drawMire(A,w.ctrl),r=Math.min(273/m.width,148/m.height);d.addImage(m.toDataURL("image/jpeg",.85),"JPEG",12,23,m.width*r,m.height*r)}}
   if(on("syn")){head("Synoptique vidéo");const cv=document.createElement("canvas");cv.width=2400;cv.height=1300;const sg=cv.getContext("2d");sg.scale(2,2);SYN.force="video";try{drawSyn(sg,1200,650,A,true)}finally{SYN.force=null}d.addImage(cv.toDataURL("image/jpeg",.92),"JPEG",12,23,273,147.9)}
   if(on("synLinks")){head("Liaisons et câbles vidéo");let y=table(["De","Vers","Signal","Quantité","Longueur","Notes"],synEdges(A).filter(l=>l.from&&l.to).map(l=>[synName(l.from),synName(l.to),sigLabel(l.signal),l.qty||1,l.len!=null&&l.len!==""?l.len+" m":"à définir",l.notes||""]),30,[50,50,40,24,28,81]);
-    y=Math.min(y+14,PH-FOOT-30);d.setFont("helvetica","bold");d.setFontSize(11);d.text("Câbles à prévoir",12,y);d.setFont("helvetica","normal");table(["Type","Longueur","Quantité"],cableList(A).map(c=>[c.signal,c.len==null?"à définir":c.len+" m",c.q]),y+7,[90,60,40])}
+    y=room(y+14,30);d.setFont("helvetica","bold");d.setFontSize(11);d.text("Câbles à prévoir",12,y);d.setFont("helvetica","normal");table(["Type","Longueur","Quantité"],cableList(A).map(c=>[c.signal,c.len==null?"à définir":c.len+" m",c.q]),y+7,[90,60,40])}
   if(on("elsyn")&&elState().nodes.length){head("Synoptique électrique");const cv=document.createElement("canvas");cv.width=2400;cv.height=1300;const sg=cv.getContext("2d");sg.scale(2,2);SYN.force="elec";try{drawSyn(sg,1200,650,A,true)}finally{SYN.force=null}d.addImage(cv.toDataURL("image/jpeg",.92),"JPEG",12,23,273,147.9)}
   {const E=elState(),R=A.el,M=elMaterial(),nm=id=>elNode(id)?.name||R.loads.find(l=>l.id===id)?.name||"?",hasEl=A.el.C.length||E.nodes.length;
   if(on("elload")&&E.nodes.length){head("Charges par coffret et par phase");
-    table(["Coffret","Entrée","Sorties","L1","L2","L3"],E.nodes.map(n=>{const L=R.nodeLoad[n.id];return[n.name,n.kind==="src"?CT[n.conn]?.s||"?":inTxt(n)||"?",n.kind==="src"?"arrivée":formName(n.form)+" · "+n.outs.map(o=>o.qty+"×"+CT[o.type].s).join(", "),L.L1.toFixed(1)+" A",L.L2.toFixed(1)+" A",L.L3.toFixed(1)+" A"]}),30,[55,45,85,29,29,30]);}
-  if(on("elmat")&&(M.cables.length||M.boxes.length)){head("Matériel électrique");let y2=table(["Coffret","Quantité"],M.boxes.map(b=>[b.name,b.q]),30,[200,73]);y2=Math.min(y2+10,PH-FOOT-30);
+    table(["Coffret","Entrée","Sorties","L1","L2","L3"],E.nodes.map(n=>{const L=R.nodeLoad[n.id]||{L1:0,L2:0,L3:0};return[n.name,n.kind==="src"?CT[n.conn]?.s||"?":inTxt(n)||"?",n.kind==="src"?"arrivée":formName(n.form)+" · "+n.outs.map(o=>o.qty+"×"+(CT[o.type]?.s||"?")).join(", "),L.L1.toFixed(1)+" A",L.L2.toFixed(1)+" A",L.L3.toFixed(1)+" A"]}),30,[55,45,85,29,29,30]);}
+  if(on("elmat")&&(M.cables.length||M.boxes.length)){head("Matériel électrique");let y2=table(["Coffret","Quantité"],M.boxes.map(b=>[b.name,b.q]),30,[200,73]);y2=room(y2+10,30);
     table(["Câble","Longueur","Quantité"],M.cables.map(c=>[c.type,c.len==null?"à définir":c.len+" m",c.q]),y2,[120,80,73])}
   if(on("elcirc")&&R.C.length){head("Répartition des circuits");
     let y=table(["Départ","Puissance max","Courant","Coffret","Prise","Phase"],R.C.map(c=>{const r=R.res[c.id],cn=r&&E.conns.find(z=>z.id===r.via),og=cn&&elOuts(elNode(cn.from)||{}).find(o=>o.id===cn.out);return[c.name,c.w==null?"—":fmt(c.w)+" W",c.amp==null?"—":c.amp.toFixed(1)+" A",elNode(r?.board)?.name||"non raccordé",og?CT[og.type].s:"—",r?.ph||"—"]}),30,[75,35,28,65,40,30]);}
@@ -1538,8 +1640,9 @@ async function buildPdf(){
   if(on("bom")){head("Liste de matériel");const usedC=S.ctrls.filter(ctrlUsed),EM=elMaterial(),ln=Object.values(A.W).flatMap(x=>x.ln),bp=Object.values(A.W).flatMap(x=>x.rig.bumpers);
     table(["Article","Quantité","Détail"],[...A.types.map(x=>[x.T.name,x.n,`${x.T.kg??"?"} kg/u${x.T.rv?" · carte "+x.T.rv:""}`]),...Object.entries(usedC.reduce((o,c)=>{const n=procById(c.model)?.name||"?";o[n]=(o[n]||0)+1;return o},{})).map(([n,q])=>[n,q,"contrôleur"]),
       ["Câble data (départs)",A.used.length,""],["Câble data inter-dalles",A.used.filter(p=>!p.backup).reduce((s,p)=>s+Math.max(0,p.n-1),0),""],["Départ électrique",ln.length,""],["Câble élec inter-dalles",ln.reduce((s,p)=>s+Math.max(0,p.length-1),0),""],...sumRigMat().map(([n,q])=>[n,q,"accroche"]),...cableList(A).map(c=>[`Câble ${c.signal}${c.len!=null?" "+c.len+" m":""}`,c.q,"synoptique vidéo"]),...EM.boxes.map(b=>[b.name,b.q,"coffret élec"]),...EM.cables.map(c=>[`Câble ${c.type}${c.len!=null?" "+String(c.len).replace(".",",")+" m":""}`,c.q,"synoptique élec"])],30,[150,25,98])}
-  if(on("src")){head("Sources des données");table(["Donnée","Source"],[...A.types.map(x=>[x.T.name,x.T.src]),...[...new Set(S.ctrls.map(c=>c.model))].map(id=>{const P=procById(id)||{};return[P.name,P.src]})],30,[70,203]);
-    let y=150;d.setFontSize(9);[...new Set(A.notes)].slice(0,8).forEach(n=>{d.text(d.splitTextToSize("• "+n,270)[0],12,y);y+=5.5})}
+  if(on("src")){head("Sources des données");var _srcY=table(["Donnée","Source"],[...A.types.map(x=>[x.T.name,x.T.src]),...[...new Set(S.ctrls.map(c=>c.model))].map(id=>{const P=procById(id)||{};return[P.name,P.src]})],30,[70,203]);
+    let y=room(_srcY+10,12);d.setFont("helvetica","bold");d.setFontSize(10);d.text("Règles de calcul et remarques",12,y);d.setFont("helvetica","normal");d.setFontSize(9);
+    [...new Set(A.notes)].forEach(n=>{d.splitTextToSize("• "+n,270).forEach(t=>{y=room(y+5.5,5);d.text(t,12,y)})})}
   // Cartouche sur chaque page : logos, projet, page.
   const N=d.getNumberOfPages(),L=S.logos,logo=(lg,x,maxW)=>{if(!lg)return 0;const h=12,w=Math.min(maxW,h*lg.w/lg.h);d.addImage(lg.src,lg.src.startsWith("data:image/jpeg")?"JPEG":"PNG",x,PH-FOOT+5,w,w*lg.h/lg.w);return w+4};
   for(let i=1;i<=N;i++){if(titles[i-1]==="Couverture")continue;d.setPage(i);d.setDrawColor(200,200,196);d.setLineWidth(.3);d.line(12,PH-FOOT+2,PW-12,PH-FOOT+2);
@@ -1573,25 +1676,26 @@ function exportSide(){const G=pageGroups(),n=pageList().filter(p=>p.on).length;
     ${G.map(([g,l,ps])=>{const on=ps.filter(p=>p.on).length;return`<div class="pgrp"><label class="pgh"><input type="checkbox" data-pgrp="${esc(g)}"${on===ps.length?" checked":""}${on&&on<ps.length?" data-mixed=\"1\"":""}><b>${esc(l)}</b><span class="src">${on}/${ps.length}</span></label>
       <div class="pages">${ps.map(p=>`<label><input type="checkbox" data-page="${esc(p.k)}"${p.on?" checked":""}>${esc(p.l)}</label>`).join("")}</div></div>`}).join("")}</div>`}
 function exportStage(){const st=pdfStamp(),P=APP.prev,fresh=P&&P.stamp===st,bad=A.msgs.filter(m=>m[0]==="bad").length,warn=A.msgs.length-bad,L=S.logos,name=`${slug(S.project.name)}-production.pdf`;
-  if(!fresh){clearTimeout(APP.prevT);APP.prevT=setTimeout(()=>{if(S&&S.ui.tab==="export")renderPreview()},350)}
+  if(!fresh){clearTimeout(APP.prevT);APP.prevT=setTimeout(()=>{if(S&&S.ui.tab==="export")renderPreview()},1200)}
   const thumbs=P?.imgs?.length?`<div class="prev${fresh?"":" stale"}">${P.imgs.map((src,i)=>`<figure data-pz="${i}"><img alt="" src="${src}"><figcaption><b>${i+1}</b> ${esc(P.titles[i]||"")}</figcaption></figure>`).join("")}</div>`:`<div class="empty">Préparation de l'aperçu…</div>`;
   const zoom=P&&APP.pz!=null&&P.imgs[APP.pz]?`<div class="lbox" data-pzclose="1"><div class="lbin"><div class="row" style="justify-content:space-between"><b>${APP.pz+1} / ${P.imgs.length} · ${esc(P.titles[APP.pz]||"")}</b><div class="btns"><button data-pz="${Math.max(0,APP.pz-1)}">◀</button><button data-pz="${Math.min(P.imgs.length-1,APP.pz+1)}">▶</button><button data-pzclose="1">Fermer</button></div></div><img alt="" src="${P.imgs[APP.pz]}"></div></div>`:"";
   return`<div class="ws"><div class="wsplan"><div class="syntb"><div class="row"><b>Aperçu du dossier</b><span class="src">${P?.imgs?.length?`${P.imgs.length} pages · A3 paysage`:""}</span>${fresh?`<span class="badge ok">À JOUR</span>`:P?`<span class="badge warn">MISE À JOUR…</span>`:""}</div><span class="hint">Clique une page pour l'agrandir.</span></div>${thumbs}</div>
    <div class="wsinfo xsticky"><div class="card"><h3>Fichiers</h3><div class="src mono">${esc(name)}</div><button class="primary" id="xPdf">Enregistrer le PDF</button>
      <button id="xMireAll">Enregistrer les mires (PNG, 1 par contrôleur)</button><button id="xJson">Exporter le projet (.json)</button>
      <div class="hint">Le PDF enregistré est exactement celui de l'aperçu.</div></div>
-    <div class="card"><h3>Cartouche</h3><div class="cart">${L.client?`<img alt="" src="${L.client.src}">`:""}${L.presta?`<img alt="" src="${L.presta.src}">`:""}<div><b>${esc(S.project.name)}</b><div class="src">${esc([S.project.venue,frDate(S.project.date)].filter(Boolean).join(" · "))}</div><div class="src">${esc(S.project.author?["Préparé par "+S.project.author,S.project.phone,S.project.email].filter(Boolean).join(" · "):"Préparé par : non renseigné")}</div></div></div><button data-tab="gen">Modifier dans Général</button></div>
+    <div class="card"><h3>Cartouche</h3><div class="cart">${L.client?`<img alt="" src="${esc(L.client.src)}">`:""}${L.presta?`<img alt="" src="${esc(L.presta.src)}">`:""}<div><b>${esc(S.project.name)}</b><div class="src">${esc([S.project.venue,frDate(S.project.date)].filter(Boolean).join(" · "))}</div><div class="src">${esc(S.project.author?["Préparé par "+S.project.author,S.project.phone,S.project.email].filter(Boolean).join(" · "):"Préparé par : non renseigné")}</div></div></div><button data-tab="gen">Modifier dans Général</button></div>
     <div class="card"><h3>Points à traiter${A.msgs.length?` · <span style="color:var(--bad)">${bad}</span> / <span style="color:var(--warn)">${warn}</span>`:""}</h3>${msgsHtml(A.msgs)}</div></div></div>${zoom}`}
 async function renderPreview(){const st=pdfStamp();if(APP.prevBusy){APP.prevAgain=true;return}APP.prevBusy=true;
   try{const r=await buildPdf();APP.pdf={...r,at:Date.now(),stamp:st};
     const lib=window.pdfjsLib;lib.GlobalWorkerOptions.workerSrc=window.__PDFJS_WORKER_URL||"https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
     const doc=await lib.getDocument({data:await r.blob.arrayBuffer(),isEvalSupported:false}).promise,imgs=[];
+    // Intention « print » : pdf.js dessine sans attendre l'affichage de la fenêtre (aperçu prêt même si LEDPrep est en arrière-plan).
     for(let i=1;i<=doc.numPages;i++){const pg=await doc.getPage(i),vp=pg.getViewport({scale:1}),cv=document.createElement("canvas");cv.width=vp.width;cv.height=vp.height;
-      await pg.render({canvasContext:cv.getContext("2d"),viewport:vp}).promise;imgs.push(cv.toDataURL("image/jpeg",.85))}
+      await pg.render({canvasContext:cv.getContext("2d"),viewport:vp,intent:"print"}).promise;imgs.push(cv.toDataURL("image/jpeg",.85))}
     APP.prev={stamp:st,imgs,titles:r.titles};
   }catch(e){toast("Aperçu impossible : "+e.message)}
   APP.prevBusy=false;if(APP.prevAgain){APP.prevAgain=false;if(S?.ui.tab==="export"){renderPreview();return}}if(S?.ui.tab==="export")renderStage()}
-async function savePdf(){const stamp=pdfStamp();let r=APP.pdf;if(!r||r.stamp!==stamp)r=await buildPdf();await offer(`${slug(S.project.name)}-production.pdf`,r.blob)}
+async function savePdf(){try{const stamp=pdfStamp();let r=APP.pdf;if(!r||r.stamp!==stamp)r=await buildPdf();await offer(`${slug(S.project.name)}-production.pdf`,r.blob)}catch(e){toast("PDF impossible : "+(e.message||e))}}
 
 /* ============ Fiches PDF (dalles) ============ */
 async function pdfText(file){const lib=window.pdfjsLib;if(!lib)throw new Error("Lecteur PDF non chargé");
@@ -1615,19 +1719,33 @@ async function runImport(){const f=$("#impFile")?.files?.[0],out=$("#impOut");if
     const nt=norm(txt);IMP={j,file:f.name,check:Object.fromEntries(["pitch_mm","width_mm","height_mm","px_w","px_h","weight_kg"].map(k=>{const v=j[k],q=j.quotes?.[k];return[k,v==null?"manquant":(q&&nt.includes(norm(q))?"cité : « "+q+" »":"citation introuvable")]}))};render();
   }catch(e){out.textContent="Lecture impossible : "+(e.code||e.message)}}
 
+/* ============ Annuler / Rétablir ============ */
+// Un instantané du projet (sans l'état d'écran) à chaque enregistrement automatique : 50 retours en arrière au plus.
+const HIST={u:[],r:[],last:null,pid:null,skip:false};
+const histSnap=()=>JSON.stringify(S,(k,v)=>k==="ui"||k==="modified"?undefined:v);
+function histReset(){HIST.u=[];HIST.r=[];HIST.pid=S?.pid;HIST.last=S?histSnap():null}
+function histPush(){if(!S)return;if(HIST.pid!==S.pid||HIST.skip){HIST.skip=false;if(HIST.pid!==S.pid){HIST.u=[];HIST.r=[];HIST.pid=S.pid}HIST.last=histSnap();return}
+  const cur=histSnap();if(cur!==HIST.last){if(HIST.last!=null){HIST.u.push(HIST.last);if(HIST.u.length>50)HIST.u.shift()}HIST.r=[];HIST.last=cur}}
+function histGo(from,to,msg){if(!S||APP.screen!=="edit")return;if(saveT){saveProject()}if(!from.length){toast(msg[1]);return}
+  to.push(HIST.last);HIST.last=from.pop();const ui=S.ui,pid=S.pid;S=normalize(Object.assign(JSON.parse(HIST.last),{pid,ui:Object.assign(ui,{sel:null})}));
+  HIST.skip=true;saveProject();render();toast(msg[0])}
+const undo=()=>histGo(HIST.u,HIST.r,["Annulé.","Rien à annuler."]),redo=()=>histGo(HIST.r,HIST.u,["Rétabli.","Rien à rétablir."]);
 /* ============ Enregistrement des projets ============ */
 let saveT;function persist(){if(!S||!S.pid)return;clearTimeout(saveT);saveT=setTimeout(()=>saveProject(),600)}
 function thumb(A){try{const cv=document.createElement("canvas");cv.width=480;cv.height=270;drawOverview(cv.getContext("2d"),480,270,A,true);return cv.toDataURL("image/jpeg",.7)}catch(e){return""}}
 function saveProject(){if(!S||!S.pid)return false;clearTimeout(saveT);S.modified=Date.now();
-  const used=new Set(S.tiles.map(t=>t.t)),usedP=new Set(S.ctrls.map(c=>c.model));S.libs={tpls:LIB.tpls.filter(t=>used.has(t.id)),procs:LIB.procs.filter(p=>usedP.has(p.id))};
+  // Types de dalles et contrôleurs utilisés : ceux de la bibliothèque, et ceux que le projet avait déjà (même retirés de la bibliothèque).
+  const used=new Set(S.tiles.map(t=>t.t)),usedP=new Set(S.ctrls.map(c=>c.model)),keep=(a,b,u)=>uniq([...a,...(b||[])]).filter(x=>u.has(x.id));
+  S.libs={tpls:keep(LIB.tpls,S.libs?.tpls,used),procs:keep(LIB.procs,S.libs?.procs,usedP)};histPush();
   if(!lsSet(PK(S.pid),S))return false;const a=analyse();
-  lsSet(IDX,[{id:S.pid,name:S.project.name,venue:S.project.venue,date:S.project.date,modified:S.modified,n:a.ts.length,walls:S.walls.map(w=>w.name).join(" · "),
-    ctrl:S.ctrls.filter(c=>S.walls.some(w=>w.ctrl===c.id)).map(c=>c.name).join(", "),status:a.status,thumb:thumb(a)},...projIndex().filter(x=>x.id!==S.pid)]);
+  if(!lsSet(IDX,[{id:S.pid,name:S.project.name,venue:S.project.venue,date:S.project.date,modified:S.modified,n:a.ts.length,walls:S.walls.map(w=>w.name).join(" · "),
+    ctrl:S.ctrls.filter(c=>S.walls.some(w=>w.ctrl===c.id)).map(c=>c.name).join(", "),status:a.status,thumb:thumb(a)},...projIndex().filter(x=>x.id!==S.pid)]))return false;
   APP.savedAt=new Date();const el=$("#saved");if(el)el.textContent="Enregistré à "+APP.savedAt.toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"});return true}
-function openProject(id){SYN.sel=null;const s=migrate(lsGet(PK(id)));if(!s){toast("Projet illisible.");return}mergeLibs(s.libs);S=s;S.pid=id;S.ui.tab="gen";S.ui.sel=null;APP.screen="edit";APP.savedAt=null;APP.pdf=null;IMP=null;
-  if(S._fixed){toast(`${S._fixed} dalle(s) avaient un identifiant en double : corrigé.`);delete S._fixed}render()}
+async function openProject(id){if(onDisk(IDX))await storeFetch(id);SYN.sel=null;const raw=lsGet(PK(id)),old=raw&&!raw.rules,s=migrate(raw);if(!s){toast("Projet illisible.");return}mergeLibs(s.libs);S=s;S.pid=id;histReset();S.ui.tab="gen";S.ui.sel=null;APP.screen="edit";APP.savedAt=null;APP.pdf=null;IMP=null;
+  if(S._fixed){toast(`${S._fixed} dalle(s) avaient un identifiant en double : corrigé.`);delete S._fixed}render();
+  if(old)setTimeout(()=>toast("Calculs mis à jour : facteur de puissance 0,95, protections remplies à 80 % au plus, accroche + 10 %. Vérifie les liaisons élec et l'accroche."),300)}
 function startProject(s,msg){normalize(s);mergeLibs(s.libs);s.pid=uid("p");S=s;S.ui.sel=null;APP.screen="edit";APP.pdf=null;IMP=null;saveProject();render();if(msg)toast(msg)}
-function firstRun(){if(lsGet(IDX))return;const old=load();lsSet(IDX,[]);if(old&&old.tiles?.length){S=old;S.pid=uid("p");saveProject();S=null}}
+function firstRun(){if(lsGet(IDX))return;const old=load();const rb=[];if(!onDisk(IDX))for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.startsWith("ledprep.p.")){const o=lsGet(k);if(o)rb.push({id:k.slice(10),name:o.project?.name||"Projet",venue:o.project?.venue||"",date:o.project?.date||"",modified:o.modified||0,n:(o.tiles||[]).length,walls:(o.walls||[]).map(w=>w.name).join(" · "),ctrl:""})}}lsSet(IDX,rb);if(rb.length)toast(`Liste des projets reconstruite (${rb.length}).`);if(old&&old.tiles?.length){S=old;S.pid=uid("p");saveProject();S=null}}
 
 /* ============ Écrans ============ */
 const TABS=[["gen","Général"],["mur","Écran"],["data","Câblage data"],["elec","Liaisons élec"],["rig","Accroche"],["mire","Mire"],["syn","Synoptique"],["export","Export"]];
@@ -1636,7 +1754,7 @@ let CV=null,TF=null,A=null,TIP=null;
 const W_=()=>S.walls.find(w=>w.id===S.ui.wall)||S.walls[0];
 const C_=()=>{const w=W_();return S.ctrls.find(c=>c.id===w?.ctrl)};
 function f(label,html,wide){return`<label class="f${wide?" wide":""}"><span>${label}</span>${html}</label>`}
-function num(id,v,step=1,min=0){return`<input id="${id}" type="number" value="${v??""}" step="${step}" min="${min}">`}
+function num(id,v,step=1,min=0){return`<input id="${esc(id)}" type="number" value="${esc(v)}" step="${esc(step)}" min="${esc(min)}">`}
 function sel(id,opts,v){return`<select id="${id}">${opts.map(([k,l])=>`<option value="${esc(k)}"${String(k)===String(v)?" selected":""}>${esc(l)}</option>`).join("")}</select>`}
 // 16 motifs : coin de départ × lignes ou colonnes × serpentin (S) ou retour du même côté (Z).
 function patSvg(order,corner,serp){const t=[];for(let r=1;r<=3;r++)for(let c=1;c<=4;c++)t.push({c,r});const o=orderTiles(t,order,serp,corner),X=c=>4+(c-.5)*9,Y=r=>4+(r-.5)*9;
@@ -1664,7 +1782,10 @@ function linesSvg(ax,dir){const X=c=>4+(c-.5)*9,Y=r=>4+(r-.5)*9;let g="";
   else for(let c=1;c<=4;c++){const a=dir==="+"?1:3,b=dir==="+"?3:1;g+=`<polyline points="${X(c)},${Y(a)} ${X(c)},${Y(b)}" stroke="currentColor" stroke-width="1.6"/><circle cx="${X(c)}" cy="${Y(a)}" r="2.4" fill="currentColor"/>`}
   return`<svg viewBox="0 0 44 35" aria-hidden="true"><rect x="4" y="4" width="36" height="27" fill="none" stroke="currentColor" stroke-opacity=".25"/>${g}</svg>`}
 const CORNERS=[["BL","En bas à gauche"],["BR","En bas à droite"],["TL","En haut à gauche"],["TR","En haut à droite"]];
-function render(){
+// Après chaque mise à jour de l'écran, le champ qui avait le focus le retrouve (navigation au clavier).
+function render(){const ae=document.activeElement,fid=ae&&ae!==document.body&&ae.id?ae.id:null;let ss=null;try{ss=ae&&typeof ae.selectionStart==="number"?[ae.selectionStart,ae.selectionEnd]:null}catch(_){}
+  render0();if(fid){const e=document.getElementById(fid);if(e&&e!==document.activeElement&&!e.disabled&&e.offsetParent){e.focus({preventScroll:true});if(ss)try{e.setSelectionRange(ss[0],ss[1])}catch(_){}}}}
+function render0(){
   const home=APP.screen==="home"||!S;document.body.classList.toggle("work",!home);$("#home").hidden=!home;$("#editor").hidden=home;$("#hdrEdit").hidden=home;$("#tabsWrap").hidden=home;
   $("#crumb").innerHTML=home?"préparation écran LED":`<b>${esc(S.project.name)}</b>${S.project.venue?" · "+esc(S.project.venue):""}`;
   if(home){renderHome();return}
@@ -1672,7 +1793,7 @@ function render(){
   $("#tabs").innerHTML=TABS.map(([k,l])=>`<button data-tab="${k}" class="${S.ui.tab===k?"on":""}">${l}</button>`).join("");
   const st=$("#status");st.className="badge "+A.status;st.textContent={bad:`${A.msgs.filter(m=>m[0]==="bad").length} POINT(S) À TRAITER`,warn:"À VÉRIFIER",ok:"PRÊT"}[A.status];
   const wt=WALL_TABS.includes(S.ui.tab);
-  $("#wtabs").innerHTML=wt?`<span class="lbl">Mur</span>${S.walls.map(w=>`<button data-wsel="${w.id}" class="${w.id===S.ui.wall?"on":""}">${esc(w.name)}<small>${A.W[w.id]?.ts.length||0}</small></button>`).join("")}<button id="wAdd" class="ghost">＋ Ajouter un mur</button>`:"";
+  $("#wtabs").innerHTML=wt?`<span class="lbl">Mur</span>${S.walls.map(w=>`<button data-wsel="${esc(w.id)}" class="${w.id===S.ui.wall?"on":""}">${esc(w.name)}<small>${A.W[w.id]?.ts.length||0}</small></button>`).join("")}<button id="wAdd" class="ghost">＋ Ajouter un mur</button>`:"";
   $("#wtabs").hidden=!wt;$("#main").className=S.ui.tab==="gen"?"":"";renderSide();renderStage();persist()}
 function kpisWall(){const X0=A.W[S.ui.wall],w=W_(),d=wallDims(w);if(!X0)return"";
   return`<div class="kpis"><div class="kpi"><span>Dalles</span><b>${X0.ts.length}</b></div><div class="kpi"><span>Taille (m)</span><b>${m2(d.wm)}×${m2(d.hm)}</b></div><div class="kpi"><span>Pixels</span><b>${X0.b.w} × ${X0.b.h}</b></div>
@@ -1682,11 +1803,11 @@ function msgsHtml(list){return`<div class="msgs">${list.length?list.map(([k,t])=
 const wallMsgs=()=>{const w=W_(),pre=S.walls.length>1?w.name+" · ":"";return A.msgs.filter(m=>S.walls.length<2||m[1].startsWith(pre)||m[1].startsWith(w.name+" ")||A.W[w.id]?.ts.some(t=>m[1].startsWith(t.full)))};
 function libList(){const q=norm(S.ui.q),m=t=>!q||norm(`${t.name} ${t.pxW}x${t.pxH} ${t.rv}`).includes(q),w=W_();
   const groups=[["recent",S.recent.map(tplById).filter(Boolean)],["stock",T_STOCK],["perso",uniq([...LIB.tpls,...(S.libs.tpls||[])])],["gen",T_GEN],["vmp",T_VMP]];
-  return groups.map(([g,a])=>{a=a.filter(t=>m(t)&&(!isHidden(t.id)||t.id===w.t));if(!a.length)return"";return`<div class="grp">${GRP_LABEL[g]}</div>`+a.map(t=>`<button data-tpl="${esc(t.id)}" class="${w.t===t.id?"on":""}"><span>${esc(t.name)}</span><small>${t.pxW}×${t.pxH}${t.rv?" · "+esc(t.rv):""}</small></button>`).join("")}).join("")||`<div class="grp">Aucun résultat</div>`}
+  return groups.map(([g,a])=>{a=a.filter(t=>m(t)&&(!isHidden(t.id)||t.id===w.t));if(!a.length)return"";return`<div class="grp">${GRP_LABEL[g]}</div>`+a.map(t=>`<button data-tpl="${esc(t.id)}" class="${w.t===t.id?"on":""}"><span>${esc(t.name)}</span><small>${esc(t.pxW)}×${esc(t.pxH)}${t.rv?" · "+esc(t.rv):""}</small></button>`).join("")}).join("")||`<div class="grp">Aucun résultat</div>`}
 const projCard=()=>`<div class="card"><h3>Projet</h3>${f("Nom",`<input id="pName" value="${esc(S.project.name)}">`)}${f("Lieu",`<input id="pVenue" value="${esc(S.project.venue)}">`)}${f("Date",`<input id="pDate" inputmode="numeric" placeholder="JJ/MM/AAAA" value="${esc(frDate(S.project.date))}">`)}${f("Préparé par",`<input id="pAuthor" value="${esc(S.project.author)}">`)}${f("Téléphone",`<input id="pPhone" value="${esc(S.project.phone||"")}">`)}${f("E-mail",`<input id="pMail" value="${esc(S.project.email||"")}">`)}
   ${meName()&&(S.project.author!==meName()||S.project.phone!==ME().phone||S.project.email!==ME().email)?`<button id="pMe">Reprendre mes coordonnées</button>`:""}</div>`;
 const viewCard=()=>`<div class="card"><h3>Vue</h3><div class="btns"><button id="vFront" class="${S.ui.view==="front"?"on":""}">Face (public)</button><button id="vBack" class="${S.ui.view==="back"?"on":""}">Arrière (technicien)</button></div></div>`;
-function logoBox(k,label){const lg=S.logos[k];return`<div class="logo"><div class="box">${lg?`<img alt="" src="${lg.src}">`:"<span>aucun logo</span>"}</div><div class="btns" style="flex-direction:column;align-items:flex-start"><b style="font-size:13px">${label}</b>${BANK().length?`<select data-lgsel="${k}"><option value="">Choisir dans la banque…</option>${BANK().map(x=>`<option value="${x.id}"${lg&&lg.src===x.src?" selected":""}>${esc(x.name)}</option>`).join("")}</select>`:""}<div class="btns"><button data-logo="${k}">${lg?"Autre fichier":"Ajouter un fichier"}</button>${lg?`<button data-logodel="${k}">Retirer</button>`:""}</div></div></div>`}
+function logoBox(k,label){const lg=S.logos[k];return`<div class="logo"><div class="box">${lg?`<img alt="" src="${esc(lg.src)}">`:"<span>aucun logo</span>"}</div><div class="btns" style="flex-direction:column;align-items:flex-start"><b style="font-size:13px">${esc(label)}</b>${BANK().length?`<select data-lgsel="${esc(k)}"><option value="">Choisir dans la banque…</option>${BANK().map(x=>`<option value="${esc(x.id)}"${lg&&lg.src===x.src?" selected":""}>${esc(x.name)}</option>`).join("")}</select>`:""}<div class="btns"><button data-logo="${esc(k)}">${lg?"Autre fichier":"Ajouter un fichier"}</button>${lg?`<button data-logodel="${esc(k)}">Retirer</button>`:""}</div></div></div>`}
 // Contrôleurs en tableau compact (mêmes champs que les anciennes cartes).
 function ctrlTable(){const ip="style=\"width:100%\"";
   return`<div class="tblw"><table class="ctab"><tr><th>Nom</th><th>Modèle</th><th>Adresse IP</th><th>Ports</th><th>Fibre</th><th>Canvas (sortie)</th><th>Murs</th><th></th></tr>${S.ctrls.map((c,i)=>{const walls=S.walls.filter(w=>w.ctrl===c.id),bkFor=S.walls.filter(w=>w.red?.mode==="ctrl"&&w.red.ctrl===c.id),preset=CANVAS_PRESETS.find(([w,h])=>w===c.cw&&h===c.ch);
@@ -1695,13 +1816,6 @@ function ctrlTable(){const ip="style=\"width:100%\"";
      <td><div class="pair">${sel("kV_"+i,[...CANVAS_PRESETS.map(([w,h])=>[`${w}x${h}`,`${w} × ${h}`]),["custom","Sur mesure"]],preset&&!S.ui.cvCustom?.[c.id]?`${c.cw}x${c.ch}`:"custom")}${preset&&!S.ui.cvCustom?.[c.id]?"":`${num("kW_"+i,c.cw,1,1)}<span>×</span>${num("kH_"+i,c.ch,1,1)}`}</div></td>
      <td class="src">${[...walls.map(w=>esc(w.name)),...bkFor.map(w=>"secours "+esc(w.name))].join(", ")||"—"}</td>
      <td style="white-space:nowrap"><button data-kfit="${i}" title="Ajuster le canvas aux murs">Ajuster</button> <button data-kdel="${i}" ${walls.length||bkFor.length?"disabled title=\"Relie d'abord ses murs à un autre contrôleur\"":""}>✕</button></td></tr>`}).join("")}</table></div>`}
-function ctrlCard(c,i){const walls=S.walls.filter(w=>w.ctrl===c.id),bkFor=S.walls.filter(w=>w.red?.mode==="ctrl"&&w.red.ctrl===c.id),preset=CANVAS_PRESETS.find(([w,h])=>w===c.cw&&h===c.ch);
-  return`<div class="card" style="gap:7px"><div class="row" style="justify-content:space-between"><h2 style="font-size:16px">${esc(c.name)}</h2><span class="src">${[...walls.map(w=>esc(w.name)),...bkFor.map(w=>"secours de "+esc(w.name))].join(", ")||"aucun mur"}</span></div>
-   ${f("Modèle",sel("kM_"+i,procOpts(c.model),c.model),true)}
-   ${f("Nom",`<input id="kN_${i}" value="${esc(c.name)}">`)}${f("Adresse IP",`<input id="kI_${i}" value="${esc(c.ip)}" placeholder="192.168.0.10">`)}${procById(c.model)?.ports?f("Ports",`<b class="big">${c.ports}</b>`):f("Ports (modèle modulaire)",num("kP_"+i,c.ports,1,0))}${f("Ports fibre (SFP)",num("kF_"+i,ctrlSfp(c),1,0))}
-   ${f("Canvas (sortie)",sel("kV_"+i,[...CANVAS_PRESETS.map(([w,h])=>[`${w}x${h}`,`${w} × ${h}`]),["custom","Sur mesure"]],preset?`${c.cw}x${c.ch}`:"custom"))}
-   ${f("Largeur × hauteur (px)",`<div class="pair">${num("kW_"+i,c.cw,1,1)}<span>×</span>${num("kH_"+i,c.ch,1,1)}</div>`,true)}
-   <div class="btns"><button data-kfit="${i}">Ajuster le canvas aux murs</button><button data-kdel="${i}" ${walls.length||bkFor.length?"disabled title=\"Relie d'abord ses murs à un autre contrôleur\"":""}>Supprimer</button></div></div>`}
 let SIDE_R="";
 function renderSide(){const t=S.ui.tab,w=W_(),c=C_(),main=$("#main");let h="";main.className="";SIDE_R="";
   if(t==="gen"){main.className="full";$("#side").innerHTML="";return}
@@ -1737,7 +1851,7 @@ function renderSide(){const t=S.ui.tab,w=W_(),c=C_(),main=$("#main");let h="";ma
      :`<div class="hint" style="padding:0 2px">Maj + glisser sur le plan : sélectionne une zone de dalles pour choisir son sens de câblage. Ctrl + clic : ajoute ou retire une dalle.</div>`;
     h=selCard+`<div class="card"><h3>Contrôleur de ce mur</h3>${f("Contrôleur",sel("mCtrl",[...S.ctrls.map(k=>[k.id,`${k.name} (${procById(k.model)?.name||"?"})`]),["new","＋ Nouveau contrôleur"]],w.ctrl))}
       ${f("Modèle",sel("dkM",procOpts(c.model),c.model),true)}${f("Nom",`<input id="dkN" value="${esc(c.name)}">`)}${f("Adresse IP",`<input id="dkI" value="${esc(c.ip)}">`)}${P?.ports?f("Ports",`<b class="big">${c.ports}</b>`):f("Ports (modèle modulaire)",num("dkP",c.ports,1,0))}${f("Ports fibre (SFP)",num("dkF",ctrlSfp(c),1,0))}</div>
-     <div class="card"><h3>Câblage automatique</h3>${f("Dalles par port (0 = le maximum)",num("dMax",w.data.max,1,0))}<div class="src">Avec cette dalle, un port porte au plus ${A.W[w.id]?.ts.length?tilesPerPort(A.W[w.id].ts[0].T):"—"} dalles.</div>
+     <div class="card"><h3>Signal</h3>${f("Fréquence",sel("sFps",[[30,"30 Hz"],[50,"50 Hz"],[60,"60 Hz"],[100,"100 Hz"],[120,"120 Hz"]],+S.sig.fps||60))}${f("Profondeur de couleur",sel("sBits",[[8,"8 bits"],[10,"10 bits"],[12,"12 bits"]],+S.sig.bits||8))}<div class="hint">Un port porte ${fmt(portCap())} px avec ces réglages (650 000 px à 60 Hz / 8 bits). Vaut pour tout le projet.</div></div><div class="card"><h3>Câblage automatique</h3>${f("Dalles par port (0 = le maximum)",num("dMax",w.data.max,1,0))}<div class="src">Avec cette dalle, un port porte au plus ${A.W[w.id]?.ts.length?tilesPerPort(A.W[w.id].ts[0].T):"—"} dalles.</div>
       <b style="font-size:13px">Sens du câble</b>${patternPicker("d",w.data)}
       ${f("Recâbler quand le mur change",`<input id="dLive" type="checkbox"${w.data.live?" checked":""}>`)}<div class="btns"><button class="primary" id="dQuick">Câbler ce mur</button></div>
       <div class="hint">Pour câbler à la main : choisis un port sous le plan, puis clique les dalles dans l'ordre du câble.</div></div>
@@ -1748,15 +1862,15 @@ function renderSide(){const t=S.ui.tab,w=W_(),c=C_(),main=$("#main");let h="";ma
   else if(t==="elec"){const e=w.elec;
     const T=wallDims(w).T,pw=tplPower(T);
     h=`<div class="card"><h3>Liaisons électriques</h3>${f("Mode",sel("eMode",[["auto","Automatique"],["manual","À la main"]],e.mode))}
-     ${e.mode==="auto"?`${(()=>{const M=elecMax(A.W[w.id]?.ts||[],e);return f("Dalles max par liaison",`<input id="eMax" type="number" min="0" step="1" value="${+e.max>0?e.max:""}" placeholder="auto">`)+
-       `<div class="hint">${M.auto?(M.n===Infinity?"Automatique : puissance de dalle inconnue, une liaison par ligne entière.":`Automatique : ${M.n} dalles max (protection ${e.breaker} A, ${fmt(M.P)} W par dalle).`)+" Saisis un nombre pour l'imposer.":"Valeur imposée. Vide le champ pour revenir en automatique."}</div>`})()}<b style="font-size:13px">Sens de la liaison</b>${patternPicker("e",e)}
+     ${e.mode==="auto"?`${(()=>{const M=elecMax(A.W[w.id]?.ts||[],e);return f("Dalles max par liaison",`<input id="eMax" type="number" min="0" step="1" value="${+e.max>0?esc(e.max):""}" placeholder="auto">`)+
+       `<div class="hint">${M.auto?(M.n===Infinity?"Automatique : puissance de dalle inconnue, une liaison par ligne entière.":`Automatique : ${M.n} dalles max (protection ${e.breaker} A remplie à ${RU().fill} % au plus, FP ${pctTxt(RU().fp)}, ${fmt(M.P)} W par dalle${M.L?`, ${M.L} max par ligne d'après la fiche`:""}).`)+" Saisis un nombre pour l'imposer.":"Valeur imposée. Vide le champ pour revenir en automatique."}</div>`})()}<b style="font-size:13px">Sens de la liaison</b>${patternPicker("e",e)}
        ${e.corner==="L"?elecLinesUI(w):e.corner==="C"?`<div class="hint">Chaque ligne est alimentée depuis son centre : une moitié part vers la gauche, l'autre vers la droite.</div>`:""}`
       :`<div class="hint">Liaison en cours : <b>L${S.ui.curLink+1}</b>. Clique les dalles dans l'ordre.</div><div class="btns"><button id="eNew">Nouvelle liaison</button><button id="ePrev">◀</button><button id="eNext">▶</button><button id="eFromAuto">Partir de l'auto</button><button id="eClear">Tout effacer</button></div>`}</div>
-`;SIDE_R=`<div class="card"><h3>Consommation</h3><div class="src">${esc(T.name)}</div>${f("Puissance max par dalle (W)",num("ePmax",pw.max,1,0))}${f("Puissance moyenne par dalle (W)",num("ePavg",pw.avg,1,0))}
-      ${f("Protection par liaison (A)",sel("eBrk",[[10,"10 A"],[16,"16 A"],[20,"20 A"],[25,"25 A"],[32,"32 A"]],e.breaker))}<div class="hint">Calcul en monophasé 230 V. La puissance saisie vaut pour cette dalle dans tous tes projets.</div></div>`+viewCard()}
+`;SIDE_R=`<div class="card"><h3>Consommation</h3><div class="src">${esc(T.name)}</div>${f("Puissance max par dalle (W)",num("ePmax",pw.max,1,0))}${f("Puissance moyenne par dalle (W)",num("ePavg",pw.avg,1,0))}${f("Dalles max par ligne (fiche)",num("eLine",pw.line,1,0))}
+      ${f("Protection par liaison (A)",sel("eBrk",[[10,"10 A"],[16,"16 A"],[20,"20 A"],[25,"25 A"],[32,"32 A"]],e.breaker))}<div class="hint">La puissance et le nombre max par ligne saisis valent pour cette dalle dans tous tes projets.</div></div><div class="card"><h3>Règles du projet</h3>${f("Facteur de puissance",num("eFp",RU().fp,0.01,0.5))}${f("Remplissage max d'une protection (%)",num("eFill",RU().fill,1,30))}<div class="hint">Courant = puissance ÷ (230 V × facteur de puissance). Une liaison au-delà du remplissage max est signalée : il faut garder de la marge pour les pointes.</div></div>`+viewCard()}
   else if(t==="rig"){const R=w.rig;h=`<div class="card"><h3>Bumpers et points</h3>${f("Colonnes par bumper",num("rCols",R.bumperCols,1,1))}${f("Poids d'un bumper (kg)",num("rKg",R.bumperKg,.1))}
       ${f("CMU du bumper (kg)",num("rWll",R.bumperWLL))}${f("Points par bumper",num("rPts",R.points,1,1))}${f("CMU par point (kg)",num("rCmu",R.cmu))}${f("Dalles max suspendues",num("rMax",R.maxRows,1,1))}
-      <div class="hint">Valeurs de la fiche bumper et du moteur. Pas de coefficient dynamique dans le calcul.</div></div>
+      ${f("Marge câblage et accessoires (%)",num("rMarg",RU().rig,1,0))}<div class="hint">Charges = poids des dalles + ${RU().rig} % (câblage, élingues, manilles), plus le bumper. Valeurs de la fiche bumper et du moteur ; pas de coefficient dynamique. La marge vaut pour tout le projet.</div></div>
      <div class="card"><h3>Matériel par point d'accroche</h3>${f("Accroche",sel("rAtt",[["spanset","Élingue (spanset)"],["crochet","Crochet sur pont"]],R.attach||"spanset"))}
       ${R.attach==="crochet"?"":f("Longueur d'élingue (m)",num("rLen",R.slingLen??2,.5,0))}${f("Manilles par point",num("rSh",R.shackles??1,1,0))}
       <div class="hint">Sert à la liste de matériel d'accroche (page Charges d'accroche et liste de matériel du dossier).</div></div>`}
@@ -1771,7 +1885,7 @@ function renderSide(){const t=S.ui.tab,w=W_(),c=C_(),main=$("#main");let h="";ma
   $("#side").innerHTML=h;document.querySelectorAll("#side [data-mixed]").forEach(x=>x.indeterminate=true)}
 function portBar(){const w=W_(),c=C_(),rows=A.portRows.filter(r=>r.c===c);
   return`<div class="ports"><div class="pg"><span class="pl">${esc(c.name)}${c.ip?" · "+esc(c.ip):""}</span>${rows.map(r=>{const other=r.n&&(r.wid!==w.id||r.backup),col=PORT_COLORS[(r.backup?r.color:r.j)%PORT_COLORS.length];
-    return`<button class="pb${S.ui.port===r.key?" sel":""}${r.over?" over":""}${other?" other":""}" data-port="${r.key}" style="border-left-color:${col};${r.backup?"border-left-style:dashed":""}" title="${esc(r.label)}${r.backup?" · secours de "+esc(A.portRows.find(x=>x.key===r.mainKey)?.label||""):other?" · utilisé par "+esc(r.wn):""}"><b>${r.i+1}</b><span>${r.backup?"secours":other?esc(r.wn).slice(0,10):`${r.n} dalle${r.n>1?"s":""}`}</span><span>${Math.round(r.px/A.cap*100)} %</span></button>`}).join("")||`<span class="hint">Indique le nombre de ports du contrôleur.</span>`}</div>
+    return`<button class="pb${S.ui.port===r.key?" sel":""}${r.over?" over":""}${other?" other":""}" data-port="${esc(r.key)}" style="border-left-color:${col};${r.backup?"border-left-style:dashed":""}" title="${esc(r.label)}${r.backup?" · secours de "+esc(A.portRows.find(x=>x.key===r.mainKey)?.label||""):other?" · utilisé par "+esc(r.wn):""}"><b>${r.i+1}</b><span>${r.backup?"secours":other?esc(r.wn).slice(0,10):`${r.n} dalle${r.n>1?"s":""}`}</span><span>${Math.round(r.px/A.cap*100)} %</span></button>`}).join("")||`<span class="hint">Indique le nombre de ports du contrôleur.</span>`}</div>
    <div class="btns"><button id="pClear">Vider le port choisi</button><button id="pClearAll">Vider les ports de ce mur</button></div></div>`}
 function renderStage(){const t=S.ui.tab,w=W_(),X0=A.W[w?.id];let h="";
   // Général : totaux du projet, puis 3 colonnes (projet / murs + contrôleurs / points à traiter).
@@ -1785,7 +1899,7 @@ function renderStage(){const t=S.ui.tab,w=W_(),X0=A.W[w?.id];let h="";
        ${f("Dalle n° 1 de chaque ligne",sel("lbCols",[["front","À gauche vu de face"],["back","À gauche vu de l'arrière"]],S.label.cols),true)}<div class="ex">Exemple : ${esc(labelExample(S.label))}</div></div></div>
      <div class="gcol"><div class="card"><div class="row" style="justify-content:space-between"><h3>Murs du projet</h3><button id="wAdd">＋ Ajouter un mur</button></div><canvas class="cv" id="ovCv" style="height:200px"></canvas>
       <div class="tblw"><table><tr><th>Mur</th><th>Dalle</th><th>Taille</th><th>Pixels</th><th>Contrôleur</th><th>Ports</th><th>Poids</th><th></th></tr>
-     ${S.walls.map(x=>{const z=wallDims(x),Y=A.W[x.id];return`<tr><td><button class="ghost" data-goto="${x.id}" style="padding:0;color:var(--accent)">${esc(x.name)}</button></td><td>${esc(z.T.name)}</td><td>${m2(z.wm)} × ${m2(z.hm)} m</td><td>${Y.b.w} × ${Y.b.h}</td><td>${esc(Y.c.name)}</td><td>${Y.ports.length}</td><td>${Y.rig.missing?"?":Y.rig.total.toFixed(0)+" kg"}</td><td><button data-wdel="${x.id}" ${S.walls.length<2?"disabled":""}>Supprimer</button></td></tr>`}).join("")}</table></div></div>
+     ${S.walls.map(x=>{const z=wallDims(x),Y=A.W[x.id];return`<tr><td><button class="ghost" data-goto="${esc(x.id)}" style="padding:0;color:var(--accent)">${esc(x.name)}</button></td><td>${esc(z.T.name)}</td><td>${m2(z.wm)} × ${m2(z.hm)} m</td><td>${Y.b.w} × ${Y.b.h}</td><td>${esc(Y.c.name)}</td><td>${Y.ports.length}</td><td>${Y.rig.missing?"?":Y.rig.total.toFixed(0)+" kg"}</td><td><button data-wdel="${esc(x.id)}" ${S.walls.length<2?"disabled":""}>Supprimer</button></td></tr>`}).join("")}</table></div></div>
       <div class="card"><div class="row" style="justify-content:space-between"><h3>Contrôleurs</h3><button id="kAdd">＋ Ajouter un contrôleur</button></div>${ctrlTable()}</div></div>
      <div class="gcol"><div class="card"><h3>Points à traiter${A.msgs.length?` · <span style="color:var(--bad)">${bad}</span> / <span style="color:var(--warn)">${warn}</span>`:""}</h3>${msgsHtml(A.msgs)}</div></div></div>`}
   // Onglets de travail : réglages à gauche (#side), plan au centre sur toute la hauteur, informations du mur à droite.
@@ -1793,10 +1907,10 @@ function renderStage(){const t=S.ui.tab,w=W_(),X0=A.W[w?.id];let h="";
     if(t==="mur")info=msgsHtml(wallMsgs().filter(m=>/canvas|superposées|type de dalle|Poids|vide/i.test(m[1])));
     if(t==="data")info=`<div class="card"><h3>Ports de ce mur</h3><div class="tblw"><table class="fit nw"><tr><th>Port</th><th>Trajet</th><th>Dalles</th><th>Charge</th></tr>${X0.ports.map(r=>`<tr><td><span class="sw" style="background:${PORT_COLORS[r.j%PORT_COLORS.length]}"></span>P${r.i+1}${r.bkLabel?` <span class="src" title="secours ${esc(r.bkLabel)}">↺ ${esc(r.bkLabel.replace(r.c.name+" ",""))}</span>`:""}</td><td class="mono">${tileLab(A,r.ids[0])} → ${tileLab(A,r.ids[r.ids.length-1])}</td><td>${r.n}</td><td style="color:var(--${r.over?"bad":"fg"})">${Math.round(r.px/A.cap*100)} %</td></tr>`).join("")}</table></div></div>`+msgsHtml(wallMsgs().filter(m=>/port|câble data|chargé|contrôleur|secours/i.test(m[1])));
     let top="";if(t==="elec"){const P=X0.pwr,kw=v=>v==null?"—":(v/1000).toLocaleString("fr-FR",{maximumFractionDigits:2})+" kW",amp=v=>v==null?"—":v.toFixed(1).replace(".",",")+" A";
-      top=`<div class="kpi"><span>Puissance max</span><b>${kw(P.max)}</b></div><div class="kpi"><span>Puissance moyenne</span><b>${kw(P.avg)}</b></div><div class="kpi"><span>Courant (mono)</span><b>${amp(P.max==null?null:P.max/230)}</b></div><div class="kpi"><span>Par phase (tri)</span><b>${amp(P.max==null?null:P.max/3/230)}</b></div>`;info=`
-      ${P.known?"":`<div class="msg warn">Renseigne la puissance de la dalle (à gauche) pour calculer les charges.</div>`}${msgsHtml(wallMsgs().filter(m=>/alimentation|protection/i.test(m[1])))}
-      <div class="card"><h3>Liaisons (${X0.ln.length})</h3><div class="tblw"><table class="fit nw"><tr><th>Liaison</th><th>Trajet</th><th>Dalles</th><th>Max</th><th>Courant</th></tr>${X0.ln.map((l,i)=>{const q=P.links[i];return`<tr><td><span class="sw" style="background:${ELEC_COLORS[i%ELEC_COLORS.length]}"></span>L${i+1}</td><td class="mono">${tileLab(A,l[0])} → ${tileLab(A,l[l.length-1])}</td><td>${l.length}</td><td>${q?fmt(q.max)+" W":"—"}</td><td style="color:var(--${q&&q.amp>w.elec.breaker?"bad":"fg"})">${q?amp(q.amp):"—"}</td></tr>`}).join("")}</table></div></div>`}
-    if(t==="rig")info=`<div class="kpis"><div class="kpi"><span>Poids par dalle</span><b>${tileKg(X0)==null?"?":String(tileKg(X0)).replace(".",",")} kg</b></div><div class="kpi"><span>Bumper</span><b>${w.rig.bumperKg} kg</b></div><div class="kpi"><span>Total (bumpers inclus)</span><b>${X0.rig.missing?"?":X0.rig.total.toFixed(0)+" kg"}</b></div></div>
+      top=`<div class="kpi"><span>Puissance max</span><b>${kw(P.max)}</b></div><div class="kpi"><span>Puissance moyenne</span><b>${kw(P.avg)}</b></div><div class="kpi"><span>Courant (mono)</span><b>${amp(P.max==null?null:ampOf(P.max))}</b></div><div class="kpi"><span>Par phase (tri)</span><b>${amp(P.max==null?null:ampOf(P.max)/3)}</b></div>`;info=`
+      ${P.known?"":`<div class="msg warn">Renseigne la puissance de la dalle (à gauche) pour calculer les charges.</div>`}${msgsHtml(wallMsgs().filter(m=>/alimentation|protection|même ligne/i.test(m[1])))}
+      <div class="card"><h3>Liaisons (${X0.ln.length})</h3><div class="tblw"><table class="fit nw"><tr><th>Liaison</th><th>Trajet</th><th>Dalles</th><th>Max</th><th>Courant</th></tr>${X0.ln.map((l,i)=>{const q=P.links[i];return`<tr><td><span class="sw" style="background:${ELEC_COLORS[i%ELEC_COLORS.length]}"></span>L${i+1}</td><td class="mono">${tileLab(A,l[0])} → ${tileLab(A,l[l.length-1])}</td><td>${l.length}</td><td>${q?fmt(q.max)+" W":"—"}</td><td style="color:var(--${q&&q.amp>w.elec.breaker?"bad":q&&q.amp>w.elec.breaker*RU().fill/100?"warn":"fg"})">${q?amp(q.amp):"—"}</td></tr>`}).join("")}</table></div></div>`}
+    if(t==="rig")info=`<div class="kpis"><div class="kpi"><span>Poids par dalle</span><b>${tileKg(X0)==null?"?":String(tileKg(X0)).replace(".",",")} kg</b></div><div class="kpi"><span>Bumper</span><b>${w.rig.bumperKg} kg</b></div><div class="kpi"><span>Total (bumpers et marge inclus)</span><b>${X0.rig.missing?"?":X0.rig.total.toFixed(0)+" kg"}</b></div></div>
       <div class="card"><h3>Matériel d'accroche</h3><div class="tblw"><table class="fit"><tr><th>Article</th><th>Qté</th></tr>${rigMaterial(w,X0).map(([n,q])=>`<tr><td>${esc(n)}</td><td>${q}</td></tr>`).join("")}</table></div></div>
       <div class="card"><h3>Bumpers (${X0.rig.bumpers.length})</h3><div class="tblw"><table><tr><th>Bumper</th><th>Colonnes</th><th>Total</th><th>Par point</th></tr>${X0.rig.bumpers.map(b=>`<tr><td>B${b.i+1}</td><td class="mono">${esc(b.lab)}</td><td>${b.missing?"?":b.kg.toFixed(0)+" kg"}</td><td style="color:var(--${b.perPt>w.rig.cmu?"bad":"fg"})">${b.missing?"?":b.perPt.toFixed(0)+" kg"}</td></tr>`).join("")}</table></div></div>`+msgsHtml(wallMsgs().filter(m=>/Bumper|Poids|CMU|suspend/i.test(m[1])));
     // Data et élec : chiffres en ligne au-dessus du plan, ports sous le plan (data), réglages secondaires à droite.
@@ -1860,7 +1974,7 @@ function renderConfig(){const ct=APP.cfgTab||"me",q=norm(APP.cq||""),hid=LIB.hid
   if(ct==="me"){const M=ME();body=`<div class="cfggrid"><div class="card"><h3>Mes coordonnées</h3><div class="wgrid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
       ${f("Prénom",`<input data-me="first" value="${esc(M.first)}">`,true)}${f("Nom",`<input data-me="last" value="${esc(M.last)}">`,true)}${f("Téléphone",`<input data-me="phone" inputmode="tel" value="${esc(M.phone)}">`,true)}${f("E-mail",`<input data-me="email" type="email" value="${esc(M.email)}">`,true)}${f("Société",`<input data-me="company" value="${esc(M.company)}">`,true)}</div>
       <div class="hint">Repris automatiquement dans chaque nouveau projet (« Préparé par », téléphone, e-mail) et dans le cartouche du PDF. Modifiable ensuite projet par projet.</div></div>
-      <div class="card"><h3>Logo prestataire par défaut</h3>${(()=>{const d=BANK().find(x=>x.id===LIB.defPresta);return d?`<div class="logo"><div class="box"><img alt="" src="${d.src}"></div><b>${esc(d.name)}</b></div>`:`<div class="src">Aucun. Ajoute tes logos dans l'onglet Logos et choisis celui par défaut.</div>`})()}</div></div>`}
+      <div class="card"><h3>Logo prestataire par défaut</h3>${(()=>{const d=BANK().find(x=>x.id===LIB.defPresta);return d?`<div class="logo"><div class="box"><img alt="" src="${esc(d.src)}"></div><b>${esc(d.name)}</b></div>`:`<div class="src">Aucun. Ajoute tes logos dans l'onglet Logos et choisis celui par défaut.</div>`})()}</div></div>`}
   else if(ct==="upd"){const u=APP.upd||{},cur=document.querySelector(".brand .ver")?.textContent||"";
     body=`<div class="cfggrid"><div class="card"><h3>Mises à jour</h3>${LOCALSRV?`<div class="kpis"><div class="kpi"><span>Version installée</span><b>${esc(cur)}</b></div><div class="kpi"><span>Dernière version disponible</span><b>${u.available?"v"+esc(u.available):u.error?"—":"à jour"}</b></div></div>
       ${u.available?`<div class="msg warn"><b>v${esc(u.available)}</b> disponible.${u.notes?`<pre class="out" style="white-space:pre-wrap">${esc(u.notes)}</pre>`:""}</div><button class="primary" id="updGo">Mettre à jour maintenant</button>`:u.error?`<div class="msg warn">${esc(u.error)}</div>`:`<div class="msg ok">LEDPrep est à jour.</div>`}
@@ -1869,24 +1983,24 @@ function renderConfig(){const ct=APP.cfgTab||"me",q=norm(APP.cq||""),hid=LIB.hid
       <div class="btns"><button id="updSave">Enregistrer ce dossier</button></div><div class="hint">Facultatif : un dossier (réseau, Google Drive pour ordinateur) contenant LEDPrep.exe, LEDPrep.html et LEDPrep-version.txt. Utilisé s'il contient une version plus récente.</div></details>
       <div class="btns"><button id="updCheckBtn">Vérifier maintenant</button></div>`
       :`<div class="msg warn">Les mises à jour se font avec LEDPrep.exe. Cette page est ouverte en fichier (LEDPrep.html) : remplace le fichier par la nouvelle version à la main.</div>`}</div>
-     <div class="card"><h3>Comment ça marche</h3><div class="hint">À chaque lancement (puis toutes les 30 minutes), LEDPrep regarde sur internet s'il existe une version plus récente.<br><br>
-      Si oui, un bandeau propose la mise à jour : un clic télécharge la nouvelle version, la vérifie, remplace LEDPrep.exe et relance l'appli. Les projets, la configuration et les logos sont conservés.<br><br>
+     <div class="card"><h3>Comment ça marche</h3><div class="hint">À chaque lancement, puis toutes les 10 minutes et quand tu reviens sur la fenêtre, LEDPrep regarde sur internet s'il existe une version plus récente.<br><br>
+      Si oui, un bandeau propose la mise à jour : un clic télécharge la nouvelle version, vérifie son empreinte et sa signature, remplace LEDPrep.exe et relance l'appli. Si elle ne démarre pas, l'ancienne est remise en place. Les projets, la configuration et les logos sont conservés.<br><br>
       Sans internet, rien ne change : LEDPrep fonctionne normalement et vérifiera la prochaine fois.</div></div></div>`}
   else if(ct==="logos"){const b=BANK();body=`<div class="card" style="margin-top:10px"><div class="row" style="justify-content:space-between"><h3>Banque de logos (${b.length})</h3><button class="primary" data-logo="bank">＋ Ajouter un logo</button></div>
-      <div class="lbank">${b.map(x=>`<div class="lcard${LIB.defPresta===x.id?" def":""}"><div class="box"><img alt="" src="${x.src}"></div><input data-lbn="${x.id}" value="${esc(x.name)}">
-        <div class="btns"><button data-lbdef="${x.id}" class="${LIB.defPresta===x.id?"on":""}" title="Mis automatiquement en logo prestataire des nouveaux projets">${LIB.defPresta===x.id?"Prestataire par défaut":"Par défaut"}</button><button data-lbdel="${x.id}">Supprimer</button></div></div>`).join("")||`<div class="src">Aucun logo. Ajoute les logos des sociétés pour qui tu travailles (PNG ou JPG).</div>`}</div>
+      <div class="lbank">${b.map(x=>`<div class="lcard${LIB.defPresta===x.id?" def":""}"><div class="box"><img alt="" src="${esc(x.src)}"></div><input data-lbn="${esc(x.id)}" value="${esc(x.name)}">
+        <div class="btns"><button data-lbdef="${esc(x.id)}" class="${LIB.defPresta===x.id?"on":""}" title="Mis automatiquement en logo prestataire des nouveaux projets">${LIB.defPresta===x.id?"Prestataire par défaut":"Par défaut"}</button><button data-lbdel="${esc(x.id)}">Supprimer</button></div></div>`).join("")||`<div class="src">Aucun logo. Ajoute les logos des sociétés pour qui tu travailles (PNG ou JPG).</div>`}</div>
       <div class="hint">Dans un projet (onglet Général), choisis le logo client et le logo prestataire dans cette banque. Un logo ajouté depuis un projet est aussi rangé ici.</div></div>`}
   else if(ct==="tpl"){const groups=[["Mon stock",T_STOCK],["Mes dalles",LIB.tpls],["Génériques LEDPrep",T_GEN],["Génériques VMP",T_VMP]],P=id=>LIB.power?.[id]||{};
     const rows=groups.map(([g,a])=>{a=a.filter(t=>!isHidden(t.id)&&(!q||norm(`${t.name} ${t.pitch} ${t.pxW}x${t.pxH} ${t.rv}`).includes(q))).sort((x,y)=>(x.pitch||0)-(y.pitch||0)||x.name.localeCompare(y.name));if(!a.length)return"";
-      return`<tr class="grp"><td colspan="9">${esc(g)} · ${a.length}</td></tr>`+a.map(t=>`<tr><td>${esc(t.name)}</td><td>${t.pitch??"—"}</td><td>${t.wmm}×${t.hmm}</td><td>${t.pxW}×${t.pxH}</td><td>${t.kg??"?"}</td>
-        <td><input data-cpw="${esc(t.id)}|max" type="number" min="0" value="${P(t.id).max??t.wMax??""}" style="width:76px"></td><td><input data-cpw="${esc(t.id)}|avg" type="number" min="0" value="${P(t.id).avg??t.wAvg??""}" style="width:76px"></td>
+      return`<tr class="grp"><td colspan="10">${esc(g)} · ${a.length}</td></tr>`+a.map(t=>`<tr><td>${esc(t.name)}</td><td>${esc(t.pitch??"—")}</td><td>${esc(t.wmm)}×${esc(t.hmm)}</td><td>${esc(t.pxW)}×${esc(t.pxH)}</td><td>${esc(t.kg??"?")}</td>
+        <td><input data-cpw="${esc(t.id)}|max" type="number" min="0" value="${esc(P(t.id).max??t.wMax)}" style="width:76px"></td><td><input data-cpw="${esc(t.id)}|avg" type="number" min="0" value="${esc(P(t.id).avg??t.wAvg)}" style="width:76px"></td><td><input data-cpw="${esc(t.id)}|line" type="number" min="0" step="1" value="${esc(P(t.id).line??t.maxLine)}" style="width:60px" title="Dalles max sur une même ligne d'alimentation (fiche)"></td>
         <td>${esc(t.rv||"")}</td><td><button data-cdel="${esc(t.id)}" title="${LIB.tpls.includes(t)?"Supprimer cette dalle":"Retirer des listes (rétablissable)"}">Supprimer</button></td></tr>`).join("")}).join("");
     const gone=TPLS.filter(t=>hid.includes(t.id));
-    body=`<div class="cfggrid"><div class="card"><div class="tblw"><table><tr><th>Dalle</th><th>Pitch</th><th>Taille (mm)</th><th>Pixels</th><th>kg</th><th>W max</th><th>W moy.</th><th>Carte</th><th></th></tr>${rows||`<tr><td colspan="9" class="src">Aucune dalle.</td></tr>`}</table></div>
+    body=`<div class="cfggrid"><div class="card"><div class="tblw"><table><tr><th>Dalle</th><th>Pitch</th><th>Taille (mm)</th><th>Pixels</th><th>kg</th><th>W max</th><th>W moy.</th><th>Max/ligne</th><th>Carte</th><th></th></tr>${rows||`<tr><td colspan="10" class="src">Aucune dalle.</td></tr>`}</table></div>
       ${gone.length?`<details><summary>Dalles retirées (${gone.length})</summary><div class="tblw"><table>${gone.map(t=>`<tr><td>${esc(t.name)}</td><td><button data-crest="${esc(t.id)}">Rétablir</button></td></tr>`).join("")}</table></div></details>`:""}
       <div class="hint">W max / W moy. : puissance par dalle utilisée pour les calculs électriques (enregistrée sur ce PC).</div></div><div class="cfgside">${libForms("tpl")}</div></div>`}
   else{const fam={};allProcs().filter(x=>!isHidden(x.id)&&(!q||norm(`${x.brand} ${x.name} ${x.family}`).includes(q))).forEach(x=>(fam[(x.brand||"Perso")+" · "+(x.family||"—")]??=[]).push(x));
-    const rows=Object.keys(fam).sort().map(k=>`<tr class="grp"><td colspan="6">${esc(k)} · ${fam[k].length}</td></tr>`+fam[k].sort((a,b)=>a.name.localeCompare(b.name,"fr",{numeric:true})).map(x=>`<tr><td>${esc(x.name)}</td><td>${x.ports??"à saisir"}</td><td>${x.sfp??"—"}</td><td>${fmt(x.totalPx)}</td><td class="src">${esc(x.sfpNote||"")}</td><td><button data-cdel="${esc(x.id)}">Supprimer</button></td></tr>`).join("")).join("");
+    const rows=Object.keys(fam).sort().map(k=>`<tr class="grp"><td colspan="6">${esc(k)} · ${fam[k].length}</td></tr>`+fam[k].sort((a,b)=>a.name.localeCompare(b.name,"fr",{numeric:true})).map(x=>`<tr><td>${esc(x.name)}</td><td>${esc(x.ports??"à saisir")}</td><td>${esc(x.sfp??"—")}</td><td>${fmt(x.totalPx)}</td><td class="src">${esc(x.sfpNote||"")}</td><td><button data-cdel="${esc(x.id)}">Supprimer</button></td></tr>`).join("")).join("");
     const gone=PROCS.filter(x=>hid.includes(x.id));
     body=`<div class="cfggrid"><div class="card"><div class="tblw"><table><tr><th>Contrôleur</th><th>Ports</th><th>Ports fibre</th><th>Pixels max</th><th>Fibre</th><th></th></tr>${rows||`<tr><td colspan="6" class="src">Aucun contrôleur.</td></tr>`}</table></div>
       ${gone.length?`<details><summary>Contrôleurs retirés (${gone.length})</summary><div class="tblw"><table>${gone.map(x=>`<tr><td>${esc(x.name)}</td><td><button data-crest="${esc(x.id)}">Rétablir</button></td></tr>`).join("")}</table></div></details>`:""}</div><div class="cfgside">${libForms("ctrl")}</div></div>`}
@@ -1907,10 +2021,11 @@ function renderHome(){const q=norm(APP.q),list=projIndex().filter(p=>!q||norm(`$
      <div class="btns"><button class="primary" id="npGo">Créer le projet</button><button id="npCancel">Annuler</button></div></div>`:""}
    ${list.length?`<div class="pgrid">${list.map(p=>`<div class="pcard"><button class="th" data-popen="${esc(p.id)}" title="Ouvrir">${p.thumb?`<img alt="" src="${esc(p.thumb)}">`:""}</button>
       <div class="bd"><h3 title="${esc(p.name)}">${esc(p.name)}</h3><div class="meta">${esc([p.venue,frDate(p.date)].filter(Boolean).join(" · ")||"—")}</div>${p.walls?`<div class="meta">${esc(p.walls)}</div>`:""}
-        <div class="meta mono">${p.n} dalles · ${esc(p.ctrl)}</div><div class="meta">Modifié le ${dt(p.modified)}</div></div>
+        <div class="meta mono">${esc(p.n)} dalles · ${esc(p.ctrl)}</div><div class="meta">Modifié le ${dt(p.modified)}</div></div>
       <div class="acts"><button class="primary" data-popen="${esc(p.id)}">Ouvrir</button><button data-pdup="${esc(p.id)}">Dupliquer</button><button data-pexp="${esc(p.id)}">Exporter</button><button data-pdel="${esc(p.id)}">Supprimer</button></div></div>`).join("")}</div>`
      :`<div class="empty">${q?"Aucun projet ne correspond à la recherche.":"Aucun projet pour l'instant. Crée ton premier projet ou ouvre un fichier .json."}</div>`}
-   <div class="hint">Les projets sont enregistrés sur ce PC. Pour les transmettre ou les sauvegarder ailleurs, utilise « Exporter » (.json).</div></div>`;
+   ${onDisk(IDX)?`<div class="hint">Les projets sont enregistrés dans <b>${esc(DISKDIR)}\\Projets</b>, un fichier par projet. L'état précédent est gardé dans Sauvegardes, et un projet supprimé part dans Corbeille. <button id="hOpenDir" class="ghost">Ouvrir le dossier</button></div>`
+     :`<div class="hint">Les projets sont enregistrés sur ce PC. Pour les transmettre ou les sauvegarder ailleurs, utilise « Exporter » (.json).</div>`}</div>`;
   if(APP.newOpen&&APP.focusName){APP.focusName=false;setTimeout(()=>$("#npName")?.focus(),0)}}
 
 /* ============ Interactions ============ */
@@ -1941,7 +2056,9 @@ document.addEventListener("pointermove",ev=>{if(!CV||!TF||!S||(ev.target.id!=="c
   if(!drag){const h=hit(toWall(ev)),id=h?.id||null;if(id!==TIP){TIP=id;drawCv()}return}
   const p=toWall(ev),tl=S.tiles.find(x=>x.id===drag.id),lt=A.byId[drag.id];if(!tl||!lt)return;const q=snap(tl.id,p.x-drag.dx,p.y-drag.dy,lt.w,lt.h);
   const s0=drag.start[drag.id]||[tl.x,tl.y],dx=q.x-s0[0],dy=q.y-s0[1];if(q.x===tl.x&&q.y===tl.y)return;
-  Object.entries(drag.start).forEach(([i,[x,y]])=>{const t=S.tiles.find(z=>z.id===i);if(t){t.x=x+dx;t.y=y+dy}});A=analyse();drawCv()});
+  Object.entries(drag.start).forEach(([i,[x,y]])=>{const t=S.tiles.find(z=>z.id===i);if(t){t.x=x+dx;t.y=y+dy;const l=A.byId[i];if(l){l.x=t.x;l.y=t.y}}});
+  // Pendant le glisser : seules les positions affichées bougent ; l'analyse complète est refaite au relâchement.
+  if(!drag.raf)drag.raf=requestAnimationFrame(()=>{if(drag)drag.raf=0;drawCv()})});
 document.addEventListener("pointerup",ev=>{if(BAND){const a=toWallXY(Math.min(BAND.x0,BAND.x1),Math.min(BAND.y0,BAND.y1)),b=toWallXY(Math.max(BAND.x0,BAND.x1),Math.max(BAND.y0,BAND.y1));BAND=null;
     const x0=Math.min(a.x,b.x),x1=Math.max(a.x,b.x),y0=Math.min(a.y,b.y),y1=Math.max(a.y,b.y);
     A.W[S.ui.wall]?.ts.forEach(t=>{if(t.x<x1&&t.x+t.w>x0&&t.y<y1&&t.y+t.h>y0)MSEL.add(t.id)});S.ui.sel=MSEL.size?[...MSEL][0]:null;render();return}
@@ -1982,11 +2099,11 @@ document.addEventListener("click",async ev=>{const b=ev.target.closest("button")
   if(d.popen){openProject(d.popen);return}
   if(d.pdup){const o=lsGet(PK(d.pdup)),e=projIndex().find(x=>x.id===d.pdup);if(o&&e){const nid=uid("p");o.pid=nid;o.project.name+=" (copie)";o.modified=Date.now();if(lsSet(PK(nid),o)){lsSet(IDX,[{...e,id:nid,name:o.project.name,modified:o.modified},...projIndex()]);render();toast("Projet dupliqué.")}}return}
   if(d.pexp){const o=lsGet(PK(d.pexp));if(o)offer(`${slug(o.project?.name)}.ledprep.json`,JSON.stringify(o,null,1));return}
-  if(d.pdel){if(d.armed){try{localStorage.removeItem(PK(d.pdel))}catch(e){}lsSet(IDX,projIndex().filter(x=>x.id!==d.pdel));render();toast("Projet supprimé.")}else{d.armed=1;b.textContent="Confirmer ?";setTimeout(()=>{if(b.isConnected){delete b.dataset.armed;b.textContent="Supprimer"}},3000)}return}
+  if(d.pdel){if(d.armed){lsDel(PK(d.pdel));lsSet(IDX,projIndex().filter(x=>x.id!==d.pdel));render();toast(onDisk(IDX)?"Projet supprimé : il reste récupérable dans Documents\\LEDPrep\\Corbeille.":"Projet supprimé.")}else{d.armed=1;b.textContent="Confirmer ?";setTimeout(()=>{if(b.isConnected){delete b.dataset.armed;b.textContent="Supprimer"}},3000)}return}
   if(d.htab){APP.htab=d.htab;render();return}
   if(id==="updGo"){updInstall();return}if(id==="updLater"){APP.updLater=APP.upd?.available;updBar();return}
-  if(id==="updCheckBtn"){await updCheck();render();toast(APP.upd?.available?"Nouvelle version disponible.":APP.upd?.error||"LEDPrep est à jour.");return}
-  if(id==="updSave"){try{APP.upd=await(await fetch("/api/update/dir",{method:"POST",body:$("#updDir").value.trim()})).json()}catch(_){}updBar();render();toast(APP.upd?.dir?"Dossier enregistré.":"Dossier introuvable ou incomplet.");return}
+  if(id==="updCheckBtn"){await updCheck(true);render();toast(APP.upd?.available?"Nouvelle version disponible.":APP.upd?.error||"LEDPrep est à jour.");return}
+  if(id==="updSave"){try{APP.upd=await(await api("/api/update/dir",{method:"POST",body:$("#updDir").value.trim()})).json()}catch(_){}updBar();render();toast(APP.upd?.error?APP.upd.error:APP.upd?.dir?"Dossier enregistré.":"Dossier introuvable ou incomplet.");return}
   if(d.xpre&&S){applyPreset(d.xpre);render();toast("Modèle de dossier appliqué.");return}
   if(d.logo==="bank"){APP.logoKey="bank";$("#fLogo").click();return}
   if(d.lbdef){LIB.defPresta=LIB.defPresta===d.lbdef?null:d.lbdef;lsSet(LIBK,LIB);render();return}
@@ -2011,8 +2128,11 @@ document.addEventListener("click",async ev=>{const b=ev.target.closest("button")
     APP.newOpen=false;APP.np=null;startProject(s,"Projet créé.");return}
   if(LIBACT[id]){const r=await LIBACT[id]();if(r!==false)render();return}
   if(!S)return;
-  if(id==="bHome"){if(saveProject()===false){toast("Enregistrement impossible (espace plein) : exporte le projet (.json) avant de quitter, ou supprime d'anciens projets.");return}APP.screen="home";S=null;render();return}
+  if(id==="bHome"){setTimeout(()=>diskFlush().then(storeRefresh).then(()=>{if(APP.screen==="home")render()}),0);if(saveProject()===false){toast("Enregistrement impossible (espace plein) : exporte le projet (.json) avant de quitter, ou supprime d'anciens projets.");return}APP.screen="home";S=null;render();return}
   if(id==="bStore"){if(saveProject())toast("Projet enregistré.");return}
+  if(id==="bTheme"){const r=document.documentElement,t=r.dataset.theme==="light"?"dark":"light";r.dataset.theme=t;try{localStorage.setItem("ledprep.theme",t)}catch(_){}render();return}
+  if(id==="bUndo"){undo();return}if(id==="bRedo"){redo();return}
+  if(id==="hOpenDir"){api("/api/store/open",{method:"POST"}).catch(()=>{});return}
   if(d.pat&&d.pat.startsWith("s|")){const [,order,corner,serp]=d.pat.split("|");S.ui.selPat={order,corner,serp:serp==="1"};render();return}
   if(id==="selApply"){wireSelection();render();return}
   if(id==="selClear"){MSEL.clear();render();return}
@@ -2075,7 +2195,7 @@ document.addEventListener("change",async ev=>{const e=ev.target,id=e.id;
   if(e.dataset.lbn){const x=BANK().find(z=>z.id===e.dataset.lbn);if(x){x.name=e.value.trim()||x.name;lsSet(LIBK,LIB)}return}
   if(id==="fLogo"&&APP.logoKey==="bank"){const fl=e.files[0];e.value="";if(!fl)return;try{const lg=await readLogo(fl);const n=bankAdd(lg,fl.name.replace(/\.[^.]+$/,""));if(!LIB.defPresta){LIB.defPresta=n.id;lsSet(LIBK,LIB)}render();toast("Logo ajouté à la banque.")}catch(_){toast("Image illisible : essaie un PNG ou un JPG.")}return}
   if(e.dataset.lgsel&&S){const x=BANK().find(z=>z.id===e.value);S.logos[e.dataset.lgsel]=x?{src:x.src,w:x.w,h:x.h}:S.logos[e.dataset.lgsel];render();return}
-  if(e.dataset.cpw){const [tid,k]=e.dataset.cpw.split("|");LIB.power=LIB.power||{};LIB.power[tid]={...(LIB.power[tid]||{}),[k]:e.value===""?null:Math.max(0,+e.value)};lsSet(LIBK,LIB);toast("Puissance enregistrée.");return}
+  if(e.dataset.cpw){const [tid,k]=e.dataset.cpw.split("|");LIB.power=LIB.power||{};LIB.power[tid]={...(LIB.power[tid]||{}),[k]:e.value===""?null:Math.max(0,+e.value)};lsSet(LIBK,LIB);toast(k==="line"?"Nombre max par ligne enregistré.":"Puissance enregistrée.");return}
   if(APP.np){if(id==="npCtrl"){APP.np.ctrl=e.value;return}if(id==="npPer"){APP.np.perWall=e.checked;return}
     const m=id.match(/^nw(T|M)_(\d+)$/);if(m){APP.np.walls[+m[2]][m[1]==="T"?"t":"mode"]=e.value;if(m[1]==="M")renderHome();else{const r=$("#nwRes_"+m[2]);if(r)r.textContent="→ "+wallText(APP.np.walls[+m[2]])}return}}
   if(id==="fOpen"){const fl=e.files[0];if(!fl)return;const t=await fl.text();e.value="";let s;try{s=migrate(JSON.parse(t))}catch(_){}if(!s){toast("Ce fichier n'est pas un projet LEDPrep.");return}startProject(s,"Projet importé dans la bibliothèque.");return}
@@ -2107,7 +2227,7 @@ document.addEventListener("change",async ev=>{const e=ev.target,id=e.id;
     case"mFree":S.ui.free=v;break;
     case"sX":case"sY":{const st=S.tiles.find(x=>x.id===S.ui.sel);if(st){st[id==="sX"?"x":"y"]=Math.round(n);markCustom()}break}
     case"libQ":break;
-    case"dkM":{const P=procById(v),old=procById(c.model),auto=new RegExp("^"+ctrlBase(old)+"_\\d+$").test(c.name);c.model=v;c.ports=P?.ports||0;
+    case"dkM":{const P=procById(v),old=procById(c.model),auto=new RegExp("^"+ctrlBase(old)+"_\\d+$").test(c.name);c.model=v;c.ports=P?.ports||c.ports||0;warnLostPorts(c);
       if(auto){const nb=ctrlBase(P);let k=1;while(S.ctrls.some(x=>x!==c&&x.name===`${nb}_${k}`))k++;c.name=`${nb}_${k}`}toast(`${c.name} : ${P?.name}, ${c.ports||"?"} ports.`);break}
     case"dkN":c.name=String(v).trim()||c.name;break;case"dkI":c.ip=String(v).trim();break;case"dkP":c.ports=Math.max(0,Math.round(n));break;case"dkF":c.sfp=Math.max(0,Math.round(n));break;
     case"rdMode":{w.red.mode=v;if(v==="ctrl"&&!S.ctrls.some(k=>k.id===w.red.ctrl&&k.id!==w.ctrl)){const other=S.ctrls.find(k=>k.id!==w.ctrl&&!S.walls.some(x=>x.ctrl===k.id));
@@ -2116,20 +2236,21 @@ document.addEventListener("change",async ev=>{const e=ev.target,id=e.id;
     case"selPort":S.ui.selPort=v;break;case"selMax":S.ui.selMax=Math.max(0,Math.round(n));break;
     case"dMax":w.data.max=Math.max(0,Math.round(n));w.data.live=true;break;case"dOrder":w.data.order=v;break;case"dCorner":w.data.corner=v;break;case"dSerp":w.data.serp=v;break;case"dLive":w.data.live=v;break;
     case"sFps":S.sig.fps=n;break;case"sBits":S.sig.bits=n;break;case"sMax":S.sig.maxTilesPort=Math.max(0,n);break;
-    case"ePmax":case"ePavg":{const T=wallDims(w).T,k=id==="ePmax"?"max":"avg",val=e.value===""?null:Math.max(0,n);S.power[T.id]={...(S.power[T.id]||tplPower(T)),[k]:val};LIB.power=LIB.power||{};LIB.power[T.id]={...(LIB.power[T.id]||{}),...S.power[T.id]};lsSet(LIBK,LIB);break}
+    case"eFp":S.rules.fp=Math.min(1,Math.max(0.5,n||0.95));break;case"eFill":S.rules.fill=Math.min(100,Math.max(30,n||80));break;case"rMarg":S.rules.rig=Math.min(50,Math.max(0,n||0));break;
+    case"ePmax":case"ePavg":case"eLine":{const T=wallDims(w).T,k={ePmax:"max",ePavg:"avg",eLine:"line"}[id],val=e.value===""?null:Math.max(0,n);S.power[T.id]={...(S.power[T.id]||tplPower(T)),[k]:val};LIB.power=LIB.power||{};LIB.power[T.id]={...(LIB.power[T.id]||{}),...S.power[T.id]};lsSet(LIBK,LIB);break}
     case"eBrk":w.elec.breaker=n;break;
     case"eMode":w.elec.mode=v;break;case"eOrder":w.elec.order=v;break;case"eCorner":w.elec.corner=v;break;case"eAxis":w.elec.axis=v;w.elec.dirs={};break;case"eSerp":w.elec.serp=v;break;case"eMax":w.elec.max=String(v).trim()===""?0:Math.max(0,Math.round(n||0));break;
     case"rCols":w.rig.bumperCols=Math.max(1,n);break;case"rKg":w.rig.bumperKg=Math.max(0,n);break;case"rWll":w.rig.bumperWLL=Math.max(0,n);break;case"rPts":w.rig.points=Math.max(1,n);break;case"rCmu":w.rig.cmu=Math.max(0,n);break;case"rMax":w.rig.maxRows=Math.max(1,n);break;case"rAtt":w.rig.attach=v;break;case"rLen":w.rig.slingLen=Math.max(0,n);break;case"rSh":w.rig.shackles=Math.max(0,Math.round(n));break;
     case"mColor":S.mire.color=v;break;case"mGeo":S.mire.geo=v;break;case"mCart":S.mire.cart=v;break;case"mTileX":S.mire.tileX=v;break;
     case"lbStyle":S.label.style=v;break;case"lbRows":S.label.rows=v;break;case"lbCols":S.label.cols=v;break;
     default:{let m=id.match(/^k([MNIPVWHF])_(\d+)$/);if(m){const k=S.ctrls[+m[2]];if(!k)return;
-        if(m[1]==="M"){const P=procById(v),old=procById(k.model),auto=new RegExp("^"+ctrlBase(old)+"_\\d+$").test(k.name);k.model=v;k.ports=P?.ports||0;if(auto){const nb=ctrlBase(P);let j=1;while(S.ctrls.some(x=>x!==k&&x.name===`${nb}_${j}`))j++;k.name=`${nb}_${j}`}}
+        if(m[1]==="M"){const P=procById(v),old=procById(k.model),auto=new RegExp("^"+ctrlBase(old)+"_\\d+$").test(k.name);k.model=v;k.ports=P?.ports||k.ports||0;warnLostPorts(k);if(auto){const nb=ctrlBase(P);let j=1;while(S.ctrls.some(x=>x!==k&&x.name===`${nb}_${j}`))j++;k.name=`${nb}_${j}`}}
         if(m[1]==="N")k.name=String(v).trim()||k.name;if(m[1]==="I")k.ip=String(v).trim();if(m[1]==="P")k.ports=Math.max(0,Math.round(n));if(m[1]==="F")k.sfp=Math.max(0,Math.round(n));
         if(m[1]==="V"&&v!=="custom"){const [a,bb]=v.split("x").map(Number);k.cw=a;k.ch=bb}if(m[1]==="V"&&v==="custom"){(S.ui.cvCustom||(S.ui.cvCustom={}))[k.id]=true}else if(m[1]==="V")delete (S.ui.cvCustom||{})[k.id]
         if(m[1]==="W")k.cw=Math.max(1,Math.round(n));if(m[1]==="H")k.ch=Math.max(1,Math.round(n));break}
       return}}
   if(id==="mCv"&&v!=="custom"){const [a,bb]=String(v).split("x").map(Number);c.cw=a;c.ch=bb}
-  if(id==="mCv"&&v==="custom"){S.ui.cvCustom=true}
+  if(id==="mCv"&&v==="custom"){(S.ui.cvCustom||(S.ui.cvCustom={}))[c.id]=true}else if(id==="mCv")delete (S.ui.cvCustom||{})[c.id];
   render()});
 document.addEventListener("input",ev=>{const id=ev.target.id;
   if(id==="cq"){APP.cq=ev.target.value;const pos=ev.target.selectionStart;renderHome();const h=$("#cq");h.focus();h.setSelectionRange(pos,pos);return}
@@ -2138,6 +2259,7 @@ document.addEventListener("input",ev=>{const id=ev.target.id;
     const m=id.match(/^nw(N|C|R|Wm|Hm)_(\d+)$/);if(m){const w=NP.walls[+m[2]],k={N:"name",C:"cols",R:"rows",Wm:"wm",Hm:"hm"}[m[1]];w[k]=m[1]==="N"?ev.target.value:+ev.target.value;const r=$("#nwRes_"+m[2]);if(r)r.textContent="→ "+wallText(w);return}}
   if(!S)return;if(id==="libQ"){S.ui.q=ev.target.value;$("#libList").innerHTML=libList()}});
 document.addEventListener("keydown",ev=>{if((ev.ctrlKey||ev.metaKey)&&ev.key.toLowerCase()==="s"){ev.preventDefault();if(S&&APP.screen==="edit"&&saveProject())toast("Projet enregistré.");return}
+  if((ev.ctrlKey||ev.metaKey)&&S&&APP.screen==="edit"&&!/INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName)){const k=ev.key.toLowerCase();if(k==="z"&&!ev.shiftKey){ev.preventDefault();undo();return}if(k==="y"||(k==="z"&&ev.shiftKey)){ev.preventDefault();redo();return}}
   if(ev.key==="Enter"&&ev.target.id?.startsWith("np")&&ev.target.id!=="npCancel"&&ev.target.tagName!=="BUTTON"){$("#npGo")?.click();return}
   if(!S||APP.screen!=="edit"||S.ui.tab!=="mur"||!S.ui.free||!S.ui.sel||/INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName))return;
   const ids=MSEL.size?new Set(MSEL):new Set([S.ui.sel]),list=S.tiles.filter(x=>ids.has(x.id));if(!list.length)return;const k=ev.shiftKey?16:1,mv={ArrowLeft:[-k,0],ArrowRight:[k,0],ArrowUp:[0,-k],ArrowDown:[0,k]}[ev.key];
@@ -2148,31 +2270,39 @@ if(document.fonts)document.fonts.ready.then(()=>{if($("#cv"))drawCv()});
 /* ============ Démarrage ============ */
 // Servi par LEDPrep.exe (http://127.0.0.1) : récupère les projets transférés depuis l'ancienne version et signale que la fenêtre est ouverte.
 const LOCALSRV=location.protocol==="http:"&&location.hostname==="127.0.0.1";
+// Jeton de session injecté par LEDPrep.exe dans la page servie (9.10) : exigé par le serveur local.
+const LPTOK="__LEDPREP_TOKEN__";
+function api(p,o={}){o.headers=Object.assign({"X-LEDPrep-Token":LPTOK},o.headers||{});if(!o.cache)o.cache="no-store";return fetch(p,o)}
 async function importMigration(){if(!LOCALSRV)return;let data=null;
   if(location.hash.startsWith("#mig=")){try{data=JSON.parse(decodeURIComponent(location.hash.slice(5)))}catch(e){}history.replaceState(null,"",location.pathname)}
-  if(!data){try{const r=await fetch("/api/migrate",{cache:"no-store"});if(r.ok){const t=await r.text();if(t.trim())data=JSON.parse(t)}}catch(e){}}
+  if(!data){try{const r=await api("/api/migrate");if(r.ok){const t=await r.text();if(t.trim())data=JSON.parse(t)}}catch(e){}}
   if(!data||typeof data!=="object")return;let n=0;
   for(const [k,v] of Object.entries(data)){if(!k.startsWith("ledprep.")||typeof v!=="string")continue;
     try{if(k===IDX){const cur=projIndex(),add=JSON.parse(v).filter(p=>!cur.some(c=>c.id===p.id));lsSet(IDX,[...cur,...add]);n+=add.length}
       else if(k===LIBK){const l=JSON.parse(v);mergeLibs(l);if(l.power){LIB.power={...l.power,...(LIB.power||{})};lsSet(LIBK,LIB)}}
-      else if(localStorage.getItem(k)==null)localStorage.setItem(k,v)}catch(e){}}
-  try{await fetch("/api/migrate/done",{method:"POST"})}catch(e){}
+      else if(k.startsWith("ledprep.p.")){if(lsGet(k)==null)lsSet(k,JSON.parse(v))}else if(localStorage.getItem(k)==null)localStorage.setItem(k,v)}catch(e){}}
+  try{await api("/api/migrate/done",{method:"POST"})}catch(e){}
   if(n)toast(`${n} projet(s) récupéré(s) de la version précédente.`)}
-(async()=>{render();await importMigration();firstRun();render();
-  if(LOCALSRV){const ping=()=>fetch("/api/ping",{cache:"no-store"}).catch(()=>{});ping();setInterval(ping,10000);updCheck();setInterval(updCheck,30*60000)}})();
+(async()=>{await storeInit();render();await importMigration();firstRun();render();
+  if(LOCALSRV){const ping=()=>fetch("/api/ping",{cache:"no-store"}).catch(()=>{});ping();setInterval(ping,10000);updCheck();
+    // Revérifie toutes les 10 min, et dès qu'on revient sur la fenêtre si le dernier contrôle date de plus de 5 min.
+    setInterval(updCheck,10*60000);const updAgain=()=>{if(!document.hidden&&Date.now()-(APP.updAt||0)>5*60000)updCheck()};
+    window.addEventListener("focus",updAgain);document.addEventListener("visibilitychange",updAgain)}})();
 /* ============ Mises à jour (via LEDPrep.exe et le dossier partagé) ============ */
 // Après une mise à jour : message de confirmation une seule fois.
 (()=>{const v=(document.querySelector(".brand .ver")?.textContent||"").trim();let was=null;try{was=localStorage.getItem("ledprep.lastver");localStorage.setItem("ledprep.lastver",v)}catch(_){}
   if(was&&v&&was!==v)setTimeout(()=>toast(`LEDPrep a été mis à jour : ${was} → ${v}. Tes projets sont conservés.`),600)})();
-async function updCheck(){try{APP.upd=await(await fetch("/api/update",{cache:"no-store"})).json()}catch(_){APP.upd={error:"LEDPrep.exe ne répond pas."}}updBar();if(APP.screen!=="edit"&&APP.htab==="cfg")render()}
+async function updCheck(force){APP.updAt=Date.now();try{APP.upd=await(await api("/api/update"+(force===true?"?force=1":""))).json()}catch(_){APP.upd={error:"LEDPrep.exe ne répond pas."}}updBar();if(APP.screen!=="edit"&&APP.htab==="cfg")render()}
 function updBar(){let b=$("#updbar");if(!b){b=document.createElement("div");b.id="updbar";document.body.prepend(b)}const u=APP.upd;
   if(!u?.available||APP.updLater===u.available){b.hidden=true;return}b.hidden=false;
   b.innerHTML=`<b>Nouvelle version de LEDPrep : v${esc(u.available)}</b><span>${esc((u.notes||"").split("\n")[0]||"")}</span><button class="primary" id="updGo">Mettre à jour</button><button id="updLater">Plus tard</button>`}
-async function updInstall(){if(S)saveProject();const old=await(await fetch("/api/ping",{cache:"no-store"})).text().catch(()=>"");
-  let r;try{r=await(await fetch("/api/update/install",{method:"POST"})).json()}catch(e){r={error:e.message}}
+async function updInstall(){if(S)saveProject();await diskFlush();const old=await(await fetch("/api/ping",{cache:"no-store"})).text().catch(()=>"");
+  let r;try{r=await(await api("/api/update/install",{method:"POST"})).json()}catch(e){r={error:e.message}}
   if(r.error){toast("Mise à jour impossible : "+r.error);return}
-  document.body.insertAdjacentHTML("beforeend",`<div class="lbox"><div class="lbin" style="padding:28px 34px"><h3 style="margin:0">Mise à jour en cours…</h3><div class="src">LEDPrep redémarre, tes projets sont conservés.</div></div></div>`);
+  document.body.insertAdjacentHTML("beforeend",`<div class="lbox" id="updWait"><div class="lbin" style="padding:28px 34px"><h3 style="margin:0">Mise à jour en cours…</h3><div class="src">LEDPrep redémarre, tes projets sont conservés.</div></div></div>`);
   const t0=Date.now();const wait=async()=>{let v="";try{v=await(await fetch("/api/ping",{cache:"no-store"})).text()}catch(_){}
-    if(v&&v!==old){location.reload();return}if(Date.now()-t0>60000){toast("Relance LEDPrep.exe pour terminer la mise à jour.");return}setTimeout(wait,800)};setTimeout(wait,1500)}
+    if(v&&v!==old){location.reload();return}
+    if(v===old&&Date.now()-t0>5000){try{const s=await(await api("/api/update/state")).json();if(s.error){$("#updWait")?.remove();toast(s.error);return}}catch(_){}}
+    if(Date.now()-t0>60000){$("#updWait")?.remove();toast("Relance LEDPrep.exe pour terminer la mise à jour.");return}setTimeout(wait,800)};setTimeout(wait,1500)}
 </script>
 </body></html>

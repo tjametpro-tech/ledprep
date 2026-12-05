@@ -1,4 +1,7 @@
-9.8
-sha256: 772e12de2bcd548ec1da4fe840a3996d0434db123c893cf875830d365625dc5a
-Message de confirmation après une mise à jour (« LEDPrep a été mis à jour »).
-Version de test de la mise à jour automatique.
+10.0
+sha256: 6a38d78830759079ccd0d073944c5f2b5fd0030bd31b2cd6855f57d15e0be49c
+Projets enregistrés en fichiers dans Documents\LEDPrep, avec sauvegardes, corbeille et Ctrl+Z.
+Calculs électriques : facteur de puissance 0,95, protections remplies à 80 % au plus, dalles max par ligne, contrôle par prise et par circuit.
+Accroche : poids des dalles + 10 % pour le câblage et les accessoires.
+Sécurité renforcée et mises à jour signées ; PDF plus lisible ; thème sombre par défaut.
+signature: MTiycljjIyrNzW6mgsrTMEW6hVhO1kRdWhOlqNPjVZ37EP9Ze+frr+tcRVCQUuVPxZ9M1mt4IRamHJcVKdl2CA==
